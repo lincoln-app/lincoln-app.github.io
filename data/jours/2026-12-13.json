@@ -1,0 +1,225 @@
+{
+ "jour": "2026-12-13",
+ "genere_le": "2026-12-13T06:56+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-12T14:56+00:00",
+  "fin": "2026-12-13T06:56+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 184.84,
+   "devise": "EUR",
+   "variation": -0.95,
+   "seance": "2026-12-11"
+  },
+  "AIR.PA": {
+   "prix": 202.6,
+   "devise": "EUR",
+   "variation": 0.72,
+   "seance": "2026-12-11",
+   "nb_titres": 10,
+   "actu": {
+    "resume": "Airbus réalise le premier vol de son A350F, la version cargo de son gros-porteur long-courrier.",
+    "points": [
+     "Premier vol de l'A350F, version cargo",
+     "Étape vers la mise en service de l'avion"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Jalon technique important pour le programme A350F, mais l'effet financier direct reste limité à moyen terme.",
+    "sources": [
+     {
+      "titre": "A350F First Flight",
+      "source": "Aerocontact.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kSFJXSHZuRVM3QnhMNjFtYXNtajZFbGItZm5IZWFXWC02SkxOVUItaTkyUEJJWHVuRGhDUG9Vd3FNRmUwWGdIWFZnS2pjTXhVRmJmMXpUZ1BmdFFHNFdpamx5MWd6MzVHZnpuVg?oc=5",
+      "date": "2026-12-12T17:25+00:00"
+     }
+    ],
+    "date": "2026-12-12T17:25+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 338.65,
+   "devise": "USD",
+   "variation": -0.81,
+   "seance": "2026-12-11",
+   "nb_titres": 15
+  },
+  "CS.PA": {
+   "prix": 46.34,
+   "devise": "EUR",
+   "variation": -1.19,
+   "seance": "2026-12-11",
+   "nb_titres": 3
+  },
+  "BNP.PA": {
+   "prix": 91.5,
+   "devise": "EUR",
+   "variation": -1.58,
+   "seance": "2026-12-11",
+   "nb_titres": 6,
+   "actu": {
+    "resume": "BNP Paribas Exane voit 23 % de baisse potentielle sur Tesla, l'accord SpaceX ayant échoué, selon un analyste.",
+    "points": [
+     "Objectif de baisse de 23 % sur Tesla",
+     "Accord SpaceX abandonné"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Il s'agit d'un avis d'analyste (changement de recommandation) sur une valeur détenue ou couverte par BNP Paribas Exane, sans effet direct sur BNP Paribas. L'impact pour BNP reste faible.",
+    "sources": [
+     {
+      "titre": "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead",
+      "source": "TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2lBa0gwSFc0ZUotV1hrWHZIOU9iREJzb3B3ek84eVR4dy1XSHBqdm11OGZRekw3cE94OVZtM1lBSE9EQ0syWmVCMFRuU1RTeWdkbklmcnBpVlVneFZ6bWhFN3NqYU5UNkhFTkx5SXpNMlhMdWdYd1RmNGhDZTRFRmFHN3BtaHc2VnY1NVBKbDBQaFRUUkFGYXJDelFJNTBaX0NrdmsxNGg?oc=5",
+      "date": "2026-12-12T16:18+00:00"
+     }
+    ],
+    "date": "2026-12-12T16:18+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 45.64,
+   "devise": "EUR",
+   "variation": 0.42,
+   "seance": "2026-12-11",
+   "nb_titres": 12
+  },
+  "AVGO": {
+   "prix": 350.8,
+   "devise": "USD",
+   "variation": 8.72,
+   "seance": "2026-12-11",
+   "nb_titres": 4
+  },
+  "KO": {
+   "prix": 94.18,
+   "devise": "USD",
+   "variation": -1.05,
+   "seance": "2026-12-11",
+   "nb_titres": 3
+  },
+  "BN.PA": {
+   "prix": 67.9,
+   "devise": "EUR",
+   "variation": 1.28,
+   "seance": "2026-12-11",
+   "nb_titres": 2
+  },
+  "HIVE": {
+   "prix": 1.24,
+   "devise": "USD",
+   "variation": -2.36,
+   "seance": "2026-12-11",
+   "nb_titres": 3
+  },
+  "MC.PA": {
+   "prix": 388.0,
+   "devise": "EUR",
+   "variation": 0.34,
+   "seance": "2026-12-11",
+   "nb_titres": 5
+  },
+  "NVDA": {
+   "prix": 127.53,
+   "devise": "USD",
+   "variation": 1.56,
+   "seance": "2026-12-11",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Taïwan demande des comptes à Nvidia après la découverte de ses puces retrouvées en Chine.",
+    "points": [
+     "Puces Nvidia retrouvées en Chine",
+     "Taïwan exige des explications du groupe américain"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Nouvelle démarche officielle d'un gouvernement, qui ajoute un risque réglementaire et réputationnel sur les ventes en Chine. Elle prolonge le dossier de détournement de puces déjà publié.",
+    "sources": [
+     {
+      "titre": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain !",
+      "source": "Tunisie Numerique",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV19MWDJkOTJDNEhFU0wwTXcxWlhRc3E5REVIanN2dUhiQk0yZzdOSXVxUUxYc2l5d0dkeVI0djRmSUVuUUczbURFVDlvVFZSaFZZMWp3cWloTDlsMGVRcXFnY1RzdUJkTUFfd0cyUjVCRTJBQUNPZ1d3T01UeUZqcXVnVUt5Q0hLS0hlQS1ONTByd3NsU2JoRmxoVUdNUTFoaldCQzh5dndtWGhDaGthRmFB?oc=5",
+      "date": "2026-12-12T21:30+00:00"
+     }
+    ],
+    "date": "2026-12-12T21:30+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 15.82,
+   "devise": "EUR",
+   "variation": 1.61,
+   "seance": "2026-12-11",
+   "nb_titres": 1
+  },
+  "SAN.PA": {
+   "prix": 98.33,
+   "devise": "EUR",
+   "variation": 1.06,
+   "seance": "2026-12-11",
+   "nb_titres": 1
+  },
+  "SU.PA": {
+   "prix": 226.0,
+   "devise": "EUR",
+   "variation": -1.12,
+   "seance": "2026-12-11",
+   "nb_titres": 6
+  },
+  "TTE.PA": {
+   "prix": 76.13,
+   "devise": "EUR",
+   "variation": -4.56,
+   "seance": "2026-12-11",
+   "nb_titres": 9
+  },
+  "DG.PA": {
+   "prix": 118.7,
+   "devise": "EUR",
+   "variation": 0.38,
+   "seance": "2026-12-11",
+   "nb_titres": 10,
+   "actu": {
+    "resume": "Vinci réclame jusqu'à +61,8 % de hausse des péages 2027 sur certaines portions, contre environ +2,5 % visés par l'État.",
+    "points": [
+     "Demande de Vinci Autoroutes : jusqu'à +61,8 % sur certains tronçons (ex. A8)",
+     "Hausse envisagée par l'État : environ +2,4 % à +2,5 %",
+     "Décision finale au ministère des Transports"
+    ],
+    "note": 54,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Une demande tarifaire potentiellement lucrative pour les concessions de Vinci, mais elle est peu susceptible d'être acceptée en totalité, et le ministère tranchera. L'effet attendu sur le cours est donc faible.",
+    "sources": [
+     {
+      "titre": "Péages 2027 : Vinci réclame +61,8 % sur l'A8, l'État prévoit +2,38 %, et c'est le ministère des Transports qui tranchera",
+      "source": "JeChange",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWN5Zzh2NzYtUlhHcTVhMC0tckIxRi1vV0JURGwtZXdpTzh1U2ZNeTdCLUd3S0JWT19GVUxnRlZTdTJfVE1STkE0eVN6MVctbUk0bmdQTHNoaWdDc0tBSHB0d1dJeWNHWEFpdTR3XzlQSy1weC1oS1JqaXhHWTZ4QmdRenMzV0JidU5ycFQ5OVpndDRMZUxqZnZGaDFSTzFmbXIyb2tGdFpJV1ZxWFQwX1MwQURIbHU4?oc=5",
+      "date": "2026-12-13T06:08+00:00"
+     },
+     {
+      "titre": "Péages 2027 : Vinci réclame jusqu'à +61,8 % sur certaines portions, loin des +2,5 % annoncés par l'État",
+      "source": "Planet.fr",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdXN6OHd0czNYSVc1YWRzTHRXeElCR2hPQ0VYNVdQa0daVmNycGFFSUxBc2FqOTVScHBzZkc4d1dKLXUwYlN4ek9SUDNZUTRjNWtPNEtPcFdRakVQSWtwb2psbmpZeFlZUUFNNnZKUmhOLWFXWlpyOTRIWVhGSzhqcU5jald4d3BtUE9yZUZWXzE1MkxnV2dkZHQyNEh2Nm92Nk00dDRGcnpjUFpqLUU2RXNLc2piVkF3bUZNcWlxMUE3TVNMRmJZdTZpNkg?oc=5",
+      "date": "2026-12-12T17:38+00:00"
+     },
+     {
+      "titre": "Péages 2027 : l’État table sur +2,52%, Vinci réclame jusqu’à +61,8%",
+      "source": "Enerzine",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXhNUzVfLXZERGFfdHBuSTVYOHFUd2d5TVZrQUp1TVVnN1FfQldxVG1wS1lDNUZXZEwtZzhlQUV6MkFwcURGa09FS3JQWFVpVk1yYnFTS1FPZjhnM19uMGVmbzY4LTRWVG1MeEpBMlBfUk90WU80RDhua2Vsc3ZLc2J0Yw?oc=5",
+      "date": "2026-12-12T15:25+00:00"
+     }
+    ],
+    "date": "2026-12-13T06:08+00:00"
+   }
+  },
+  "V": {
+   "prix": 429.4,
+   "devise": "USD",
+   "variation": -0.26,
+   "seance": "2026-12-11",
+   "nb_titres": 0
+  }
+ }
+}
