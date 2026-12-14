@@ -1,0 +1,277 @@
+{
+ "jour": "2026-12-14",
+ "genere_le": "2026-12-14T06:56+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-13T14:56+00:00",
+  "fin": "2026-12-14T06:56+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 184.84,
+   "devise": "EUR",
+   "variation": -0.95,
+   "seance": "2026-12-11",
+   "nb_titres": 11
+  },
+  "AIR.PA": {
+   "prix": 202.6,
+   "devise": "EUR",
+   "variation": 0.72,
+   "seance": "2026-12-11",
+   "nb_titres": 14,
+   "actu": {
+    "resume": "Le Tigre Mk III d'Airbus Helicopters a effectué son vol inaugural, une étape clé de ses essais en vol.",
+    "points": [
+     "Vol inaugural du Tigre Mk III",
+     "Début des essais en vol du programme"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Étape concrète et nouvelle d'un programme hélicoptères, mais effet limité sur le cours d'Airbus, la nouvelle n'étant pas une commande ni un chiffre financier.",
+    "sources": [
+     {
+      "titre": "Vol inaugural pour le Tigre III !",
+      "source": "Avia news",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FOEw4Vi00V3l1X1lidmJyWTZib1ZDWmdxM2dyd1hlVGFUYng0S3FrU1BoLWRzRGxzOTVFM1hkNWpXOXYyNE1vcDUzdUdrdFRjRlNSZF92RTZKLUt6Qm11MXVDUW0zZWF5T2ZtQQ?oc=5",
+      "date": "2026-12-13T15:58+00:00"
+     },
+     {
+      "titre": "Airbus Helicopters : le Tigre Mk III entame ses essais en vol",
+      "source": "Le Journal de l’Aviation",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYTBQVXBPc3RFeHpJWUgxSEJjVWRmUVRHUW1kQUVQQWFGWVZrQW5JX05mOVo2UW94bnV2WF9TT3BjQm5yWmotTGhlM3lkWHB3SW5pTzdjSTVBdjhUUkRQSFYwU0NYcjdrUlZ0Y1RzdENVVE9waC1PbjBMTEhLUkd2ZmNubFdESy05NWZNeVU2cDBkM29kWDhrMEVHZHVtRTJJNVRHQ2FGSkJmMF9sX2F2eVI2Q05oNmNkQmM5aWxULV9uTlBweUQ3bjVpbGdJYldkLWYxNE4wMV9yTlBXMS1Fb18zV0dnaVp5ZEtDbA?oc=5",
+      "date": "2026-12-13T18:06+00:00"
+     }
+    ],
+    "date": "2026-12-13T18:06+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 338.65,
+   "devise": "USD",
+   "variation": -0.81,
+   "seance": "2026-12-11",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple vend des AirPods Pro qui corrigent l'audition dans plus de 100 pays, la France limitée au test auditif.",
+    "points": [
+     "Correction auditive des AirPods Pro",
+     "Disponible dans plus de 100 pays",
+     "France : test auditif uniquement"
+    ],
+    "note": 57,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Produit déjà commercialisé dans de nombreux pays, mais le cadre réglementaire français limite son déploiement, d'où un effet mesuré.",
+    "sources": [
+     {
+      "titre": "Apple vend des AirPods Pro qui corrigent l'audition dans plus de 100 pays, la France n'a autorisé que le test auditif",
+      "source": "JeChange",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOWJMbUNxMk95QUR5U1Qzc2MxMHIySDdoeWN4ajgzYTR0amlCR0hTM0lOWHc2QWRvN3hFR2FJWEN3UGZhSDVmUVZrc3JGLWNoV25JMmpoVkh4RmNXREp6WDFKQU5aZnczSkxlVXBVNGNYWmRTWENuaktnVGpxRVJIdzFYdVEwbGE1YkJYYmJRd1R2RGpBblloTEhzaFFER3BVQXF1RlVXMXp6aWhY?oc=5",
+      "date": "2026-12-14T05:49+00:00"
+     }
+    ],
+    "date": "2026-12-14T05:49+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 46.34,
+   "devise": "EUR",
+   "variation": -1.19,
+   "seance": "2026-12-11",
+   "nb_titres": 6
+  },
+  "BNP.PA": {
+   "prix": 91.5,
+   "devise": "EUR",
+   "variation": -1.58,
+   "seance": "2026-12-11",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Un tribunal de Dijon condamne BNP Paribas à rembourser plus de 25 000 € à un client victime d'une fraude bancaire.",
+    "points": [
+     "Condamnation pour fraude bancaire à Dijon",
+     "Remboursement de plus de 25 000 euros"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Décision de justice défavorable mais de montant modeste, sans effet financier notable pour le groupe ; elle peut toutefois peser sur la réputation de sa gestion des fraudes.",
+    "sources": [
+     {
+      "titre": "Fraude bancaire à Dijon : la justice condamne la BNP Paribas à rembourser plus de 25 000 euros",
+      "source": "Seven Radio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXV3UkFDYVgxX3oxcXRjS0NKdm1weFRCcnhKenRXa1NHZXRfTFlxMnVKTnBveWJsYnRHek1HZXZZSTlrZWk0SUtZcXJwMFhSZEp1OUQ4QzNRd2hjMU1FdUVidEFobm1fV3pRYmZHV1VISWRCTFNXM3gtNk9zR29GY3E3S0NBXzhEa1hid0pkRkVDVGp1bnFlQ2xtWXBuQW5aY3FlMzh4M3VYelNqeDBzdHd3Rll1Vk5ZYncxMTBjNHFGUUF4?oc=5",
+      "date": "2026-12-13T19:19+00:00"
+     },
+     {
+      "titre": "À Dijon, il découvre que plus de 25 000 euros ont disparu de son compte : sa banque lui réserve une mauvaise surprise",
+      "source": "Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbUJjNWhpc3U5S1pCdW9jTlF4OUpjSTJRUHR0RFQxSE1xMjliY2UwSzM1Mzh2c0d6dGRnUWpySUNnbVg1TklCTVlPQWVpdHByYXd0SmVSYlpZYWU5cTdCLVZZOUhEa2x1cTBibTE3Wk5kVFlZQXZFcHMxVC1NS2FJTWI3RVVNTGVkSjlWTXMwbktvX1JWWUhqNktBTzBEVWVHcEp0U1VZa2oweDQ1TVFHQ2xLUXVsdjM0WVQ0VEhIN3g1OU5KcFRScEZ2a3kyaEdjOHZrOXlwNFNRdUQxdDdBVmktc01JS1hzcDZTWUtXQ0xaSV92STRER2RsZl9kdU1wUmxqaUNpb0dKMEZn?oc=5",
+      "date": "2026-12-13T16:32+00:00"
+     }
+    ],
+    "date": "2026-12-13T19:19+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 45.64,
+   "devise": "EUR",
+   "variation": 0.42,
+   "seance": "2026-12-11",
+   "nb_titres": 13
+  },
+  "AVGO": {
+   "prix": 350.8,
+   "devise": "USD",
+   "variation": 8.72,
+   "seance": "2026-12-11",
+   "nb_titres": 4
+  },
+  "KO": {
+   "prix": 94.18,
+   "devise": "USD",
+   "variation": -1.05,
+   "seance": "2026-12-11",
+   "nb_titres": 4
+  },
+  "BN.PA": {
+   "prix": 67.9,
+   "devise": "EUR",
+   "variation": 1.28,
+   "seance": "2026-12-11",
+   "nb_titres": 2
+  },
+  "HIVE": {
+   "prix": 1.24,
+   "devise": "USD",
+   "variation": -2.36,
+   "seance": "2026-12-11",
+   "nb_titres": 7
+  },
+  "MC.PA": {
+   "prix": 388.0,
+   "devise": "EUR",
+   "variation": 0.34,
+   "seance": "2026-12-11",
+   "nb_titres": 2
+  },
+  "NVDA": {
+   "prix": 127.53,
+   "devise": "USD",
+   "variation": 1.56,
+   "seance": "2026-12-11",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Evercore abaisse son objectif de cours sur Nvidia à cause des risques de financement des neoclouds.",
+    "points": [
+     "Objectif de cours abaissé par Evercore",
+     "Risque : financement des neoclouds, clients clés de l'IA"
+    ],
+    "note": 36,
+    "libelle": "Négatif",
+    "pourquoi": "Un abaissement d'objectif de cours par un analyste pèse négativement sur le sentiment, mais l'effet reste modéré car il ne touche qu'un risque de financement indirect.",
+    "sources": [
+     {
+      "titre": "Evercore abaisse son objectif de cours sur Nvidia en raison des risques de financement des neoclouds",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVlpvaC1sQTRZVHhTMlM1S1JhLUNOUWJtbHNxT2lsenhzMk1WOUtzZXduUkQ1ak1tcGZYZGxPZVQ2LUs1M1M2SnNIdVBMdU96TmFyR1FadmRnOGRPamg2RXBZQUxsQm5za3g2RVdLWDZJSkJyUEhuUWhYWURFUWoyOXZsY2Uwc2RZT052a2Q3eVB4d3VDVnF2U0xqaU9BSGlFMnVsOHh4R0ZYdTRuREN5Vll3ZDh5b3BtVDdfaTZWWjdzN2ZxYnI1dDIwbUtoNGM0U1JOSk9OeXhBTHdsR3lDZUgzSzFaSG9WSGJYUA?oc=5",
+      "date": "2026-12-14T05:36+00:00"
+     }
+    ],
+    "date": "2026-12-14T05:36+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 15.82,
+   "devise": "EUR",
+   "variation": 1.61,
+   "seance": "2026-12-11",
+   "nb_titres": 1
+  },
+  "SAN.PA": {
+   "prix": 98.33,
+   "devise": "EUR",
+   "variation": 1.06,
+   "seance": "2026-12-11",
+   "nb_titres": 2
+  },
+  "SU.PA": {
+   "prix": 226.0,
+   "devise": "EUR",
+   "variation": -1.12,
+   "seance": "2026-12-11",
+   "nb_titres": 3
+  },
+  "TTE.PA": {
+   "prix": 76.13,
+   "devise": "EUR",
+   "variation": -4.56,
+   "seance": "2026-12-11",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "TotalEnergies cède à Perenco sa participation de 65% dans deux champs matures en République du Congo.",
+    "points": [
+     "Cession de 65% dans deux champs au Congo",
+     "Acquéreur : Perenco",
+     "Opération annoncée via Business Wire"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Cession d'actifs matures, opération de portefeuille classique aux effets financiers limités sur le cours. Nouvelle étape concrète non encore publiée par Lincoln.",
+    "sources": [
+     {
+      "titre": "TotalEnergies cède sa participation dans les champs matures de Yanga-Sendji",
+      "source": "Boursier.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSllXV2F2cnZ1NHdaR2FKaVFldVhZMlNXaHFlZ2xkemE3VHEtSkN1bXlZRVlhMTRrZWp0Rk54bGRDQlh1U05LVTVNcURjdVI5aHJJRjd3WTBJbWRSb1ZRQUlWWmRCMS02by1CMU8xeXhndkdROTJxLWZySmpPdC1aV3dlQ24tZ1d3aFdmVEpZdmxURnVpcVZUcnVhSDRsQUdaT2YxU2JwUEtMVVJOUjZlelg1R1pReHB6XzhCTFViaGs4UWwxS09kQkpmSGxuMzIwTlJr?oc=5",
+      "date": "2026-12-14T06:53+00:00"
+     },
+     {
+      "titre": "République du Congo : TotalEnergies cède sa participation dans les champs matures de Yanga-Sendji",
+      "source": "Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nZ1VhWlhkUExTRnc2QzBaT09meVp5NjJIZWNBc1ZOdGpOVGxJVjdJaTItMkpWWmpDbG9VVGxhNHJKeW12elZmcUJwLVNfRlJRUHotcHd4aEp3aW9IeHRmQlRpemI3VnM?oc=5",
+      "date": "2026-12-14T06:50+00:00"
+     },
+     {
+      "titre": "TotalEnergies va céder à Perenco sa participation de 65% dans deux champs en République du Congo",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNc0tSLUIyT0s4WUtta1JONjl2MThTWjZpWmVYQTlvbHRxZjZudkluOFZrRHFBTlVnSW8xa0w4UzJYSk1hMWNGamthMzVJZkNMOXV1VmxZYkxLT3FzSjRCMzQ4X0lvcGpaQ0VsXzIzZEZ4MkNmWEd6NmtnYThuQXgwTnJDZWNHTS1jUmc2cXFFSFItdXpfS2VZN01WMi1hNkxuQk1ST2VuR2lLcTNYU21SazRzd29wN0p0c0xUd09pNlNZZFQ3T1ZzaEtONXNEQ0Y5NlZJenlCNlVYMDVFSE1zMjFqb1hMMTJMUllaMkp5NjcyY0g4UDllemw3SEYxLXQ4dkE40gGIAkFVX3lxTE52RzJuX0VZODRWWkFpSDUwS0htckhMb3VHcnZkd0Z5cVhuWXVoTUduWTlyQ3RuMFpJdFMwYTBQOUdNdkhtQlVsZUZYM0l3RXhoOXVjRXNrLTBlbTd0Zmh4TlY0U19tZnFKaldoUWp1Yk5CRjNJWjE3eGcyTU1fT2tlbTBWTnNxd1R2WXFnRUkycnJPUW9hbmh1WW0tUjFrQ2tGUlNOMVRTS0JzdlBkdEVtZEVpTjdOMXBadFhnZHBCbGgzYWtncEd1amlXT3JPREZYbW5uSUZSWjlVODFIeWtsQ0puV3F5MG1pczdZLUxnaktIQnNUVjVNMEZoR2tOc2F6MnRrWEthZw?oc=5",
+      "date": "2026-12-14T06:45+00:00"
+     }
+    ],
+    "date": "2026-12-14T06:53+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 118.7,
+   "devise": "EUR",
+   "variation": 0.38,
+   "seance": "2026-12-11",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Candidature de Vinci à la concession du deuxième aéroport d'Istanbul, selon La Lettre de l'Expansion.",
+    "points": [
+     "Vinci est candidat à la concession du 2e aéroport d'Istanbul",
+     "Les titres ne donnent ni décision ni montant"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Une candidature à un grand projet aéroportuaire est un signal positif pour Vinci Airports, mais sans attribution confirmée l'effet reste modéré.",
+    "sources": [
+     {
+      "titre": "Vinci candidat à la concession du deuxième aéroport d'Istanbul",
+      "source": "La Lettre de l'Expansion",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDJTeUNhYTJMbVlWb2F1dy0yRFNEa1A0VDJtOWp0dFNIQWQ0XzVZaEkza2pFZzhXS0p1N3VLcUxUVTZMd1l1dnZBdXRsVEJYLVdhM0I2VFNoTjFqWVZxbHJoNU1fbm1GWEQ5NlNxcG5BeU9oaU1hZXBRaTE5WFl4elFrMkNmLUNES2hJRm81S0FTX3JqOVlBQTlGWGJYQmh4VWQwRlFBUE9idl82U2dMbENUVQ?oc=5",
+      "date": "2026-12-14T04:55+00:00"
+     }
+    ],
+    "date": "2026-12-14T04:55+00:00"
+   }
+  },
+  "V": {
+   "prix": 429.4,
+   "devise": "USD",
+   "variation": -0.26,
+   "seance": "2026-12-11",
+   "nb_titres": 0
+  }
+ }
+}
