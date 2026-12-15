@@ -1,0 +1,383 @@
+{
+ "jour": "2026-12-15",
+ "genere_le": "2026-12-15T06:28+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-14T14:28+00:00",
+  "fin": "2026-12-15T06:28+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 184.82,
+   "devise": "EUR",
+   "variation": -0.96,
+   "seance": "2026-12-14",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 200.5,
+   "devise": "EUR",
+   "variation": -0.32,
+   "seance": "2026-12-14",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Airbus projette une nouvelle année record de production de l'A220 sur son site près de Montréal.",
+    "points": [
+     "Année record prévue pour la production de l'A220",
+     "Site près de Montréal, au Canada"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Prévision de production portée par Airbus lui-même, signe de demande soutenue pour l'A220, sans effet chiffré ni nouvelle commande annoncée.",
+    "sources": [
+     {
+      "titre": "«C’est un mini-Toulouse» : sur son site près de Montréal, Airbus projette une nouvelle année record pour la production de l’A220",
+      "source": "L'Usine Nouvelle",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYnQxQjJYb2NfOFJBaUUzeTQ4b1poSFgxd2dpaEt0YktvTFBuMHhvVnl5akdIblV5WjB1RWtCR25sWU5JMWVBbEgwWG5Ebk5pbmJjMDJkclRXdEM4SFBSc1BJd0VKNHRmUDFHMDBNV0o3aXZBZTJZMEQzYTJXak1JRlpEazIxLTZ1X0tvNGNhSFNNMGFJZkNyOGE4WGxPdkszR0N0Unk1MVJ5NklCWU4zZXMxdHFHTl9sVVpJaHZvWTRlbXQ5Yzc0eDRhZGVSSlpKcGhLTjVQWjEtTHdKeUtmeWZYcEc5czU3dDBJTjk0empIZGlQdW83aFdvMmlNcnBTWTZLOHZMUlNrbGNIQm85QnEwdjhSWEUwVGRkcThB?oc=5",
+      "date": "2026-12-15T04:00+00:00"
+     }
+    ],
+    "date": "2026-12-15T04:00+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 332.67,
+   "devise": "USD",
+   "variation": -1.77,
+   "seance": "2026-12-14",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Lancement en Chine d'Apple Intelligence avec iOS 27.3, sur un marché clé pour l'iPhone.",
+    "points": [
+     "Apple Intelligence disponible en Chine avec iOS 27.3",
+     "Expansion d'une fonction IA sur un marché majeur pour l'iPhone"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "L'ouverture d'une grande fonction IA en Chine élargit l'usage de l'iPhone sur un marché important, avec un effet positif modéré. Les autres titres sont des mises à jour ou des commentaires sans effet net.",
+    "sources": [
+     {
+      "titre": "Apple Intelligence arrive en Chine avec iOS 27.3",
+      "source": "AppSystem",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qMUJyWVpIVXgtcU9YdEtTOFFCNVdMNzM0ZWdlSnVCS2ZBaFprLVNZbjNldkp1aDFxdGZTdklHMXVkcGtoYUhjeWVSSlZidGVvcHBqTlpGY2RKMTRoTlpIVEpOcjRfZDNiTDZsdUhQMXBEd0Ix?oc=5",
+      "date": "2026-12-15T02:28+00:00"
+     }
+    ],
+    "date": "2026-12-15T02:28+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 46.38,
+   "devise": "EUR",
+   "variation": -1.11,
+   "seance": "2026-12-14",
+   "nb_titres": 5
+  },
+  "BNP.PA": {
+   "prix": 91.75,
+   "devise": "EUR",
+   "variation": -1.31,
+   "seance": "2026-12-14"
+  },
+  "EN.PA": {
+   "prix": 45.98,
+   "devise": "EUR",
+   "variation": 1.17,
+   "seance": "2026-12-14",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "Bouygues et Vinci lancent une opération mixte de 232 logements au Grand Matabiau quai d'Oc.",
+    "points": [
+     "Opération mixte de 232 logements",
+     "Menée conjointement avec Vinci"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouveau projet immobilier concret pour Bouygues, dont l'effet sur les résultats reste limité à ce stade, d'où une note proche du neutre.",
+    "sources": [
+     {
+      "titre": "Grand Matabiau quai d’Oc : Bouygues et Vinci lancent une opération mixte de 232 logements",
+      "source": "La Lettre M",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTBtbkJMZlBOMlE3a25lTVpLT1dla3l1OXlHbVhyQnY3TUNRWWVVSWsxV0lNWnlWMkZ3TnllV1ZhYVJDcUtJLTVwT0N3Z2U1ZlROMkZfWHBENkw3bXpWd0lnczJMWnB1SEtLM1dHZ0wtcGpsT2dQQl9rUzdGMU5CT1pGRHNtdmFucjNRNE5DRDQwUTByUHpUY2t5OVRfRXBhd2lURjZrU3lvZ19GNzQ1dk5ENjFWa0gyRWJ4cWpOMA?oc=5",
+      "date": "2026-12-15T05:34+00:00"
+     }
+    ],
+    "date": "2026-12-15T05:34+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 348.12,
+   "devise": "USD",
+   "variation": -0.76,
+   "seance": "2026-12-14",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Red Wood Investments abaisse sa recommandation sur Broadcom de Buy à Hold.",
+    "points": [
+     "Recommandation passée de Buy à Hold",
+     "Intervient après la hausse de prévision IA déjà publiée"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Une dégradation d'analyste pèse légèrement sur le titre, mais l'effet reste limité car la hausse de prévision IA est déjà connue et intégrée.",
+    "sources": [
+     {
+      "titre": "Broadcom : Red Wood Investments passe de Buy à Hold",
+      "source": "NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2FBNnFvd0llanpzREg1R3RDYnBpQzZreFV1R2pmN0dvV1BiWmgyMlVVRHZIYmRERXYzbmllcDNZYkR5dnIxNGlZUVgxN1hzWEFoWGRWOHBuWnU2OUp0VkVyNmV1bFhKTlFYNzlYUmVmd1NpT1JrcmtaN29IQWQ1N21oSkhOV3N3RGxIRjZwQVIyQTI2ZkFTMmFFMjlsQkU?oc=5",
+      "date": "2026-12-14T17:58+00:00"
+     }
+    ],
+    "date": "2026-12-14T17:58+00:00"
+   }
+  },
+  "KO": {
+   "prix": 93.43,
+   "devise": "USD",
+   "variation": -0.8,
+   "seance": "2026-12-14",
+   "nb_titres": 4
+  },
+  "BN.PA": {
+   "prix": 67.56,
+   "devise": "EUR",
+   "variation": 0.78,
+   "seance": "2026-12-14",
+   "nb_titres": 3
+  },
+  "HIVE": {
+   "prix": 1.24,
+   "devise": "USD",
+   "variation": -0.0,
+   "seance": "2026-12-14",
+   "nb_titres": 2
+  },
+  "MC.PA": {
+   "prix": 380.55,
+   "devise": "EUR",
+   "variation": -1.59,
+   "seance": "2026-12-14",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Barclays dégrade LVMH à « pondération neutre » et redoute de nouvelles turbulences dans le luxe en 2027.",
+    "points": [
+     "Recommandation passée de « surpondérer » à « pondération neutre »",
+     "Barclays cible aussi Hermès",
+     "Turbulences attendues dans le luxe en 2027"
+    ],
+    "note": 32,
+    "libelle": "Négatif",
+    "pourquoi": "Une dégradation d'analyste signale un regard moins favorable sur le groupe, sans remettre en cause ses résultats publiés. L'effet reste modéré.",
+    "sources": [
+     {
+      "titre": "LVMH dégradé de \"surpondérer\" à \"pondération neutre\" par Barclays",
+      "source": "ABC Bourse",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT25tZUFrNTQtQ29LUHQ1cnpVeGFfMURNZkdDbjV1aEFlazNyMlBwVWx4X045anlmdExFZjBzNklFTjdrVE5nRmJ1LXpiNENMV3Rsa2xkS3RVRDVyVVFIV0EtY3F4Zlc4eDlyLXkzYWdmZWN3RUpDUE9Ib2tzYkZuN2NoVllnQlBXOTU2M2Q5SF9zNGhhYS1ua2dCT2lfX0JSbjBxWg?oc=5",
+      "date": "2026-12-14T14:45+00:00"
+     },
+     {
+      "titre": "L'année noire se poursuit pour LVMH, Barclays abaisse son conseil",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXgxLWNYTTJaaFVCenFGWUw4bU1xSUEzZkdZdEI3LXFQdF8tSmlYUVhoR29ESHh1bEVFYlVJNVM4Y29veUwwNnJMcm44dmRzRTZBcVpHWWdCQWtrakkxbno5emNGVjUzQVl1dHMtM2V3WW1TV25Kdm5QOUowY0dDcjk3QThMZXlObGk3ck80VmFfOEFIRHpmR09mYWtlV1hVRnNvNjZ3MEFRdDM1eTNzOF96ZnA2SlJnNWpiNzNEMnQ4V0k?oc=5",
+      "date": "2026-12-14T15:17+00:00"
+     },
+     {
+      "titre": "Barclays redoute de nouvelles turbulences dans le luxe et cible Hermès et LVMH",
+      "source": "FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRWsyZVBiQlhxV1RscWdoTWtGTC1uZjRPNzVJUHBVYnhrOTlyZUxHZVM4UXVVREV6ZnZNdDhVRnFYRWthdEZvdzhObS1pYlFzUm9ycVBWWURHd1VrQXhpU1dzZUNRZURHMUczY29CZVd1c0dQOHN3bDhROF9vZDRyaHdyUjZoMHlwdkFMWUJLTkUyQnhsZmstZHhrdFR3cnBDZG93MndzMlRwM3NBTk8wbF9WeTdlWnFFWGEyYWo2TTJ3akNk?oc=5",
+      "date": "2026-12-14T16:08+00:00"
+     }
+    ],
+    "date": "2026-12-14T16:08+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 123.62,
+   "devise": "USD",
+   "variation": -3.07,
+   "seance": "2026-12-14",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Nvidia suspend les livraisons en Chine de certaines puces IA conformes aux règles américaines, selon des sources.",
+    "points": [
+     "Puces IA conformes aux règles d'export américaines concernées",
+     "Information issue de sources, non confirmée officiellement",
+     "Accord de délai de paiement d'un an accordé à Amazon"
+    ],
+    "note": 32,
+    "libelle": "Négatif",
+    "pourquoi": "La suspension de livraisons vers la Chine, deuxième marché pour l'IA, réduit les ventes futures et renforce le risque réglementaire déjà signalé ces derniers jours.",
+    "sources": [
+     {
+      "titre": "Nvidia suspend les livraisons vers la Chine de puces d'IA non visées par des restrictions-sources",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYm9Rdm94bXlzYnNvRUZOeW42SVV0R0FINnBZT3lNX1J0ZUVJVXJfR3FONXhBVG0tWXlNd3pZV19sUWFUNHVidmdEcXZXNmVvZFQ0bGk0WEhrdzJvV3dza3B3T1JEa2R2ZERUalFFdDUtR05lTlk3Ym1SYWNIdG9VV3ZaRUtGa3Myc2pKMm1kUi1rdklpOFVrTzZkY0NyLXhiWUtfcUFPb1ZfZkw4RE1TZnVEZHEtNU16VDRsMml6RVJ5WEFMbDlSUkNuZ2lUU1JsMkkyX0QzS2VhdldDVjM0ZVIxZ3U1UVBNUy1haXh1bw?oc=5",
+      "date": "2026-12-15T05:37+00:00"
+     },
+     {
+      "titre": "Nvidia suspend les livraisons en Chine de puces d’intelligence artificielle conformes aux règles américaines d’exportation, selon des sources",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUkViSmNzc3VWLTQxMVg3WlkxQVVydW9QanQ1Xy1LbXdtM2w2T3BCN05EMWM2MGVTWGQxUDVVMm5rMmN1LXdpdFBkMXRsc0NMbTlJQmZCS2pEUVN1bE40VVB0MDJ4RWlyR2g5RVBoTzZyV3JpYXlCS1JfUlBjM1MtSlowVHZZTzF6S3NnbUQ3RHFKNUpCb0tRVDFYU3VEQVJ0UmhIcGI2bkljWTB3U3ZKWUVPdGdSX0ZjSmtuYlBZOHpkajV2TDlUdW05VEVyNUt3Mkc2WG50RllzLXN4T0Z1dG05YlV1Z1hxaVI0Y1UyLWk?oc=5",
+      "date": "2026-12-15T05:08+00:00"
+     },
+     {
+      "titre": "Nvidia suspend ses livraisons de puces IA conformes aux règles américaines",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGpvU3FHV0dscTlpVXF6aXRzN0ZILVlqVTFNUkYtbDV5aDlteHJ6b3ltMjN3WEpvQ3VRRHBLX1gxMnVIVXZ1c3lJMjM1Y2FNRm16RncyVGVUd3V0SDdyM0NmcVBnMDRNcjZJOFZWaUdnNkpncjRLd1pINXliQ0x4RjRjU1lxTTJEWktOTXBpZGtIR2xIQ2xScEtNTmZQa1FhbnRYdE5FTVpzYTdMUzNOSGZHMDlNclhUcHJaMG1yTjl1dWZFQnFPdFR3?oc=5",
+      "date": "2026-12-15T05:23+00:00"
+     }
+    ],
+    "date": "2026-12-15T05:37+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 16.2,
+   "devise": "EUR",
+   "variation": 4.01,
+   "seance": "2026-12-14",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "Sa filiale Globecast est visée par un piratage présumé, dont l'ampleur et les conséquences restent à préciser.",
+    "points": [
+     "Piratage présumé chez Globecast, filiale d'Orange",
+     "Ampleur et impact financier non précisés"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Incident de cybersécurité présumé dans une filiale : risque réputationnel et coûts possibles, mais effet probablement limité à ce stade.",
+    "sources": [
+     {
+      "titre": "Orange : sa filiale Globecast visée par un piratage présumé",
+      "source": "FrenchBreaches",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXRFSjlzcXZmNHlKakcyMDBNdjFTR3ZvUnZVZHJvQWk0eEF3LXhrTzY1eUtYTXBxT1p3N1dnaUd4UWJNVjVEWG10S3ZxMFdUMlRxWjBNQ2J0WnF3aG5ma1lPenNCYThKb09mcjFwSmh4bkVFLW44SWlGeWRzUjQzM3AtWGMxNGJoc0pZQ2Z5YmdhNG9GMjlXeDBUMzR3YUk?oc=5",
+      "date": "2026-12-14T16:21+00:00"
+     }
+    ],
+    "date": "2026-12-14T16:21+00:00"
+   }
+  },
+  "SAN.PA": {
+   "prix": 98.24,
+   "devise": "EUR",
+   "variation": 0.97,
+   "seance": "2026-12-14",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "Khadija Ben Hammada est nommée Chief People Officer, en charge des ressources humaines du groupe.",
+    "points": [
+     "Nomination au poste de Chief People Officer",
+     "Changement de dirigeant au niveau du groupe"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Nomination d'un dirigeant RH sans effet annoncé sur les résultats ou la stratégie, donc impact boursier limité.",
+    "sources": [
+     {
+      "titre": "PARIS : Sanofi nomme Khadija BEN HAMMADA au poste de Chief People Officer",
+      "source": "Presse Agence",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQWRXT3dkR1YxOGZtLVdpYTFTOXcxNFpYWjE1bk9qTk04UGU4dElnT3RiWU1CcHo3R0djZEdxMTlleHJBVk1DME1pZEdzTjNpV3V0YkxpajJPbEtKcEIxd2YtU3M1YW1jZndkWXIwOTd4UUhIQ3NLWDVqTUUxZGt4YS13UlhDMHMzaVVNc3N1NGdJLUNGN2l2VTdYUjA?oc=5",
+      "date": "2026-12-15T00:00+00:00"
+     }
+    ],
+    "date": "2026-12-15T00:00+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 227.25,
+   "devise": "EUR",
+   "variation": -0.57,
+   "seance": "2026-12-14",
+   "nb_titres": 8,
+   "actu": {
+    "resume": "Barclays dégrade Schneider Electric à pondération de marché et abaisse son objectif de cours de 326 à 256 EUR.",
+    "points": [
+     "Recommandation : surpondérer → pondération de marché",
+     "Objectif de cours : 326 → 256 EUR (-21 %)"
+    ],
+    "note": 30,
+    "libelle": "Négatif",
+    "pourquoi": "Un changement de recommandation de Barclays et une forte baisse d'objectif signalent un avis plus prudent, sans remettre en cause l'activité. L'effet est net mais pas majeur.",
+    "sources": [
+     {
+      "titre": "Schneider Electric : Barclays dégrade sa recommandation de surpondérer à pondération de marché et abaisse son objectif de cours de 326 à 256 EUR.",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLTZZLUpNVlZ4TTNHWmYydURUTG5EZXI5c3hLd09OQUdqVTNoZGlqNjhjUDUzRDVYQXRHY2lheW1kTlhzSEEyNTlMT0pTeW1STE01b3VDNktQdGg2c2FTNGlXdm40Nm5jSnFJWDBOWnhKZEZfUTZvcG41STJBaDBDa1p3b2VkQmVVNkJpNUNhVlFodUxPUzJTeW5kZm16T2JxWFNMU0dtVjhld2FOelplZ0RNSWlvd0VfNHZtMTFrTkZVZWN6aURyTGpobWpyLXZBN2lOcjlvMVc2NU5hcEhGSWZQc2R5dzlfLUtVZ2pCbw?oc=5",
+      "date": "2026-12-15T05:31+00:00"
+     },
+     {
+      "titre": "Schneider Electric SE : Barclays révise son opinion et passe à neutre",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOWZfSm1LeTNBQi1LSjRMZWY2dk92WXI4LVVnSXA5YUU4Wmgwa29rVzZhX2xIeUlwXzJXZkRDMm1iUFRyOEJmdHdINXliVldBX3ktYUJ2MER2RWlRcVJ5cHRZdW9kRFUtY2JFUnBkdXhyZEZGNkJObUJ6bVI1emRhT2MzdC1mQW1PMVNUWjk1WGgwaTAzbDA3UDlsdHYwTEc0MUNzbUM1eS1hN1MwbVVzQXU0dW5ON1h5M1VXanVVYUpmMFV3N3c?oc=5",
+      "date": "2026-12-14T19:58+00:00"
+     }
+    ],
+    "date": "2026-12-15T05:31+00:00"
+   }
+  },
+  "TTE.PA": {
+   "prix": 76.0,
+   "devise": "EUR",
+   "variation": -4.73,
+   "seance": "2026-12-14",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "TotalEnergies porte sa participation dans Casa dos Ventos de 34 % à 49 %.",
+    "points": [
+     "Participation portée de 34 % à 49 %",
+     "Effet financier non précisé dans les titres"
+    ],
+    "note": 56,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Hausse de participation dans une filiale d'énergies renouvelables, nouvelle étape concrète mais impact financier non chiffré, donc effet modéré.",
+    "sources": [
+     {
+      "titre": "TotalEnergies porte sa participation dans Casa dos Ventos de 34% à 49%",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFVWTEE1TzlwWG56eDZqcXRQYVZtTnBmYnFKbWdYN180NDlwUVBjNE5UQ2tMdXJNUFNQLUEzZTlLMmFkTWx1QXR3ZTZseFJaZ1Vlckc3amlJT01wMnVzazRkTU9mSFA1VDJRQ2JaRXEyM3FSbFZsZlNUNG1QV2hCZGlPYzBVMVlUWGJubzF3Ylh6am5Eb1M0b1NXNW9RYnBwc2otVHhCYVVzNVVrOHRJSmV1RjRxdEVXODhKb0pGaFBhZHE3WnppZA?oc=5",
+      "date": "2026-12-15T05:01+00:00"
+     }
+    ],
+    "date": "2026-12-15T05:01+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 119.4,
+   "devise": "EUR",
+   "variation": 0.97,
+   "seance": "2026-12-14",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Un consortium mené par Vinci décroche auprès d'ADP un contrat de 383 M€ pour moderniser Roissy.",
+    "points": [
+     "Contrat de 383 M€ attribué par Groupe ADP",
+     "Modernisation de l'aéroport Roissy-Charles-de-Gaulle"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouveau contrat important de construction d'infrastructures, qui renforce le carnet de commandes de Vinci. L'effet reste modéré compte tenu de sa taille par rapport au groupe.",
+    "sources": [
+     {
+      "titre": "Vinci décroche 383 millions d'euros auprès d'ADP pour moderniser Roissy",
+      "source": "ABC Bourse",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlpkQUZrd0pJX2dyUVF2ZjFJTWJsQXlKVTVRX09GUVBwQ0RTYk8zbmlnOWhVTnZEY3Buems0b05nN0VNLTdCaDZUMXVaNW90TjhjT2xldTZZSGh6c1dOSGE3TEtycVNxci1VTHViN1RMODhTc2hBYzRoOEE2aWFlblRWRjN0YThjcWFWcVNLNlV6djc5Z3VQZ2w2enI5T3Q2TE12SnNlcGpTbkcwRk4zekZ3?oc=5",
+      "date": "2026-12-15T06:09+00:00"
+     },
+     {
+      "titre": "Un consortium mené par Vinci décroche un contrat de construction d’infrastructures auprès de Groupe ADP",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT0s3SjVTN1FpdVR1LU9lMU1FLTl1a1FqS1otWUl0amgyMlZBR0R2eEszS093UHhLRmYtUVlYS1owYjU2V0ZhVjFkeWxWSEV3ZDF3V1F5dFhObUVuNlFkU2F6bHI0dzZfNDVqLUdGUUF1RTF3dnBwYUduTm44MUtXdjNsbU51SEI4cWJzZk9Oa281TndZb20wR25GTm03Nm9GRHRNdE16aVdLM09PdXZjeUEyMXBMSlBjWWVkVy1tMDFrWF9QS29Cb0xIT0E0cVNDMEVGSjFYdk1FWVp4dkpISmd0RUtQSlpmTG45bXFOWDVIZw?oc=5",
+      "date": "2026-12-15T04:38+00:00"
+     }
+    ],
+    "date": "2026-12-15T06:09+00:00"
+   }
+  },
+  "V": {
+   "prix": 428.69,
+   "devise": "USD",
+   "variation": -0.17,
+   "seance": "2026-12-14",
+   "nb_titres": 0
+  }
+ }
+}
