@@ -1,0 +1,415 @@
+{
+ "jour": "2026-12-16",
+ "genere_le": "2026-12-16T16:32+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-16T00:32+00:00",
+  "fin": "2026-12-16T16:32+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 181.84,
+   "devise": "EUR",
+   "variation": -1.48,
+   "seance": "2026-12-16",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 195.42,
+   "devise": "EUR",
+   "variation": -2.34,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Goldman Sachs abaisse ses prévisions de livraisons d'Airbus pour 2026, un signal de pression sur la cadence.",
+    "points": [
+     "Prévisions de livraisons 2026 revues à la baisse par Goldman Sachs",
+     "Impact direct sur les attentes de livraisons et de résultats du constructeur"
+    ],
+    "note": 36,
+    "libelle": "Négatif",
+    "pourquoi": "Une baisse de prévisions d'un analyste influente pèse sur les attentes de livraisons et donc sur le cours, sans constituer une annonce officielle de l'entreprise.",
+    "sources": [
+     {
+      "titre": "Goldman Sachs abaisse ses prévisions de livraisons Airbus pour 2026",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW51ajNQdFNNUF9oQ1A2WWdGeWktbXlMRF9aaUF5dndjQ1Y2OVZwQWc2Y1ZocEdIOExDNDJhdUt6RVRyWml3cjU4UDBFbEh5WmZGYzVNbkF5QVB6a3QxUlU1Q0gyUU90SEtvUmN1MUNUWFg3c1k2ckJUQ1MyejRnZElHdHpFazRaVWg2TjVKMklIQkhZQUd2RFNTb0VweV9XVTJLdVN4eVVuQnFRUkd1SkZtN09Sd1ZTV1BmWkFSYjg?oc=5",
+      "date": "2026-12-16T11:50+00:00"
+     }
+    ],
+    "date": "2026-12-16T11:50+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 324.57,
+   "devise": "USD",
+   "variation": -0.95,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple signe un accord de 8,5 Md$ avec Micron pour sécuriser de la mémoire fabriquée aux États-Unis.",
+    "points": [
+     "Accord de 8,5 milliards de dollars avec Micron",
+     "Mémoire fabriquée aux États-Unis pour les modems 5G dès 2028",
+     "Sécurise l'approvisionnement en composants"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Un contrat d'approvisionnement de très grande taille sécurise les composants d'Apple et soutient sa chaîne de production américaine. L'effet reste toutefois limité à moyen terme, car les livraisons débutent en 2028.",
+    "sources": [
+     {
+      "titre": "Apple sécurise la mémoire de ses modems avec un accord de 8,5 Md$ avec Micron",
+      "source": "Le Monde Informatique",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkhucUZCMGZJMDNNQkNmRHM0U056dTBXOERveVRIMHAzaE1Mbl8yY0hKMm5fOW5aTm0wbDRKdm50UnQ3QmJTdUstRGRFenQ3Um1LSjJ5OFRFY3dYS01Td1VxYmktNGlGN3Q5MDkwTmxVRXJwVE9sTjVaY3U2ZmFMWUxRcm1jRWhNc2UyMWhpZzJWUzhLR3VDYlNFc0prTlNRUlgzbUJhb2pSalpYa2NYVlBjb1hfYmhObC1RTmxrcWl4LURwSURPQUsyZVo?oc=5",
+      "date": "2026-12-16T16:19+00:00"
+     },
+     {
+      "titre": "Apple passe un accord à 8,5 milliards de dollars avec Micron pour de la mémoire américaine",
+      "source": "MacGeneration",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR1BfRExjdDhPOEdoMy1sNlcweHEzR0pjdnllNnZBamlGcTljSy1wLUktVUczeE1EYzZMVk93VF9CUFVXcmRKbDFXMWg0ZU5FZjRqZ2w2YmVBSnB3ZDJjU1ZUMC1Dc1k1dmt1RDJmTEJIenZxM0pISUw3UXFCMUN2enUtZm9LRVJvU2xWNEdrWkNyZFBFU0pqalhoZVRSLWVDRHEtemd6RDk3ZTdyeVJMSXcwNTdWNnNNUG43UVY3V21ZVjJHWHc?oc=5",
+      "date": "2026-12-16T15:40+00:00"
+     },
+     {
+      "titre": "Micron dévoile un accord de 8,5 milliards de dollars d'achats de puces par Apple, l'action bondit",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd28xWjM4S3JfNVBNdTNMcTF4QVhnVVh5MFlMRFJ6WElqaWxOV3NZVTNXOHFFUmZ1RnFBeHE4cnBoWEF1cWdFeWlTY2NoRmJOemFUcnJmaHFUWk16RGhsa2dNRTM5YjNNV0ZwaUo0OG04SVpaRGQ4Y1BIU01CYXJZcjJieEtjS0xWWHZxNEJGajI2N3ZvaHBEX3hkaElUNktiZi1rMERkdFMwdnM4ZWtheDd4aWFQVlVjSzNuNXVvaDBnQ054UjFqaW5hbGpOa0tQYk4zY2RBWFRRM2RIZWhCYmVyNUJrZm93OE00blNR?oc=5",
+      "date": "2026-12-16T15:27+00:00"
+     }
+    ],
+    "date": "2026-12-16T16:19+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 45.85,
+   "devise": "EUR",
+   "variation": -0.35,
+   "seance": "2026-12-16",
+   "nb_titres": 13,
+   "actu": {
+    "resume": "Assurance voyage de loisirs chez AXA Partners : hausse de 61 %, davantage de destinations européennes.",
+    "points": [
+     "Hausse de 61 % de l'assurance voyage de loisirs",
+     "Davantage de destinations européennes couvertes"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Croissance commerciale solide dans une filiale, mais effet limité à un segment, sans impact chiffré sur le groupe.",
+    "sources": [
+     {
+      "titre": "AXA Partners enregistre une hausse de 61 % dans l’assurance voyage de loisirs et davantage de destinations européennes",
+      "source": "Demócrata",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQl9BQ1hoaEZMRGQ3aUxsODJiRFItT211cUVLeGRaeW5HbWc2YzlKVHBEN2luRzBWcWQwR3c1RDhNMXRfQmpzbS1jeDBiQ3poQ25XZUdwSzliQWdGa3N3OUNXMzdidXEwT0pJclVGS1pva2JLSEQwMUkycmU5bUo2Nzczb0Z3cldKNzVXUFlXaGpiSW5HWkhMVi1BTzBNMUJEaUZ2V1hfX1lIbHo3TWY4SHBUc3J0aUxKZVhNN0kzVHhneEVjYWo3LWYxcEl6S2RNd0NJaXFvNWozYy00YkRqTlBybVFqUGpwS1HSAe8BQVVfeXFMUDFySWNmZVo2bXJ5NXNwSjMtV2dLeUU3czNXMEJMNE4xS0dMTmVOUU90U0xIQzJOUzFBQnhuak1xSW5zdEQyelhmSTAwdVBvdWFTbHFfaUQwNzlFbklTT243c18zbmFfVmdXcVM2cmVTM0dZTTZqX1d0NklzQk1UQk95d0VMODA2TWFveFhiOWZkLTFoNjctcWh6LWhWdzBfR2FQR3hqbDdpV0tYc2JMUDlwY09xTTdWNUhoSEJWQWJ6N3VlS2JHa2tWUzRNZGg3YUpjSmp3dVpGX00zNEw3LUpkdlo0UXI2RmhtMjRwWjg?oc=5",
+      "date": "2026-12-16T09:32+00:00"
+     }
+    ],
+    "date": "2026-12-16T09:32+00:00"
+   }
+  },
+  "BNP.PA": {
+   "prix": 89.19,
+   "devise": "EUR",
+   "variation": -1.05,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Revenus en forte croissance et frais généraux en hausse plus limitée sur la période, selon Les Echos.",
+    "points": [
+     "Revenus en forte croissance",
+     "Frais généraux en hausse plus limitée"
+    ],
+    "note": 68,
+    "libelle": "Positif",
+    "pourquoi": "Une forte croissance des revenus combinée à une meilleure maîtrise des coûts est favorable à la rentabilité, même si les titres ne donnent pas de chiffres précis.",
+    "sources": [
+     {
+      "titre": "BNP Paribas, des revenus en forte croissance avec des frais généraux en hausse plus limitée",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNa2hRYy14YW1ORWpqYzJVN1lpZkEwdkJZV2diUkFkN2NtZllqdzNnVHF0Unl5Mm5FLTNWTW9IUGFVT21JbGdhb1g1QzZEU213WFRzeHd0R0plOFFaTE5zTVdrWVpZR3B3aGp5TkF4alQ3ZEFTUFJRRno1WWJRV2I5UHVXNXl3T05jN2lua0NvOFlBNzJrQndFcG5wZXF1YlpfaVN0YnU0czFJdTVkekZRZjF5X29FUW9URHB1bmc1bEt5UzZhbTYzN0ZOVlZjRVJpejk4bkZZN3I0TjRnalN3QUNrVE1pbjU3ZU1qN19BdERBeXVjeVE?oc=5",
+      "date": "2026-12-16T12:45+00:00"
+     }
+    ],
+    "date": "2026-12-16T12:45+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 45.41,
+   "devise": "EUR",
+   "variation": -0.59,
+   "seance": "2026-12-16",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Un accord de principe est trouvé entre SFR, Bouygues, Free et Orange pour protéger les salariés.",
+    "points": [
+     "Accord de principe entre les quatre opérateurs",
+     "Objectif : protéger les salariés"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Accord social de principe, sans effet financier chiffré annoncé pour Bouygues ; impact faible sur le cours.",
+    "sources": [
+     {
+      "titre": "SFR : un accord de principe trouvé avec Bouygues, Free et Orange pour protéger les salariés",
+      "source": "Univers Freebox",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN2VIUDNOWENMc1h2R0M2WjEyZ1cwSEJqN3JnOFRabHU0WllVX20zRXRLUnRXY1NOVEllT0xDWnRZdmtGSnlMbWdiRU1MNlZDZ09PR0dTVEotYjZYM0R6VnVlWFQxei1adDB5eUUxV1lqLTBBLWRXbkRPdkJ4QnlRUXdwZHYyY01SME5INUVQQy1FQzYxanpvMFJNbzZDMVpWcGVrUTRMVVJZSzVLM0JGcVhicmw1dTNOeGFrR2NvSjVyOVA2UzVrVlQ1WUZSdk3SAdQBQVVfeXFMTlgtSFBPNFRvNmptbU5EZmlpVDNQSjQyU2Q0ZFlFcnBneXhNZ2lRZU9jWkFOd0JUbk9ROHFsTGlhOWhKaTBXNFZTbXZzRnhSLXppT0RMeU5qRTVkUFZ1UkNWMGdrOUdOTjhfcEUzOEdXaUhCWm5NSXhremdvR01jU0NqYjlKX0JGQ0NISGQwcHhIb1o5dDZMQkZhZFNsand1YUtNWS00Nm84OXJueVhST0RDbkVOTElseEw4ZWtabWVkVGpETnZnR0Z3TTJyWTFrdDdFNEg?oc=5",
+      "date": "2026-12-16T10:03+00:00"
+     }
+    ],
+    "date": "2026-12-16T10:03+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 353.28,
+   "devise": "USD",
+   "variation": 0.95,
+   "seance": "2026-12-16",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Broadcom investit 5 millions de dollars dans la start-up de puces photoniques Hyperlight.",
+    "points": [
+     "Montant investi : 5 M$",
+     "Cible : start-up de puces photoniques Hyperlight"
+    ],
+    "note": 53,
+    "libelle": "Neutre",
+    "pourquoi": "Investissement modeste dans une jeune pousse, sans effet financier notable pour un groupe de cette taille. La nouvelle reste d'impact faible sur le cours.",
+    "sources": [
+     {
+      "titre": "Broadcom investit 5 millions de dollars dans la start-up de puces photoniques Hyperlight",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYUs4XzhVN2VFcno1WmJfd2V2dERId1JNd01ySmJ4SzdTM3JWME16NGR2eVZYOXVKeEtyc2FWQjQ3bVA3YU8ybHkzUTBhU2lLTDkyLW1OaEVzcUFrVmJXWkNxNzVxakt2b3RESmktYXNjQ0lBTms1dFVvLVBlV2JlTG9maWtRS1pPc21CVjI3RUw2T0MxSnZ1YjhzLWlZVk5uenVuLWE0T3NjS0ppU3NMbTJRcjZFdXFzVXI4Ty1FNTFNQ0NiOHl4LVFfMGktR0VIeXlBdHNvUm1nQ0Y4eTlkUm53?oc=5",
+      "date": "2026-12-16T10:35+00:00"
+     }
+    ],
+    "date": "2026-12-16T10:35+00:00"
+   }
+  },
+  "KO": {
+   "prix": 93.17,
+   "devise": "USD",
+   "variation": -0.17,
+   "seance": "2026-12-16",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "Citi relève son objectif de cours sur Coca-Cola à 107 dollars, un niveau que le média juge peut-être encore trop bas.",
+    "points": [
+     "Nouvel objectif de cours de Citi : 107 dollars"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Le relèvement d'objectif par une grande banque soutient les attentes de hausse, mais l'effet reste modéré, l'article doutant que la cible soit suffisante.",
+    "sources": [
+     {
+      "titre": "Citi Raises Its Coca-Cola Target to $107. Is It Still Too Low?",
+      "source": "TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVDVLa3VNc1BieExycF8tcFZkWEVaNElfNWhQbnloZEFKZFM3Q2Q5UVZ1Rlk2d1dyQkZfSldYdk1CTnh5ZW03XzdValdMLVBWblJBVXZtS21Va0RpOWdSQzBzRnlJeHA4SG01ZmpjYlc1cDhiMzl5TVR2ZE5FRzNCVXZTR1ZYbWdHenMtTFNPSnpvNVE?oc=5",
+      "date": "2026-12-16T14:14+00:00"
+     }
+    ],
+    "date": "2026-12-16T14:14+00:00"
+   }
+  },
+  "BN.PA": {
+   "prix": 66.64,
+   "devise": "EUR",
+   "variation": -0.15,
+   "seance": "2026-12-16",
+   "nb_titres": 7
+  },
+  "HIVE": {
+   "prix": 1.3,
+   "devise": "USD",
+   "variation": -4.34,
+   "seance": "2026-12-16",
+   "nb_titres": 7,
+   "actu": {
+    "resume": "Le PDG de HIVE indique que 40 M$ de revenus cloud IA sont déjà en service et confirme viser 200 M$ d'ARR fin 2026.",
+    "points": [
+     "40 M$ de revenus cloud IA déjà actifs",
+     "Objectif de 200 M$ d'ARR d'ici fin 2026"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Le démarrage effectif de 40 M$ de revenus IA est une étape concrète et positive, mais l'objectif de 200 M$ était déjà connu et les revenus restent à confirmer.",
+    "sources": [
+     {
+      "titre": "HIVE Targets $200 Million in AI Cloud Annualized Revenue by Year-End",
+      "source": "www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5la1NiRVJiZERQQTNuLTVJNXQ5c0xMWk9EWnY1SzhQME9NT1Nrakc4MzVVOEN3NGZYX2V0d1B1RlR4Wk1UZ1lScUJNQmxaT0VpaWt6VHlIelY?oc=5",
+      "date": "2026-12-16T02:42+00:00"
+     },
+     {
+      "titre": "HIVE CEO says $40M in AI cloud revenue is live, targets $200M by year-end",
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fYjJTVVlscDRkeTExRkpNWi1Vd1FCekppNzRfeDB3ZWg3Ync4Y2JqLXVUTU5adkgyeU5ReWtyZFpzSDBFOGRoM0p1X2VZR1drUHpOT09OemZnRFdzanlWaHA0UDRfVzZlQTZiZkJFU3FPU2tXMnJkMg?oc=5",
+      "date": "2026-12-16T02:35+00:00"
+     }
+    ],
+    "date": "2026-12-16T02:42+00:00"
+   }
+  },
+  "MC.PA": {
+   "prix": 357.7,
+   "devise": "EUR",
+   "variation": -3.43,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Veuve Clicquot prévoit un site viticole près de Reims, un investissement supplémentaire dans le champagne.",
+    "points": [
+     "Projet de site viticole près de Reims",
+     "Filiale : Veuve Clicquot Ponsardin"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Investissement capacitaire dans le champagne, qui renforce une marque phare du groupe. Effet attendu faible sur le cours, le montant et le calendrier n'étant pas précisés.",
+    "sources": [
+     {
+      "titre": "Veuve Clicquot Ponsardin : un projet de site viticole près de Reims",
+      "source": "L'Union",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQmJhbGhkb3Y0aVZrX1RqbXVFeXJFdmgyYmhFZ3BKSmUzdGdyRWpvNkU4cG0xNlVadHRsNDhxMmQ3UVQwWjZJR09Kc2ZsU050LTBKcUlrdHhWejdkLWRFWUdiaFdWQmh3dGtNYzdaaXA3LV9qbWo3WFE1SGxaSXg1QWxvUG14NTNFQlhQX0R5UjUtU09VaGFiMVN0VXZMV3N4MXQyOWFyYU1QWG8wMXVRdnN5Tl9zdw?oc=5",
+      "date": "2026-12-16T08:57+00:00"
+     }
+    ],
+    "date": "2026-12-16T08:57+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 118.81,
+   "devise": "USD",
+   "variation": -0.35,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Jensen Huang revient à la tête de Nvidia après sa démission de la semaine dernière, selon Donald Trump.",
+    "points": [
+     "Retour de Jensen Huang à la direction après sa démission",
+     "Trump affirme avoir œuvré à ce retour pour éviter une crise financière"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Le retour du fondateur après sa démission rétablit la direction et réduit l'incertitude sur la gouvernance, un effet positif modéré. Le rôle attribué à Trump reste une déclaration non vérifiée.",
+    "sources": [
+     {
+      "titre": "Donald Trump dit avoir œuvré au retour de Jensen Huang à la tête de Nvidia pour éviter une crise financière",
+      "source": "Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeDNDcEpLZ1FjRnduUnlhY3JJVElkZ3dGNW5IZkw0dS1WU0M4aWJ3anotSG5sd1ZmT2lfMmd0LTAyZkJveHRYTmZCTXZHdnJ0bkF5QzlaX2UyallOblMwal8xcFdNRXVfbWc5RlJicHRNM29xc1BXd2luZmU5bGdRQlRpeDJGUGZxM0EzRUJ0WG1vbGdMd2NKU09kWUNwV2p1YnlDOFNqdGk3U0p6UF9UNXBTNmpmeTJLdTBXeGd2MDhpd1piUHlac1JaQjNvNl9yZkhNYng5U20xN2ZCb3JqWjVZbE5DY19u?oc=5",
+      "date": "2026-12-16T15:37+00:00"
+     }
+    ],
+    "date": "2026-12-16T15:37+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 16.61,
+   "devise": "EUR",
+   "variation": 1.16,
+   "seance": "2026-12-16",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "Orange va multiplier par six la capacité de son réseau de fibre terrestre en Afrique de l'Ouest.",
+    "points": [
+     "Capacité de fibre terrestre multipliée par six",
+     "Zone : Afrique de l'Ouest"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Extension d'infrastructure dans une zone de croissance, effet positif mais probablement limité à court terme ; investissement et calendrier non précisés dans le titre.",
+    "sources": [
+     {
+      "titre": "Orange va multiplier par six la capacité de son réseau de fibre terrestre en Afrique de l'Ouest...",
+      "source": "Fortuneo",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOODlFSngzM3p2NU95T0NDbjlBVDRtSGw3TUtJeDE5NHFGUGZpRHhlcHI1eDBOcklFbFBONEkyVXlNcTdTWmgtTHZfSUN6Sm9tWFFDZGdWS3hYY0RUbkh3YU0zODBYZy1MN3Bkel9fZ25xVXZjVjRJZ2NpYXN1dWsweGF5N3lQc0oyWUVOMFN3U25Dd1ZGLXQyYnAyTENEdDZidWcyc2lIRm5IUi05NVNaYnc5RWkwaDJ0LVN4SW9rNWpUeUZHazVlT0V1RjlVLThYTzV2QUg0eDDSAd4BQVVfeXFMTmFETEhzWEZNNWwtMGVMamFHSEx5MVRRQlJ5Q2pkbW03RW91WGNYVmdhaXdJMEtHblI2YURCUU5yRm1kSVV5SUo4bEItdHFUMTVSU2Vxcm1sdTRDNXdHRnNiMjZfalpOdkVyRjhoOWVxb2l4cWJ5QlU2ejFEc1ZzWGNDaWNiSFNtZElKN3A0dGhsZ2s0MjZsM3BHOW5Gb3kxU1JTOHdDR1BXX1RIWDhCTU9YNGFBTHlIWHE1T2FNVUZmdlJPcndnZGRUWVRsaTRRZnJQcHlOU1lLOW5kQVF3?oc=5",
+      "date": "2026-12-16T08:42+00:00"
+     }
+    ],
+    "date": "2026-12-16T08:42+00:00"
+   }
+  },
+  "SAN.PA": {
+   "prix": 97.67,
+   "devise": "EUR",
+   "variation": -1.06,
+   "seance": "2026-12-16",
+   "nb_titres": 7
+  },
+  "SU.PA": {
+   "prix": 220.0,
+   "devise": "EUR",
+   "variation": -1.26,
+   "seance": "2026-12-16",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 73.6,
+   "devise": "EUR",
+   "variation": -0.42,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "TotalEnergies et Sembcorp Fuels créent une coentreprise de soutage de GNL marin à Singapour.",
+    "points": [
+     "Coentreprise avec Sembcorp Fuels",
+     "Soutage de GNL marin à Singapour",
+     "Nouvelle étape du développement GNL"
+    ],
+    "note": 56,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouvelle étape concrète de développement dans le GNL marin, activité stratégique mais d'impact financier limité et non chiffré dans les titres.",
+    "sources": [
+     {
+      "titre": "TotalEnergies et Sembcorp Fuels lancent une coentreprise de soutage de GNL à Singapour",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMG4yc3ozeVBqbml5STVfX280OWJqY3ZJX29CaVNuUENvaklrSy1nN25VbXNMQi05Q1o5SHVSVzZveWhGd0xwb1EzU0JsRTBrTDFLN1N5Uy1PUWZZQjlRWm9VNFlJQWtYMVdLLWI3RzdHa2psV1FVaU9ITnY1WFY2c0NUVTFySU55TjlHUkpubElXTENzS1pNMzZBVVQ1X2k0RS1FNHRhTWpkOGdXV1FuNHFndjdmbnVrU0g3TVBobE1kczdBSUU5TmtDYXhmcUFVV2pLdl9wMk5oRU1mdnhZ?oc=5",
+      "date": "2026-12-16T08:45+00:00"
+     },
+     {
+      "titre": "TotalEnergies et Sembcorp s’associent pour développer le soutage de GNL à Singapour",
+      "source": "Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTYzc2ZUotc21rUTk0ZWk3ZXdWVmhOckRHOV9LNjF5T0tIeDlUZnpYOUxOdDQ0UUgyQTdJczltTXctbWhCcWk1djZBaUlZZDl4Y1IyVEtwbXlHdTVMQk9FRzlVaHh1RDQ?oc=5",
+      "date": "2026-12-16T07:40+00:00"
+     },
+     {
+      "titre": "TotalEnergies crée une coentreprise avec Sembcorp pour le GNL",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcFBlWm9LRk5XN2JKTm15eldjSk5JdTJyNHBzSEY5QllWOWFfYjE1UEo4d25fVG9sdk14OENleXZJOFJuMHpFODdsV21NWXpRTzBrODFORDZzanhsN0RxOVEwMFlwbkhwbGtDcmkySmxPMHlDMC14MnUwbG1wSDFFWVlLQ0MyV3g0Xzl4cHBkWnB2RHhEOWwzT01zS2NOWGthLVVMM0VBZHRBR1V2LWFUV2dkbWFxcTZ2MEpNSHptbw?oc=5",
+      "date": "2026-12-16T07:08+00:00"
+     }
+    ],
+    "date": "2026-12-16T08:45+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 116.6,
+   "devise": "EUR",
+   "variation": -1.19,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Vinci Construction, avec l'agence Groupe-6, est pressenti pour construire le nouvel hôpital militaire de Marseille.",
+    "points": [
+     "Vinci Construction pressenti, contrat pas encore attribué",
+     "Projet mené avec l'agence d'architecture Groupe-6"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Être pressenti est une étape concrète vers un contrat de construction, mais l'attribution n'est pas acquise et le montant n'est pas communiqué, d'où un effet modéré.",
+    "sources": [
+     {
+      "titre": "Vinci Construction, avec l’agence d’architecture Groupe-6, pressentis pour construire le nouvel hôpital militaire à Marseille",
+      "source": "Le Moniteur",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQc3I4c2xlZ2RpRDdFVU5LT251SzhJWHBKa09XTVlzY2g4eU5LVFgyMnN6Z2R1X0JjaHRJR0hvNGJVR0ktS0lGcUNibEI0dTdYN29sdW03MzJsR3Rsc2J4WnpYaXZBNnBINDM0ZDhjLUFxdWVydzlZVURCekM1VXc2a3NHRHpIb1Z1RER3V2F0ZG42MFN6LUdWajhqOThwWkFtQ3p4MTJVWldZb0c0Si1YR0xoNXlabzRUMU1xREE1d1U1VzB5SGRtVzg5ZDEwaFY5cURFQWs2T29IZWZWSUcwSG5LSzNVSWh1dDhlYjkzYWlRd3NYbzBVb3A3Yk9SVUlTN2Vab0k4Q3RyQ3VGS0lQMkFKaTNHMTRiRVBLMVFYaDM3RHVlT1NB?oc=5",
+      "date": "2026-12-16T10:50+00:00"
+     }
+    ],
+    "date": "2026-12-16T10:50+00:00"
+   }
+  },
+  "V": {
+   "prix": 420.59,
+   "devise": "USD",
+   "variation": 0.85,
+   "seance": "2026-12-16",
+   "nb_titres": 1
+  }
+ }
+}
