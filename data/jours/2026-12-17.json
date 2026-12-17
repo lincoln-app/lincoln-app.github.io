@@ -1,0 +1,386 @@
+{
+ "jour": "2026-12-17",
+ "genere_le": "2026-12-17T11:22+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-16T19:22+00:00",
+  "fin": "2026-12-17T11:22+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 180.78,
+   "devise": "EUR",
+   "variation": -0.47,
+   "seance": "2026-12-17",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 194.04,
+   "devise": "EUR",
+   "variation": -0.86,
+   "seance": "2026-12-17",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Son usine américaine d'A350, qui a freiné la production à Toulouse, grandit de 50 % et recrute 300 salariés.",
+    "points": [
+     "Extension de l'usine américaine de 50 %",
+     "300 embauches prévues",
+     "Usine ayant ralenti la production de l'A350 à Toulouse"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Un renforcement de capacité sur l'A350 aide la production à monter en cadence. L'effet reste modéré, car il s'agit d'une extension industrielle sans chiffre de livraisons associé.",
+    "sources": [
+     {
+      "titre": "Airbus A350 : l'usine américaine qui a ralenti la production à Toulouse va grandir de 50 % et embaucher 300 salariés",
+      "source": "France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPUl9GQWJGWk1IQkdEV013SW1tYjRRcDdrNXZxSEZCOGJhcG85Tl9JS3VISFZtYWVfclFuTGZUOXZ3aWJnVzlzempQZ2ZjZ2dtOEVSUU5KRzNvOTJldVV4bUR2T2dpNVFyeXJqbncyQ0dGS0pQb0k1YXktZXRHbGJlaVBPU0w5TC05VFVDYVZuWTA3ckloVEpFWXFvdHpoWVE1dzlXb0JINm16eUpFVjdaV3IyVW5CeFd6NFZ2X1lSVnM2dWFFYUJlTGtfVEdBSEZhTUNBUTVYc1BrWXkxQ21ydl9pRFUwWVJTS3hOM1ZWeG80b3UwVW5KMkpTazNuUWJEVWNEeEVZX0pPMm5NWXBDWkVRdlctSWozTmhhVEZwQmdXdw?oc=5",
+      "date": "2026-12-17T06:24+00:00"
+     }
+    ],
+    "date": "2026-12-17T06:24+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 326.57,
+   "devise": "USD",
+   "variation": -0.34,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple veut agrandir son data center de l'Iowa avec un second bâtiment de 18 000 m².",
+    "points": [
+     "Second bâtiment de 18 000 m²",
+     "Extension du data center de l'Iowa"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Projet concret d'investissement dans l'infrastructure, favorable à la capacité future, mais sans montant ni calendrier annoncés, donc effet modéré.",
+    "sources": [
+     {
+      "titre": "Apple veut agrandir son immense data center de l'Iowa avec un deuxième bâtiment de 18 000 m²",
+      "source": "iPhoneAddict.fr",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQckNIRTF5VmJaRVZQbk8tZmp6ODBCWXhJR1VGYVd5eFFOZTY4aTZGbjVlVGNiMUp5UmRURDdaeExMOTBHcUFJb2cxUWVDSl9ETzg1QXIyMXN2ZzJKaVViRVV1SWpqMnAyM3BCalIwZi04T050UDRfZVYta0xKNGZIWXl1X3RPNGlsRC1sY244UWJ1a1BpSlBWWTcwNEFrR0hJREVNeG91VGltbU9udktDR2p2Q0E5VTV4OXJj?oc=5",
+      "date": "2026-12-17T10:15+00:00"
+     }
+    ],
+    "date": "2026-12-17T10:15+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 46.26,
+   "devise": "EUR",
+   "variation": 0.65,
+   "seance": "2026-12-17",
+   "nb_titres": 5
+  },
+  "BNP.PA": {
+   "prix": 90.69,
+   "devise": "EUR",
+   "variation": 1.51,
+   "seance": "2026-12-17",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Fuite interne chez Floa, filiale de BNP Paribas : des IBAN de clients exposés",
+    "points": [
+     "Fuite de données touchant des IBAN de clients de Floa",
+     "Incident distinct de la cyberattaque visant Linxo (Crédit Agricole)"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Fuite de données clients chez une filiale de BNP Paribas : risque réputationnel et réglementaire, effet négatif mesuré car l'impact financier direct n'est pas chiffré.",
+    "sources": [
+     {
+      "titre": "Cyberattaque chez Linxo (Crédit Agricole), fuite interne chez Floa (BNP Paribas) : des IBAN de clients exposés",
+      "source": "Selectra",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWXB1bG1PZnlSVlFLY01MaDRPWmhDYXBkSVA3VUU0SFZKVmhMYlNkOWwxdUhicHUyejl0WkkzM1VraGtHVm9MT3dIQTAxeTBlOVh6cmVDNkR6X0Mxdm1aZFM5c0xEZmo4UG92RW1hNVlhNndsWFpQNWIxLTk5cjVaTjNRck9DRUp6Nkdn?oc=5",
+      "date": "2026-12-17T10:37+00:00"
+     }
+    ],
+    "date": "2026-12-17T10:37+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 45.61,
+   "devise": "EUR",
+   "variation": 0.71,
+   "seance": "2026-12-17",
+   "nb_titres": 7
+  },
+  "AVGO": {
+   "prix": 360.68,
+   "devise": "USD",
+   "variation": 3.07,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Selon des sources, SpaceX développerait une puce IA avec Broadcom, mais Elon Musk dément ce partenariat.",
+    "points": [
+     "Puce IA visant 2028 selon Reuters",
+     "Elon Musk conteste le projet"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Information non confirmée et démentie par Musk, donc effet limité, même si SpaceX serait un client IA potentiellement important pour Broadcom.",
+    "sources": [
+     {
+      "titre": "Puce IA SpaceX avec Broadcom vise 2028 pour réduire la dépendance à Nvidia, selon Reuters",
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SMlJybFlvMXdKTDExLUY5bUVKMzJ0R0ota1N6MmlwbVNQdWhKNUpQSGNvek9Ra2h5a0l5enpES1N3WV9SNHJmaHRDaVZxSE40cWFSd1ZXbnJOWGlEY09XZjFfdzI3NFdyazFpNlk3R2ZoaU5XVWc?oc=5",
+      "date": "2026-12-16T22:55+00:00"
+     },
+     {
+      "titre": "Musk dément un partenariat entre SpaceX et Broadcom pour une puce IA",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlFKWDdJQWJvYU9YM25ITHVMSkx2VENGb0VLc1dkdF9tN3g5TWlfU1ItSkc3ZVZ5T3dCWlRBWmNseVNaSmVTZjNnWVhkRkpKdi1KQ2gtUTc5NDk1MGVVSXNKbEQ4cmU2VEEwcktnd3BEam9uWHJQa050MXRnemh2dkk4UDF6TjVCbERRWk8xV01vbGZiUUFCOVFiWHU1SEJvZUN2SE9WcFRqbV9mYnlMckhhVUZPbWhkN2tET3Y1cmRHUQ?oc=5",
+      "date": "2026-12-16T22:03+00:00"
+     },
+     {
+      "titre": "Elon Musk conteste un projet de puce SpaceX avec Broadcom",
+      "source": "Brief IA",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORGczdWljMHJRZVMxZWlwLUJkdUJtdkg5d3ZMbWRPSzN1enM1THdKME9iQWtZeDJLQWxURDA3bURqMlZpYWQ0Z0FlcmZNaXlzWFlkb2JKUW02T2N5aWRTVWlIWXk2WnJWMW5EN2l2T2I1RmMteXZWeHNnMFRNdS1qLTlGdzFLRERyN25iOE1kLVR5UQ?oc=5",
+      "date": "2026-12-17T10:07+00:00"
+     }
+    ],
+    "date": "2026-12-17T10:07+00:00"
+   }
+  },
+  "KO": {
+   "prix": 93.14,
+   "devise": "USD",
+   "variation": -0.2,
+   "seance": "2026-12-16",
+   "nb_titres": 9,
+   "actu": {
+    "resume": "Coca-Cola et CCEP s'accordent sur le transfert des franchises d'embouteillage au Danemark et en Finlande.",
+    "points": [
+     "Accord sur le projet de transfert des droits d'embouteillage",
+     "Concerne le Danemark et la Finlande",
+     "Suite des discussions préliminaires engagées récemment"
+    ],
+    "note": 56,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Il s'agit d'une étape concrète après des discussions préliminaires, qui peut simplifier l'organisation de l'embouteillage en Nordique. L'impact financier reste limité à l'échelle du groupe.",
+    "sources": [
+     {
+      "titre": "Coca-Cola et CCEP s’accordent sur le projet de transfert des franchises au Danemark et en Finlande",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTFk4QU5rUDNpSEljXzZlUHRmbjVSZ084VW9YS3RtemlGU3pvMTFJS2FiX2dFSTFkVnpyZ1pyYW02TGJnYzRUSE8zTmJtRmxMaWFfWjg5Rm8wYUZVMlp1TjNfRnNqYURRMFNLYUJ5TzBTWU1mcHcyNVgzanJyV2g4c3A4MXZuYXAtSDhFa0wwd19PYloybldSTjBiOGZMWnkxTUtkTEx0Ynh2SXdacjItZVA4dVhhUkJpS3hNUU1MS2stcHc3Q0IxTllHYjVqU1FNal93U1BoNXZReHJvTnhmWGl6cF9ESk5hd2RBNjZmb1M?oc=5",
+      "date": "2026-12-17T11:01+00:00"
+     },
+     {
+      "titre": "Coca-Cola et CCEP entament des discussions préliminaires concernant les droits d'embouteillage au Danemark et",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNR1dzQnhxeWRZYjRqd2RoUm5BSDJINndweE5wX3dXcUFqNUo0S1oyekVJS3ExN2Y3WUx2VnVGamVsNzFvN3BLYm1EMWxXeThsMzBLWlhfa25xaU1lRHhoVlZHTHU3QkloZ2hGSzhpUTFGQVpxeXVYbnBjSHJIbnRxRlhmQmI4U05rUTBwVU96WmdmWV8xekVnLTNjVHBBTWY5NkQ1NmtxUXNlbXBqdHpzRDc3bzZndmQ4aE4zOXJTQ0VtSWtVNFBJdWFWVHNfQ2N4QmpfNUtKWXpWWXg4Q0g2NGhEZDJYM2drOFRTVi1qaUxhSm1VZGp2ZjNTZXlxRGNLcUtrLWxVejFEM3Bjb04waW9wRld5MHg2TFhGQ0dITk5wNXo2ZFHSAasCQVVfeXFMUFBfVkRIYmtoT3hmQWFsMjdlay1BOS1ObG9XNHJZcDhIWmdFTlRwRzF5WUhLU050WGgwR0M1M3dsN2xzR0ZTb0NPMVhVZFBzZ2FydzFjU2t1Y2xiYl9TbHBjOWpTT0FjVnJMMUJvNVBobVhDS3oxYW12LWpONi0yZ3dHQ05ZVFZDdlVlcjhZdE9YXzc2dU94RlBmYWtDbHhOZFBHeEp3ZzFvb1Fzd2l5eFBmekw3eU5OV0IzOHJBTnRzbzRSSVJhb3R4UEtHT1pfYWRYbVExT01FaUZUN3JGd2lZMG80ejQtRGxmR0o5V1VWZnFfSGFzTjhONDhlSzR6cU1fWEdHRTRGTXBWVmVUNzZ0S0ZLT05OS01jV25oZXpIU0JhSlRCVUs5eUk?oc=5",
+      "date": "2026-12-17T10:55+00:00"
+     }
+    ],
+    "date": "2026-12-17T11:01+00:00"
+   }
+  },
+  "BN.PA": {
+   "prix": 65.82,
+   "devise": "EUR",
+   "variation": -1.23,
+   "seance": "2026-12-17",
+   "nb_titres": 5
+  },
+  "HIVE": {
+   "prix": 1.41,
+   "devise": "USD",
+   "variation": 3.68,
+   "seance": "2026-12-16",
+   "nb_titres": 7,
+   "actu": {
+    "resume": "Revenus de minage bitcoin en baisse malgré une hausse de 49 % de la production, selon les données publiées.",
+    "points": [
+     "Production de minage en hausse de 49 %",
+     "Revenus de minage bitcoin en recul"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Les revenus reculent, ce qui pèse sur les résultats, même si la hausse de la production est un signe opérationnel positif. L'effet sur le cours reste net mais modéré.",
+    "sources": [
+     {
+      "titre": "Why Did HIVE Digital Technologies (TSX:HIVE) Report Lower Bitcoin Mining Revenue Even as Production Rose 49%?",
+      "source": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcGg2TEt4SnczX19WaWhQbjd4SDNSTkVsaTk5NXJsR0RnQ0cyMWVfVG5va3hFa0EzRVhxRUpqdmdUSllDLWt6TnJrMVYxN09uRk5IZXlpTmR5dHVTRmFBQXRlLVBpWHBrYmdZOUlTRjc0WFRzTE9OYU45RkpGWWkwR0JFaXQ0STVERzdvQVZiWEoybUlCeEJkVXk0ZUlHR2FWVnhkSG5COUNISjhzd183VDJuSzBtTlV0ZU5xd1VYb0lBM0ZxRFp0dWhnNVVUdTVkbi05QlZn?oc=5",
+      "date": "2026-12-17T09:34+00:00"
+     }
+    ],
+    "date": "2026-12-17T09:34+00:00"
+   }
+  },
+  "MC.PA": {
+   "prix": 359.35,
+   "devise": "EUR",
+   "variation": 0.46,
+   "seance": "2026-12-17",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Bernstein dégrade LVMH et n'est plus acheteur sur le titre, comme pour Hermès et Kering dans le luxe.",
+    "points": [
+     "Bernstein passe LVMH en neutre ou moins",
+     "Hermès et Kering dégradés dans le même mouvement",
+     "Luxe européen en recul depuis 4 ans"
+    ],
+    "note": 36,
+    "libelle": "Négatif",
+    "pourquoi": "Une dégradation d'analyste pèse sur le sentiment des investisseurs, sans nouvelle opérationnelle sur l'entreprise. L'effet est net mais modéré.",
+    "sources": [
+     {
+      "titre": "Bernstein vire de bord sur le luxe et dégrade LVMH, Hermès et Kering",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVXVhWkpiOXBtMVY3VktsbGsyNHAwTUQ2bUlYWG4zaWJKYmd5OWxKSUFST3lETHhtaTdIejhTSFBoSjAtRWQ4VkRaa090NkF6bHgxSjZXcVcwcENzVjQ0TjVIZHNJY012MnBMRHJmNmQ5RlhJWFJNZWs2dGZnQVJiUmJQQXVxeDBFQkJ4YWVGS2dkTUpUaXhCbTdsZHcya2ZjX1duQ2lFN1YtUFF3cDRjY2pnemxzYUFubGVvZENVSjhBUGN1Z3c?oc=5",
+      "date": "2026-12-17T09:23+00:00"
+     },
+     {
+      "titre": "LVMH : Bernstein n'est plus acheteur",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVzZfQUswUEVMZ3B2VmNCRzNkVzJ1WkxNSFJTWkhsYkMzNVVIempfTHBNdDlueWI5MHhOdW84T0dwcVZybG1oN2lpNllNaDlES1BLc2VoMUdQNkw3VWMzcDFyQjcwaDlMNEhKQ1N5SW9HYUY0M0lIbGZCUGJMbWlnNVR1S0tDLUxKcm5BMExsWW5QU0hORGN4bWNn?oc=5",
+      "date": "2026-12-17T07:38+00:00"
+     },
+     {
+      "titre": "Avis d'analystes France : LVMH, Hermès et Kering dans le dur",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUWhnS2NYQlMxMWhnTWFzVktFLTZ0LWlrbWJzOUhDN056dlc0eVNqMXdyRUtldHN0TllpN3JfdXFNUHBlWVFFLS1wMlZLd29QeW5PTnl2ZmVfWlRYT0U0Tnpab2lWVHMyZGNMMmc4SFNpN3hsZVVlSlZCMXcxbTFfZEhEWHNqdUlZUjlseEhPOHNYNVV0aDhoQ1BFakxoU185WFJxeFVTaXBPcUliYjZ5SGNvVTlCNFFteFJPMGtJa2JqcGpZM2RvYkNrMGhzaE9WUHJtOVVHUzg3bjRkbnVUQW0tNk9VcjdvYTdqY3FXLUdGQzloR3ZOQzkzeG12Qmh5?oc=5",
+      "date": "2026-12-17T08:28+00:00"
+     }
+    ],
+    "date": "2026-12-17T09:23+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 123.28,
+   "devise": "USD",
+   "variation": 3.41,
+   "seance": "2026-12-16",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Anthropic négocie un emprunt de 17 milliards de dollars pour financer l'achat de puces Nvidia.",
+    "points": [
+     "Emprunt de 17 milliards de dollars envisagé par Anthropic",
+     "Financement destiné à l'infrastructure d'IA avec puces Nvidia",
+     "Pourparlers en cours, accord non encore signé"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Un client majeur cherche à financer de grosses commandes de puces Nvidia, ce qui soutient la demande future. L'accord n'étant pas encore conclu, l'effet reste modéré.",
+    "sources": [
+     {
+      "titre": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow",
+      "source": "TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOW81QnB5aUdkdm5pSk1Yb2dfWnRWN3FuNlJsblNOZmZmMjN1Zk5zMkhieTI4OGpObEFCa0dNN1Mxa05CQTdTdTlRb1p6R3o1NGFUM0x5bWZtanA3WjAwbnEteXQzTjVKWjZZQl9WeG9vN0N2MFR0MUtpdmhHRl9vUzVDU1MtUkEtVVFhaEpmOEZ6VXdLS3I2Wml6X2U0eEZCZlpidkRHRktKckxsTXlVYWtXall5MlpfLXlRMGgyMzRaVC1H?oc=5",
+      "date": "2026-12-17T11:03+00:00"
+     },
+     {
+      "titre": "Anthropic souhaite emprunter 17 milliards de dollars pour étendre son infrastructure d'IA avec des puces Nvidia",
+      "source": "Business AM",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSEo4UjI3dmxxUjhiTVhIM1hUMS1LMnY1RmpDYjlmelgwMU1NNFhxWGdtMnNucHduYlhpMV80RUt6TWYySFJkMFBRNXh4VktjTkZGSVJBS3BwSlBQMkVHNkh0T1RKVDBoOS1VVTBTcWI2WDVoSmI5NnFWTV9OOUdueE9MSDI2WHBud2NvX1pUQVFtNXR1UmstbDdnMmxCQXhRbXBmN05oNlVuS091Ni11VS1Fa2E5bUh0VEpWdGtwZ2N2WmVYQ1Rua3FUY0gtcEE3ZFE?oc=5",
+      "date": "2026-12-17T09:59+00:00"
+     }
+    ],
+    "date": "2026-12-17T11:03+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 16.56,
+   "devise": "EUR",
+   "variation": -0.09,
+   "seance": "2026-12-17",
+   "nb_titres": 2
+  },
+  "SAN.PA": {
+   "prix": 96.08,
+   "devise": "EUR",
+   "variation": -1.54,
+   "seance": "2026-12-17",
+   "nb_titres": 11
+  },
+  "SU.PA": {
+   "prix": 228.1,
+   "devise": "EUR",
+   "variation": 3.17,
+   "seance": "2026-12-17",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple lance sa Home Collection de domotique avec Schneider Electric et LG, disponible dans les Apple Store.",
+    "points": [
+     "Collaboration produit avec Apple et LG",
+     "Équipements domotiques vendus dans les Apple Store"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Partenariat produit avec Apple qui renforce la visibilité de Schneider dans la maison connectée. Effet financier limité, aucun chiffre communiqué.",
+    "sources": [
+     {
+      "titre": "Apple lance sa Home Collection en collaboration avec LG et Schneider Electric",
+      "source": "selecta bisso",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRTJjakxueWVnRk9IdFB2SW5Da2lIYlhPckFIUzFOVGRaRHoyMDh4alBwUXNCRnhsLUJ4Y2pTaUtka2JLczBJX0ptOVJDaHl4bk1heGtqNlhxTnhFQ2RwX3JXWkkwRUxLcmFNdkJHbzFpVFd3b0VRWnlfbHNTWXlvbmR6S0FfajllTksyV29pSnB2YVduYVI3NjF6UkJ1QnVpRDVOZzlB?oc=5",
+      "date": "2026-12-17T09:59+00:00"
+     },
+     {
+      "titre": "Apple Home Collection : les premiers équipements domotiques de LG arrivent dans les Apple Store",
+      "source": "Planet Sans Fil",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTVMNXVXYnQ0bEtrRHYtbktZdHpoSTZPR1hmcV82ZFJrU1YzMmtQeDRVUjg2Y085dGFRRlhhVlFITEFuNEk2Rll5Znc5YnNzN21mR055WVpUanpkNk8xeVRma1BEcjIwdzZDYVQySExfdGZRVU1CZkJ3RFZkMGlkOGJYcVpnNGxiOTRCdm9IcHpCam1xaVJPMkpmVQ?oc=5",
+      "date": "2026-12-17T11:12+00:00"
+     }
+    ],
+    "date": "2026-12-17T11:12+00:00"
+   }
+  },
+  "TTE.PA": {
+   "prix": 74.97,
+   "devise": "EUR",
+   "variation": 1.59,
+   "seance": "2026-12-17",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "TotalEnergies et ses partenaires valident l'investissement du projet gazier Papua LNG, estimé à 13 milliards d'euros.",
+    "points": [
+     "Projet Papua LNG lancé avec Exxon et Santos",
+     "Investissement estimé à 13 milliards d'euros",
+     "Décision finale d'investissement officialisée"
+    ],
+    "note": 68,
+    "libelle": "Positif",
+    "pourquoi": "La décision finale d'investissement sur un grand projet GNL sécurise des volumes futurs et renforce la croissance gazière de TotalEnergies, sans impact immédiat sur les résultats.",
+    "sources": [
+     {
+      "titre": "TotalEnergies, Exxon et Santos lancent leur projet Papua LNG à 13 milliards d'euros",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3ltOEZtSWRFRTBLcUI5VTNDeTFUVnJFb0ZpbEVkcnRlcmVIQUgzMmliVUZDM3Y5ZFJUbm5icThybE1fbmZhc0FIVHlQcENBNUhSTnpJcWwwSGNrR1lfZ0cyRF9oRGYzSlB4d1M3TXNxOXQxTHdRT2Y2RkMtdnBEOUhzaGpzZWZYTkpYWkFJQVVsWU1LVFk3UlhoLTZSdkFIVkJuOHdwdWxvbDdlb0s0WmF3T1F5enRTZ2xlVFdjQlJ0cklKYnFZdFhOb25mU203NTBwbWZvQkJZSW9MQ2hIUThhQ0ljVkRmUlE?oc=5",
+      "date": "2026-12-17T07:58+00:00"
+     },
+     {
+      "titre": "Papouasie-Nouvelle-Guinée : TotalEnergies approuve la décision finale d'investissement de Papua LNG",
+      "source": "TotalEnergies.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGpUcTd4NG1QeVVlZ3N2X3ZKaWtRNWE2SVdqQkJlV0xsM1I3UXlRekV1R1lnZUhGTXhaSXpHNk83dHVYYmEwNTM4SlZWcXdpNFlfOHpiR3JMd29oOWlqYjNkR3hVUzJySGxqZExYMTlzU2ZrMmxEbjk2VFEzSEl2dXVtdjlmOG1CU3c3dmJ0bGYxQ1M3Vl90MzN2TW1NdWhsSnZPTWFxRERnRmR2bnB2RE5ramQwMGxSMHFuR2s0RUdZdWRUbnMyRTlKQQ?oc=5",
+      "date": "2026-12-17T09:13+00:00"
+     },
+     {
+      "titre": "Santos, TotalEnergies et leurs partenaires valident le projet gazier Papua LNG",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOd2JJaDAxZFJ3ekgwbU5hb0hzV0l6T2dIYl9pSlVzRzZDNnZOdDd1c3lxMWh4UnJPeUF5RDV3YlpJRDAxbi1ZRWVKalU5NVhZZ3puQmJtXzRhbU9rWnNLYVEzMTl6T1BKRkl5MkpzcktBNkNMVjZmMDdVYUpReVVUZkxKcTBNQXgzZTJ2OGpKV2s2NG9zZllYUmF6VzVsR0NNa1pROEFscDhEdGdES0l4Uy15bGJFRy10Qm42aXhYUzJCZnhrWE9CQVBEazBST0Z2MC1CaGVhWTl5MERzSUlhX0hCOXFGRnhhcklnbjI3ZGx5MFgxREFvcmRCUXU0WHpxODZBX3lmcHFyQ2FuQURzVW5PWmFlUzlyOGt4cWFld0NyOFFQ?oc=5",
+      "date": "2026-12-17T07:21+00:00"
+     }
+    ],
+    "date": "2026-12-17T09:13+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 116.75,
+   "devise": "EUR",
+   "variation": 0.13,
+   "seance": "2026-12-17",
+   "nb_titres": 14
+  },
+  "V": {
+   "prix": 418.96,
+   "devise": "USD",
+   "variation": 0.46,
+   "seance": "2026-12-16",
+   "nb_titres": 2
+  }
+ }
+}
