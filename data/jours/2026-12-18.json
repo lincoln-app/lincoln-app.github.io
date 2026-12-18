@@ -1,0 +1,371 @@
+{
+ "jour": "2026-12-18",
+ "genere_le": "2026-12-18T10:53+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-17T18:53+00:00",
+  "fin": "2026-12-18T10:53+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 182.08,
+   "devise": "EUR",
+   "variation": 0.35,
+   "seance": "2026-12-18",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 197.34,
+   "devise": "EUR",
+   "variation": 0.26,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Air Europa double sa commande d'A350-900, portée à 40 exemplaires livrables entre 2028 et 2035.",
+    "points": [
+     "40 A350-900 commandés",
+     "Livraisons prévues 2028-2035"
+    ],
+    "note": 64,
+    "libelle": "Positif",
+    "pourquoi": "Commande supplémentaire ferme sur le gros-porteur long-courrier, qui renforce la visibilité du carnet de commandes. L'effet reste net mais limité, les grosses commandes ayant déjà été publiées.",
+    "sources": [
+     {
+      "titre": "Air Europa double sa commande d'Airbus A350-900 à 40 exemplaires pour 2028-2035",
+      "source": "AeroWeb-fr.net",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaG9PMzFhQkEwVlJ1UkZ4R3lSZ3Z3M1RXZy0wTkYtbUdfSV9QRHJFNG9oQktIUzMxUm1OSHB5ZFNfU2ZfWlVaUWpKYkV6Z0RMd3Eta2JjeTRQVzRNS01TNGZTMFdzcUppMmtpc1doenMxblZUQTZnRDRFRk5lWEp6YVdIZ1ZZdkoyeUNuSllEbHdTU0FBOGRxWE43bUdjRVRtQ2JhZVpmSTBJN2t1YXpFUUU2cU84MkJ3ODFjNVFuaHEwdw?oc=5",
+      "date": "2026-12-18T08:03+00:00"
+     }
+    ],
+    "date": "2026-12-18T08:03+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 328.73,
+   "devise": "USD",
+   "variation": 0.66,
+   "seance": "2026-12-17",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple arrête les réparations des iPhone XS Max et 6s Plus, désormais considérés comme obsolètes.",
+    "points": [
+     "Réparations arrêtées sur iPhone XS Max et 6s Plus",
+     "Appareils jugés obsolètes par Apple"
+    ],
+    "note": 47,
+    "libelle": "Neutre",
+    "pourquoi": "Décision de service après-vente touchant des modèles anciens, avec un impact limité sur les ventes et les résultats d'Apple.",
+    "sources": [
+     {
+      "titre": "iPhone XS Max et 6s Plus obsolètes, Apple arrête les réparations",
+      "source": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZThzOUxwUGtycFBLR3Vhd2U1Z19ldjJmMWRFS2ZJRkRmWkkyQXFMeVN2RGhMWXFHLTFmWHY3TldqeXBaSDBKUjY0QkVhOG9yTVlPZnFYcWdsT0hyc3RnSFZoZTFnUzh1UWRhY2FpSkNxdi03NVRqckRaNTVuYzNDbTNra1V1eTg1SmM3TGlqQ2l2MHIxSzg1LXdMUktmOVdDREE?oc=5",
+      "date": "2026-12-18T10:21+00:00"
+     }
+    ],
+    "date": "2026-12-18T10:21+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 46.7,
+   "devise": "EUR",
+   "variation": 0.67,
+   "seance": "2026-12-18",
+   "nb_titres": 4
+  },
+  "BNP.PA": {
+   "prix": 91.44,
+   "devise": "EUR",
+   "variation": 0.57,
+   "seance": "2026-12-18",
+   "nb_titres": 10,
+   "actu": {
+    "resume": "Generali Investments choisit BNP Paribas Securities Services pour sa plateforme ETF en Irlande.",
+    "points": [
+     "Mandat de Securities Services pour le lancement en Irlande",
+     "Première plateforme d'ETF de Generali Investments"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "C'est un nouveau contrat de services pour la banque, mais sa portée financière reste limitée et n'est pas chiffrée dans les titres.",
+    "sources": [
+     {
+      "titre": "Generali Investments choisit BNP Paribas pour sa première plateforme d’ETFs en Irlande",
+      "source": "Demócrata",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlUyakdYLXBxUkUwaGJvakRtdVlkdExMR0tfQzRwclQ4WUhoVUFrWlNsT2JMWUdCNDliS1o0OGNaMWFESkZndTR5c3gtWEhRVDNVQmp6R3JFRWd3YjdaM3BGSmNUX2w2LWxEQ0tLSmwxN2k5d1VXQXJvcFQtS3RxQ3JnUjhzNi1tOEFJNk5Za2hnM1ZmZDdzTjRqenNtcTdLUXF3eXdwX2o5R3ZKRkJqeW1iRXVqRXp4SU9SZW5qRDM3QdIBxwFBVV95cUxQYlB6YzVXOHZoa250dFhpQ001My1NNWxFUXJCSElrMW1aMk5paDRvMkNhbFNQMlBGX1BEbUVSdXBFVmxsVWpJWkk3VDVmQkhvMTB1WHk5MGdEWXdtLURudDJuVTZSZlJZdzdjeExQNDVfVjc1UmZzVXg1MXNpeERzdFNyR0ZWdWJ0YU4zdjUxZ2s3UEg3cTJuelRCYm9iRUlseHVkZmlHYlk2bnAtVWdzRmR0cW02NnM5bEpiZEJpcVJIMndEdGxv?oc=5",
+      "date": "2026-12-18T09:44+00:00"
+     },
+     {
+      "titre": "Securities Services de BNP Paribas mandaté par Generali Investments pour accompagner le lancement de sa plateforme ETF en Irlande",
+      "source": "Boursier.com",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNbjVaU25JTFBfR2t0RzFZMk1xYVUyNmdodGQtVXJHNy1TQVYyUFE1eXUwU182U2ZGWkt6aGJLUnVxc05ISEEtWlFTZGhybmlkTHFmTlpVYXJDdXkxX1RLR1p0WHpKVThCVEtXX3BoVjBQT2Z2dmd4OFdfczlYWS1zSWRuMXJ3Vlp2R3JPMDVIQjZpWENwOFVUWUFyMHlpdU95MjdQSVV4V1dPMTRoNW9UWU1YclRvaFVtaVktWG54NVVPRVdOZVRmb3pzN2dsbXVSeWNYSDM5clIyNHdwLUFpaS1maWtYWkJzdEFwZzNvQ1dJYXlCSURKckVtX215REJWdU1yQmt0TlBNZlNNZWhMZy11T1RUdy1jbWdB?oc=5",
+      "date": "2026-12-18T07:58+00:00"
+     }
+    ],
+    "date": "2026-12-18T09:44+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 46.48,
+   "devise": "EUR",
+   "variation": 1.35,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Une hausse de la TVA télé à 20 % pourrait renchérir les box Internet proposées par Bouygues Telecom et ses concurrents.",
+    "points": [
+     "TVA télé pouvant passer à 20 %",
+     "Risque de hausse des prix des box Internet",
+     "Concerne Bouygues Telecom et trois autres opérateurs"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Le risque pèse sur les prix de Bouygues Telecom et sur sa marge, mais la mesure reste hypothétique et touche tout le secteur.",
+    "sources": [
+     {
+      "titre": "Free, Orange, SFR et Bouygues risquent d'augmenter les prix de leurs box Internet avec le doublement de la TVA",
+      "source": "BuzzArena",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV2pLd1otVWpKTk9rWmFGSGZNb0QtYkpTZExvZ2FMazBiT0pQNFZTeHVLWVlyUUkxaHEzVXJ2WkxFNU1hQVhuNno1TzA3X2l0aWo2X1RHLXBWSFV5OTRIWDFMSV8yanNVR05ocURZcWIyaWlrU0x4REgtZ1B3LTF5T3AxU1NTcm5WaldILTZBaTNDNTNKbkQ1NnE5ZUtqS2YyQXhROUZGOWVkZ0Q5OTJ5ZklYdWhhbWx5S1RON2xzWjZmbGNMTkR5alJBOG5JNzZJY093eE1Ua0M?oc=5",
+      "date": "2026-12-18T08:00+00:00"
+     },
+     {
+      "titre": "Free, Orange, SFR, Bouygues : la TVA télé à 20 % menace le prix des box Internet",
+      "source": "Stéphane Larue News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlpS1NyS0g1V1NRNGNVS1JkNEhiRFQxUTlQcGZpSEU1OGxwem5RUU9PRndDTnZTU1VJZVpHN1dtUzNfVjQ3QXl0MWRyOEJYbGR2aHVtdDRCT1pPSjNyVExlVlY5Y3BGMERoOEV5cnhCSmROMWtRVEUwRXd5bHV2MXN1SnNfMHpoU3VKTHNJQVgzN0RGalpKdEpseWloM1RXVVE?oc=5",
+      "date": "2026-12-17T21:57+00:00"
+     }
+    ],
+    "date": "2026-12-18T08:00+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 389.05,
+   "devise": "USD",
+   "variation": 7.87,
+   "seance": "2026-12-17",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Broadcom associe mémoire DRAM et stockage NVMe dans vSphere 9.0, sa plateforme de virtualisation phare.",
+    "points": [
+     "Nouveauté produit sur vSphere 9.0",
+     "Combinaison DRAM et NVMe"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Il s'agit d'une évolution de produit sans chiffre annoncé ni impact financier direct, donc un effet faible sur le cours.",
+    "sources": [
+     {
+      "titre": "Broadcom associe DRAM et NVMe dans vSphere 9.0",
+      "source": "Brief IA",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRUZEMXBGd3BibWlvZWE4ZHRqWVl5M2prYUc5UUFoODlfREhOWExoYXJGeW5hLTlLeFBROEFzcm5kTUNZMEpJTmxZcllQWUVUS0ZLLTlLWDZBeGNFUjBBWnB3SWlnZmM0eTJHMlRDRFV5ZXp3RVVITUpNaEpiNlNDZjE0WQ?oc=5",
+      "date": "2026-12-17T19:19+00:00"
+     }
+    ],
+    "date": "2026-12-17T19:19+00:00"
+   }
+  },
+  "KO": {
+   "prix": 92.79,
+   "devise": "USD",
+   "variation": -0.38,
+   "seance": "2026-12-17",
+   "nb_titres": 1
+  },
+  "BN.PA": {
+   "prix": 65.54,
+   "devise": "EUR",
+   "variation": -0.33,
+   "seance": "2026-12-18",
+   "nb_titres": 2
+  },
+  "HIVE": {
+   "prix": 1.46,
+   "devise": "USD",
+   "variation": 3.55,
+   "seance": "2026-12-17"
+  },
+  "MC.PA": {
+   "prix": 364.75,
+   "devise": "EUR",
+   "variation": 0.5,
+   "seance": "2026-12-18",
+   "nb_titres": 10,
+   "actu": {
+    "resume": "Un piratage présumé aurait exposé des informations sensibles, mais la filiale Loro Piana le dément.",
+    "points": [
+     "Loro Piana dément une fuite d'informations sensibles",
+     "Piratage présumé, sans précision sur l'ampleur"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Incident de cybersécurité dont l'ampleur reste floue et que la filiale dément, donc effet limité sur le groupe. Les autres titres reprennent des événements déjà publiés ou des commentaires de cours.",
+    "sources": [
+     {
+      "titre": "Loro Piana (LVMH) dément une fuite d'informations sensibles lors d'un piratage présumé",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNZ3llTU5wbzZJWW5iOWN3NHg0VF9Pa1JMRnUyR0FDWlZ1cGhHLXdCYWRwOUFibTU5d3FWNF9DbXVMbGtJd2N4cXM0bjd0OXd2TENFalh1dUFFS2JXWmFhanh3VU5NVy1BNW1LN3VTaURSY1MxNklKSWZEQmVvWEpheUxtRGNDMGlkaFdnT0JGUGtERG5WWEtGYmgzNmpDd1pwR0RHWjNNR3JlX2o2RE9CNjZ3SDdTZjNib19kQjlfM2p0d0dwaWk5c0ktS3FveEY4MllQeF9ZQUdmVThyUGVQN1hKMV9WdFFoeC1yelZVQ0dENG95ZUdJN283UGZBRkxhcUgtc2dCYzVIYUdSMnBIVkNmS05oRnFZYmxCSnF1c01iRXhpeWpQTXQzWE05UFBOdVNySW1BRQ?oc=5",
+      "date": "2026-12-17T19:42+00:00"
+     }
+    ],
+    "date": "2026-12-17T19:42+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 137.77,
+   "devise": "USD",
+   "variation": 11.75,
+   "seance": "2026-12-17",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Nvidia envisage de louer ses puces IA plutôt que de les vendre, afin de mieux contrôler leurs usages.",
+    "points": [
+     "Location de puces IA à l'étude",
+     "Objectif : contrôler les usages des puces"
+    ],
+    "note": 56,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Projet de changement de modèle commercial encore au stade de l'étude, avec un effet modéré à court terme. Il répond aussi à la pression réglementaire sur les usages des puces.",
+    "sources": [
+     {
+      "titre": "NVIDIA envisage de louer ses puces IA pour mieux en contrôler les usages",
+      "source": "Next.ink",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMExpOFA2X1VLMHQxODh2LVVyR3pxekRHejdpcVZvUTg1YTFpc0NDd3QtQllyZC1RN1JMYUpXdmhXTjNRcXFqUW11aERIZHh6TGlxUVR5UlNLU192NXV4Z2JJNGZzdEJGb1hFN2xWakpfY2QzWEk5Vi11dVNKTS1GS1A5NnlPLWFscUp0RFVPZ0lmQ1J2U3JKaVFHVzhLQQ?oc=5",
+      "date": "2026-12-18T10:30+00:00"
+     }
+    ],
+    "date": "2026-12-18T10:30+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 16.82,
+   "devise": "EUR",
+   "variation": 0.66,
+   "seance": "2026-12-18",
+   "nb_titres": 1
+  },
+  "SAN.PA": {
+   "prix": 96.69,
+   "devise": "EUR",
+   "variation": 0.26,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Sanofi cède 20 médicaments et trois usines à Cheplapharm pour 3 Md€, dans le cadre de son recentrage.",
+    "points": [
+     "Accord de cession signé pour 3 Md€",
+     "20 médicaments et trois usines concernés",
+     "Suit le recentrage de la R&D annoncé en décembre"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "La cession d'actifs non stratégiques apporte des liquidités et renforce le recentrage du groupe, sans effet majeur sur les résultats à court terme.",
+    "sources": [
+     {
+      "titre": "Sanofi signe un accord de 3 Md€ pour céder 20 médicaments et trois usines à Cheplapharm",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMV8tNHlnSXZfeEdBUEtDZUx2Y2M5U2k4Si1HNXRqbjVBd1A4OUd1Rm56OWdIZWVya2lOS1dsRHRaT3BrZ0RUYVRIWU9DVGQ3ZXdCclhna2czdmMybEVWcXdvaE5VNjJDbklWWF81RFBNc3JKN0UzeFByWUFFcmptTThHbnV2YTlWbzhyclVYNUNuaGVTLUF6SmVwTEVoV0VraVJBVlBueGJEOFQybk9uZGwtbmU1cGJCeGxNWkx6bFg5VW5aaUtjWTUzZGtCVXlrdWU2NklGMmg?oc=5",
+      "date": "2026-12-18T08:03+00:00"
+     },
+     {
+      "titre": "Sanofi : le Japon autorise Dupixent chez l'enfant dans l'urticaire chronique spontanée",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORE83U2RvZnBIanF0VXIxMGdIMnhnWmdEV3RpWE5uRVhlTEIyWXhONVZFRXNxQUNUSFJpdW1QbUFOb1NZY2dEUWNMY2tweDg1dlZ6YlpRcGhaS095Q2NLODhmQ1ZXQ3k4dndwb2JHSW5OWDlXVGdwdEVEQzd6NFB4SmZzRjV1bzhMak9KM1dnMnV1UDVIWG5kMThBWmM5U1ZneS1UNURraHp4cDRVYmNHVThDckNLYl9IZTZFVXJ5b2dQd2RwTlJrdkpYek5YT3BoekpN?oc=5",
+      "date": "2026-12-18T07:56+00:00"
+     },
+     {
+      "titre": "Sanofi : le Japon autorise le Dupixent contre l’urticaire chronique spontanée chez les enfants",
+      "source": "Le Revenu",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOd0tHVU5QU0xqbk0zM2FIdHJCM2FBM3dBUVZmRk1UcTdFMmZfWW9tNWxLYl83cmxuRVdUUjc1VWo5Ri0tZzYwOFBNVEotdnoxOE1TWEJUbzZPMmhWZzdOd2pPdzU4UF9DLXBZNHoyWmR0LThGQzFMUE9ieHJHTHp0MHpuanFEX2Q2S2dyTUNTQzQxWTM1NWNJb2U5ZnA2WjNyaXVLRjg0MlMydXFKZ2htdkdCMDh0cjFwcEZGQ1BJMTAzMEhSQVF6WUt3QzhrM2EybURqcmh1RVAzUi1KT2lUaDRoTDZEZw?oc=5",
+      "date": "2026-12-18T09:39+00:00"
+     }
+    ],
+    "date": "2026-12-18T09:39+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 230.05,
+   "devise": "EUR",
+   "variation": 0.17,
+   "seance": "2026-12-18",
+   "nb_titres": 11
+  },
+  "TTE.PA": {
+   "prix": 76.24,
+   "devise": "EUR",
+   "variation": 1.23,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "TotalEnergies et NextDecade vont développer trois trains de liquéfaction supplémentaires sur le site texan de Rio Grande LNG.",
+    "points": [
+     "Trois nouveaux trains de GNL à Rio Grande LNG (Texas)",
+     "Partenariat avec NextDecade",
+     "Renforce la présence de TotalEnergies dans le GNL américain"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Extension d'un projet de GNL existant qui renforce la capacité de production future, avec un effet positif mais différé sur les résultats. Le montant de l'investissement n'est pas précisé dans les titres.",
+    "sources": [
+     {
+      "titre": "TotalEnergies et NextDecade vont développer trois nouveaux trains de liquéfaction sur le site de Rio Grande LN",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOQ3RsOTRSaTh3LTkwd3JvM05JYWRuOXQxOVhGUjZwV0dZNEJvZGM1cWFyNk01SUpNMkh1NGFFZnF1clV2UUlORnRMTEtuR3lSZzJJMzFtcHozdkxxZEpXMXlHQ1FseXhsSUNhblJZNVpaYzJQeWpPbDZKTHVGdUdQQ1RlR21XaTY2bjdOTkZuUlI1dmlqRGxMZENBdXNMOHpGSFNWME1qejNoeGpYY0RKc1hfUVlSd0NtQ3dnWDhRcmdNbHFtQXl6T01mWUktR1FQWlVuMmhud3FCYTc3WTBfMWdIN09mWVMxdGt3Z29WUlZnekNtMDROX0Y0MTRpWHN6bVBJTTNzek8xRUNnUWJCajBVWThvM1o40gGeAkFVX3lxTE1tQUJfWnFESHFzNFEzTXFmbnhKYzYxRF9JSUstb3lhby1xQUdYZW0zRVJtNFFnTWh3UXZaUWhDRHhzS1pvMUJOTklFNEhFZTRYT1gtMnZUbFlFOXNKclpNclRYeFg3M0kxQjRvSkxVOEh1NW9aQkx5NnMyU2N5Z3JyTDhERnctejNDTFc1RVNoaEdsXzYwVVlaSW5VVTl3U3hQRlRVa0ZKcUZMS2o4cTFNMUE2RU5CRFZCRVJQbFVvZWcxbG9CTHEzMm9uTkY1aUFaTGl0UzNyaU1LaUctV2pFS05VNE50cUxybVI5S0hKWXFEbGI3TGNmYkZBMmJCa3liRjBIZ3BxenZIcDdLVEtqaWRGTHBWSGt6bjR4SkE?oc=5",
+      "date": "2026-12-18T09:23+00:00"
+     },
+     {
+      "titre": "TotalEnergies et NextDecade vont développer trois trains de liquéfaction supplémentaires sur le site de Rio Grande LNG",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EeFo3U1BhQTVLSlJqMmdCcVVCbWpuMnh0RTJKWkxUbFlxY1U3M2QtQk9Gd0J6SlhHTWN6QVM2ZmlydHNGYno0YVJzU1ZqNUZnakt1TUZzSTRnZHktdTRzZ1ZHQUVsclNPY1ZiQVlsakRxYUxUSHZZ?oc=5",
+      "date": "2026-12-18T08:20+00:00"
+     },
+     {
+      "titre": "TotalEnergies va développer trois nouveaux trains de GNL sur le site américain de Rio Grande LNG",
+      "source": "ABC Bourse",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNnRnNlNlWjVMNzBfcFhqR1U2R2lEalUzaGMwek9BZi1Uck1ZOF9rSkdDak1JajBxSmhOWnBhemh5Q3hKbDdRbWU1OUZPSmpqbm9VdEdmUnRuVG1BNTJWbEpISkJfVjdrdXpydllCOWE5NkQtbnhNM3Y4MzJEM3Fta1h1RUtzemdCWkxhQmtJdDFielJneTZRNG1NUGk1MWNxU21hV3kxQ3dmZ0t3NWd0RWJCYlhsenFuWGpvbk53?oc=5",
+      "date": "2026-12-18T07:54+00:00"
+     }
+    ],
+    "date": "2026-12-18T09:23+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 117.3,
+   "devise": "EUR",
+   "variation": 0.6,
+   "seance": "2026-12-18",
+   "nb_titres": 9,
+   "actu": {
+    "resume": "Trafic autoroutier de Vinci en recul de 6,2 % en novembre, freiné par le prix des carburants.",
+    "points": [
+     "Trafic autoroutier -6,2 % en novembre",
+     "Pénalisé par le prix de l'énergie et des carburants"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Une baisse du trafic réduit directement les recettes de péage des concessions, mais l'effet reste limité car il ne porte que sur un mois.",
+    "sources": [
+     {
+      "titre": "Vinci : le trafic autoroutier recule de 6,2 % en novembre, freiné par les carburants",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjdqSUpuOExOSmlBWkpRUEpBQXRkTmpIOUUzUGpjZllaV0lOcFZFc3UyYmtyR250czZFa1d5SmJNcUZmcnJGeXdWWHQyaUxvU2xhN0lwYW1aUWkzMDJyLXN1bzhULS1DZ1lqSHNxS3NNNFhaUzVadHAxQ21GMlh3NHcyTk5yalA3Zy1peTdZVF9fbDUwQVpZdFhTYmlaNUJGUGRyNGV0SkROTU5SYTNUTjhMb0M5RUlhakw0VWw5MG96d2wtMGFNT051VjhMdw?oc=5",
+      "date": "2026-12-18T08:08+00:00"
+     },
+     {
+      "titre": "Vinci : le trafic se heurte aux prix de l'énergie......",
+      "source": "Fortuneo",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3lXcUF0OEp0SEd3aUJuRXB5LUtzbmFpU1BmRm9zNzVxSHRKMUVkS1BnVEgtWXFmZG1TTjlQbjRxUERlUlgxdHFLYnBnM2U1aXQxLXZSbGJmdlpmV0tYWVBGOTQzUS1YQTJIaFNKcmNJeEx1QjcySnJpY0Z3WmQwQWc3Z04tV05hOS1zMk9wMUcwNTZ4TWhPctIBngFBVV95cUxOaUhXSDB2Y2g0Z0wzRUpuV2x4SUdRUjZmTzNMVWJjcVBuNUs3d3V6el9TZWZEQTN4VkhwQXhzWFA4TV9OZm51TDRfMjB2YUpIeF9ESlA4LUNFcG5tWkw1bkk0UTZHejNELVlRRW9oZVowS2NTTW11Rkdla2dYVmcxZWttcUJkQkUxVDhhTjNlaXVGTVU1b1FObUFzM2c2Zw?oc=5",
+      "date": "2026-12-18T07:57+00:00"
+     }
+    ],
+    "date": "2026-12-18T08:08+00:00"
+   }
+  },
+  "V": {
+   "prix": 423.64,
+   "devise": "USD",
+   "variation": 1.12,
+   "seance": "2026-12-17",
+   "nb_titres": 1
+  }
+ }
+}
