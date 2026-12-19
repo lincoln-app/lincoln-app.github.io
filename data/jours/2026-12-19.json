@@ -1,0 +1,398 @@
+{
+ "jour": "2026-12-19",
+ "genere_le": "2026-12-19T10:25+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-18T18:25+00:00",
+  "fin": "2026-12-19T10:25+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 182.18,
+   "devise": "EUR",
+   "variation": 0.41,
+   "seance": "2026-12-18",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 199.48,
+   "devise": "EUR",
+   "variation": 1.35,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Une armée commande à Airbus deux satellites pour traquer les missiles depuis l'espace, un nouveau contrat.",
+    "points": [
+     "Commande de deux satellites",
+     "Détection de missiles depuis l'espace"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Nouveau contrat de défense, modeste en volume mais positif pour l'activité spatiale d'Airbus et son carnet de commandes.",
+    "sources": [
+     {
+      "titre": "Cette armée commande à Airbus deux satellites pour traquer les missiles depuis l'espace",
+      "source": "Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdk5pbm1jazhsVHhGWUtjZXFSZVNOQ0ZZU0VBbDV5ZUo2SkxlRGRWQ01DbFRuS0dQcndhcnBERGhfRUFpQ0dUV283d29CTU05akVHMzJvT2Q2Z21yVUVKa1NEaDZmZW9fXzZwcVJSbG5QOTROZVQ3Z01Kc1NjSHFzYmtraDdweURUYU45SlZpazVSZGlpek5jdHRscTVDT09lQUFwY0luajI2elA0NF8ySzMwVXlQOE52VTc2bXM0Y1hfNjJZakZtQ0JZNG50QjlRSVhvQ284enRkUQ?oc=5",
+      "date": "2026-12-19T05:04+00:00"
+     }
+    ],
+    "date": "2026-12-19T05:04+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 337.76,
+   "devise": "USD",
+   "variation": 2.75,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Une procédure de demande est ouverte pour le règlement de 250 M$ d'Apple dans l'affaire Siri, désormais expliquée.",
+    "points": [
+     "Règlement de 250 M$ dans l'affaire Siri",
+     "Démarche de demande de paiement désormais détaillée"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Étape concrète et juridique qui fait avancer le règlement, mais montant modeste au regard de la taille d'Apple, donc effet faible sur le cours.",
+    "sources": [
+     {
+      "titre": "Processus de demande pour le règlement de 250 millions de dollars d'Apple concernant Siri, expliqué.",
+      "source": "fr.qz.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oSGVCdUNVMS1kNlROVnJOdXQ2RkY0ZEZPVjFxeEM1S18zZXVSOXhSb3JDbVgtWHhlREdLQ0JtSWg1UExQTFhkaXk2UjVtSXRNR21NQ1c1Tm9PWHhWU0RqN1BrS24xYWVxWDczcU9B?oc=5",
+      "date": "2026-12-19T08:40+00:00"
+     }
+    ],
+    "date": "2026-12-19T08:40+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 47.01,
+   "devise": "EUR",
+   "variation": 1.34,
+   "seance": "2026-12-18",
+   "nb_titres": 15
+  },
+  "BNP.PA": {
+   "prix": 92.29,
+   "devise": "EUR",
+   "variation": 1.51,
+   "seance": "2026-12-18",
+   "nb_titres": 10,
+   "actu": {
+    "resume": "Deux nominations au comité de direction de BNP Paribas Real Estate Advisory France, filiale immobilière.",
+    "points": [
+     "Deux nouveaux membres au comité de direction",
+     "Filiale immobilière du groupe BNP Paribas"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Changement de dirigeants dans une filiale immobilière, sans chiffre ni impact financier annoncé : effet faible sur le cours.",
+    "sources": [
+     {
+      "titre": "Deux nominations au comité de direction de BNP Paribas Real Estate Advisory France",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPWXRrYS1HVnF3cmJSNkRtUGRZbXpsb1doTGtVbWhKQThoVTVSNjc4Ml8tZ0RKdFJ3b00xTEZhOWpaUU9xMkY3ZFRwS2xUWnh6VXhVSl9zejl1WTRHOHRLUmVfRGRuVlZiOV9jS01Kd2Y1b3hlQVNVcjhTVGZDOE9wNERBT1d1akRqckpxd3pHN1FhRTA3Rk44bkdteHNBTHJoOEpEdE54bW5vTkZlZm1RTXo5akQ0bkE4cTRaR0lZTmVwTDgzSEdvNmNpdUVUdFJmT1gyenZuZThmbjlRdjBYRGFsMXo0U294d3FGTU5RTWdRRnlCQWJ5UjI5Q3cyeC1yVnpfY0ZKb3NNLXYwUkJMY0VIcy16Y2llYXBhX3NJV3VMSzl6RDZJYUphRW5BdlUtQnVKNA?oc=5",
+      "date": "2026-12-18T21:33+00:00"
+     }
+    ],
+    "date": "2026-12-18T21:33+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 46.84,
+   "devise": "EUR",
+   "variation": 2.14,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Bouygues Telecom, Free et Orange signent un accord engageant pour racheter SFR à Altice, pour 20,35 Md€.",
+    "points": [
+     "Prix : 20,35 Md€ (21,70 Md$)",
+     "Finalisation possible d'ici fin 2027, sous réserve d'autorisation",
+     "8 000 salariés : garantie jusqu'à deux ans"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Le rachat réduit le marché télécom à trois opérateurs, ce qui peut soutenir les marges de Bouygues Telecom. Le coût élevé et l'incertitude réglementaire limitent toutefois l'effet.",
+    "sources": [
+     {
+      "titre": "Bouygues Telecom, Free et Orange signent un « accord engageant » pour le rachat de SFR, la vente pourrait avoir lieu « d’ici la fin 2027 »",
+      "source": "Challenges",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYlZ3a3p1YkFDRHh4RnNMQWowNW5EMFV2c0NRUGczSjN6RTdkbElGLXMtMkdVN0toc1gtaS1Sb1IxWl9xUXhNZ19Uc0p1ckRBRWt1bzFPMGQxeGk2LUxCUlFCOF91VEI2WFRCYWFrbi0tTHhMRTZabGJXY0t6bkQwdllvWHpoUzRBNEdsV2pIRU9OWXdNYUhuZmpKN1M5akdMbW5fOExfcU04QTVRX1VoMlRtQlUtd1MyeEpwOVE0YXdzUjBlb0pZV3pGY01RNUtLb2E0b2I1cEttZ1BQLUNMSVFIdGZkLUxKQXh1cXQyV2VjZkxWNmlyd19BWmswWlM0WXdpNk5GTExoa0Iw?oc=5",
+      "date": "2026-12-19T10:12+00:00"
+     },
+     {
+      "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
+      "source": "BFM",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOSjZpTmJDNGZrazhWUjdYTC1qNmc5S253NDBVOFZvQlM1V2I3YV9nN3NrNjNHcXV4dHZROGdkWXRFSjZfOVQ4M2t4QmdpSTNGaXJzMHNMeTFFa3Zac09nSkt5NTMydndrdXQ0R3VWU3lHTHBGYWtGYUlxV1dmQTJLZWRJbDRCOG5WdXh1UUxKdDN4YUhUUVJkQ3l1VURjM3VzS053NXhjVDRudW5nUkVoWGpZUkVBNGdXQVRPQUNldUhoRGV0TFVmek9temZ5a1g5YnBzTEJCZlo0VE02NTZadGhMS1FZNFNKMWNNSTg0VkpPbDZ1aElGU05tVXRoazR3aU5EQnRyNEEzZnVfR2ZVLUZ2MUVXSDNJTDRGdzZWQWpDbW5CbWNFeU1OZE42SnRRLXBmNlJveXJEVzEtV1BsQ2U1WVJPa1cxX01oQU1pYTBmUQ?oc=5",
+      "date": "2026-12-19T09:08+00:00"
+     },
+     {
+      "titre": "Orange, Free et Bouygues Telecom s’engagent à racheter SFR pour 20,35 milliards d’euros",
+      "source": "Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOHdsV01GVjhtNG5aa3dCSVBHdzJxUWg0c3Aya2ZZdzZCdUhhWEpyZ1FZQmJDS0V4YUplbTh0SkgwWERaSU82c2ZNV2pEUjFkZ2Z5eml3Z0RFQmE5YWlWVWdBOU9PZDJaeUl5STRYdnZXVDZQMjM0YjFzcTA0MFJNOVhNdmpVbFRLRUpFd3lsejB6T1htaGZBLVJfVEppRDI3LUZvenNvbmtWNU9LYk5NQWF6eGdRSnVCT1FpRTVVeEhFU3lua2lYUGZpM1lVaXpsOS04?oc=5",
+      "date": "2026-12-19T08:39+00:00"
+     }
+    ],
+    "date": "2026-12-19T10:12+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 391.05,
+   "devise": "USD",
+   "variation": 0.51,
+   "seance": "2026-12-18",
+   "nb_titres": 2
+  },
+  "KO": {
+   "prix": 93.38,
+   "devise": "USD",
+   "variation": 0.64,
+   "seance": "2026-12-18",
+   "nb_titres": 2
+  },
+  "BN.PA": {
+   "prix": 65.7,
+   "devise": "EUR",
+   "variation": -0.09,
+   "seance": "2026-12-18",
+   "nb_titres": 1
+  },
+  "HIVE": {
+   "prix": 1.58,
+   "devise": "USD",
+   "variation": 8.22,
+   "seance": "2026-12-18",
+   "nb_titres": 2
+  },
+  "MC.PA": {
+   "prix": 368.05,
+   "devise": "EUR",
+   "variation": 1.41,
+   "seance": "2026-12-18",
+   "nb_titres": 13,
+   "actu": {
+    "resume": "LVMH obtient des dérogations de l'AMF pour sa réorganisation, Dior prépare sa simplification",
+    "points": [
+     "Dérogations AMF obtenues pour la réorganisation de LVMH",
+     "Christian Dior annonce la mise en œuvre prochaine de son projet de simplification"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Étape réglementaire concrète et nouvelle sur la réorganisation, sans chiffre ni impact financier annoncé, donc effet plutôt faible et légèrement positif.",
+    "sources": [
+     {
+      "titre": "Réorganisation de LVMH: des dérogations obtenues auprès de l'AMF",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRDhGNWZ2a2QtNjA3TEhGMndEUXFxZDRfZFRabklNOHdlOUEyLUNFekN4bmtjNlpJU2NBc2tzTFVvaXBmcG5CdnBMcnVTNjg3TExoNWVJeXZRdXIyUm1NZzVwN09leEppYzRBbkFjNEJKMVdmRUoxYzh4WWlDd0tlRl9tcW9vMm9aODhDWGlJUmhpdkR6MnFVWW1najREV2hEZUlIb0h5bXpqWHRWQndBOHczQWZfRGRTY3AwWDE0Yl8?oc=5",
+      "date": "2026-12-18T22:01+00:00"
+     },
+     {
+      "titre": "Réorganisation de LVMH: des dérogations obtenues auprès de l'AMF...",
+      "source": "Fortuneo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnN1dEZnc09XR1ZGeGtnS2xhNzlyR1RXQkJWSG5JeXg1OEZQdTFxaF9KcmJOU3VsdXVoNm05LU5QOE91V1R6OTNHeF9QZXlVd2VldEN3dUVHYkJleVR3OVA5a3ZmQkJDdVlISWgwb3pyUGhqV1BvbExReVQyZlVDSllUOG9JRHJaRG51aTdqOFJFdENLckRrcTlabFZaT0lDZVBhS2I5SHEtYTctQ2fSAbMBQVVfeXFMTy1oaXJOcU9GX1l3MWhheE14T3UwZ20wdDJZbmkzRTRPOVRQVTM4alhHWUdVbnd4N196dXlpME9fWk1LYVVoRi1SeGtmX2U3UGVRVWt1aXBkaTRvZmZORWl6ZGo5N0ZIMUVSNnhKdmdPM25BNHd1bEdRV2doUGt5OS1jbVNraWZBYnNBOVVKRTZ5RlZtSGt3c2Zpb3VSNXhtQUEwMWZLWWw1TUc2RnBFcEdHNTA?oc=5",
+      "date": "2026-12-18T20:42+00:00"
+     },
+     {
+      "titre": "Christian Dior : Information sur la mise en œuvre prochaine du projet de simplification",
+      "source": "Yahoo Finance France",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1NDTTRWaVpBak1rRzV1QzNzZ3ozRUFLUlgtckJUYlNTUzFodmtjM0JBUjNsUzkxNEt1cWpQbzBRZ2htZzEtMGlBRVBCazJGVHpCU1hXTzJfYnByLW91V0NRcVFMUGZEc2FpM3VLZTRwZ2o3Yk1PREdZUWsxMDVCQXgydThOU0RlLUtiOTFjMExRYUgzLVE?oc=5",
+      "date": "2026-12-18T20:42+00:00"
+     }
+    ],
+    "date": "2026-12-18T22:01+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 141.22,
+   "devise": "USD",
+   "variation": 2.5,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Une filiale indonésienne de Megaspeed est soupçonnée de passer en Chine des milliards de dollars de puces Nvidia.",
+    "points": [
+     "Soupçons de contrebande de puces Nvidia vers la Chine",
+     "Montant évoqué : plusieurs milliards de dollars"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Nouveau cas de détournement de puces vers la Chine, qui renforce le risque de contrôles export et de pression réglementaire sur Nvidia. L'effet direct reste incertain, car Nvidia n'est pas mis en cause dans les titres.",
+    "sources": [
+     {
+      "titre": "La filiale indonésienne de Megaspeed est soupçonnée d'avoir fait passer clandestinement des milliards de dollars de puces Nvidia en Chine.",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQllQR1JtbHVlVnlhdFVTMjJycjloWXY0aEZlbS10b05GTXpNOHRWWW84S3JMcUhwaXVSWVo2UFBuMTJIbE9jendqUUNmNmpRQk42WjFJcFhnOG9ReWFCbm1USHZWWk5jNnZyb1I2U2ItR1FSdXJLbktoSHY2aVJpLW1RNDlEMHBObnE5THlxRTBvMmFqeVR0aklXT19RQWVSVnAtUUJOV21qaWI3ZHlPdg?oc=5",
+      "date": "2026-12-19T08:36+00:00"
+     }
+    ],
+    "date": "2026-12-19T08:36+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 16.88,
+   "devise": "EUR",
+   "variation": 1.02,
+   "seance": "2026-12-18",
+   "nb_titres": 2,
+   "actu": {
+    "resume": "Orange repousse la fermeture commerciale du réseau cuivre (ADSL) dans 1 807 communes, sur décision de calendrier.",
+    "points": [
+     "Fermeture du cuivre reportée dans 1 807 communes",
+     "Maintien temporaire de l'ADSL pour les clients concernés"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Le report prolonge l'exploitation d'un réseau ancien, avec des coûts maintenus, mais limite le risque de perte de clients. L'effet sur le cours reste faible.",
+    "sources": [
+     {
+      "titre": "ADSL : Orange repousse la fermeture commerciale du cuivre dans 1 807 communes",
+      "source": "Génération NT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWUpkOUFfZENZaUtDdTk3c09rM21tVzg5UW5GcVZXRGdNZ3ppUnFCOE8yR29KaDBiSDJEUzhoWlRNVm5MOXNnWGJ3ZGNTZlhZYlhLalNWYVZUSEctNkxKZ1UxZFFxc0YtenhhcF9ZVS14T3lfSmhQTklodjQzM1J4VTU2a2VpUWUyQXlhTHBBd09IeFg2N3dlctIBngFBVV95cUxOajBpX1N0ZWhzT0FPTEs0UUJUWlN6NzNGNlFuVHpUdVdHM0I3OFI3WHNveWoyaDR2aFZLOGdNSnRuR210WWZITGpxOTFXUjdoVWJIQTBPVHgyNXJLeFFoTTVWV2w0bFJ1M094YklKYl8ybm15d0hFZUdnbjJhSWhCS01qcnJXREEwWDI0d3VEbG5DdjdrdXExcnV4SE02Zw?oc=5",
+      "date": "2026-12-19T08:50+00:00"
+     }
+    ],
+    "date": "2026-12-19T08:50+00:00"
+   }
+  },
+  "SAN.PA": {
+   "prix": 96.92,
+   "devise": "EUR",
+   "variation": 0.5,
+   "seance": "2026-12-18",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "Le Japon autorise l'utilisation du Dupixent chez les enfants atteints d'urticaire chronique spontanée.",
+    "points": [
+     "Décision réglementaire japonaise favorable au Dupixent",
+     "Extension d'indication chez les enfants",
+     "Effet commercial probablement limité à court terme"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Une nouvelle autorisation réglementaire élargit l'usage d'un produit phare, ce qui est positif, mais l'impact financier semble modeste pour un marché japonais et une population pédiatrique.",
+    "sources": [
+     {
+      "titre": "Le Japon autorise le Dupixent de Sanofi dans l'UCS chez les enfants",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQZzJkMkVEX3g2OEJnZFctdlZxcHoxLTJoNGUycFNrWnZzdGlDQ2xlTEZWbzRnekpiN1BZVUhEeXZDYk50aENGV1RQQXBwSlBBc1hEZnFFYldqV3l3RmhFZXFpZGNaekRRRXlUbW9kMGphSFRKVFJsVGxMdEdhT0pyN2J0cG9tUENfYzVSSm10QW9Oeld6VDhMM182Y0tzZXNUd2tZSWs4SWpRYWpCU3YwbnhJNVBNaWxMUXRrU3RjeDAxRTYzOXR3R2tPdTlLNThjcDBXOFhqZVBKeDZnWXZCMmdpRTd5S2ZMU1h4X045aG1vUWthSnpWcXJVdmt0dzk0ZjhIUnl3d1Q2VTdqWHdOdU9xMk9QM2tNNzdqTTM5NlM?oc=5",
+      "date": "2026-12-18T23:53+00:00"
+     }
+    ],
+    "date": "2026-12-18T23:53+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 230.8,
+   "devise": "EUR",
+   "variation": 0.5,
+   "seance": "2026-12-18",
+   "nb_titres": 11
+  },
+  "TTE.PA": {
+   "prix": 76.57,
+   "devise": "EUR",
+   "variation": 1.67,
+   "seance": "2026-12-18",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "TotalEnergies augmente les salaires de 2 400 € par an et verse une prime exceptionnelle à ses 15 000 salariés.",
+    "points": [
+     "Hausse annuelle de 2 400 €",
+     "Prime d'au moins 3 000 €",
+     "15 000 salariés concernés"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Coût social supplémentaire pour le groupe, partiellement compensé par des bénéfices records ; effet faible sur le cours.",
+    "sources": [
+     {
+      "titre": "Une hausse de salaire annuel de 2 400 euros et une prime exceptionnelle pour les 15 000 salariés de TotalEnergies",
+      "source": "Libération",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWHI5a2tyZGRCRXkwVEhESzB4X1gtRUg3akl4dC1mN2s5RUlObGw4djROTGFiWE9lRU9ic2poMndMYzgtYmE3elY1MGNKNkMwR0hEQXJsNDExUWhBdzJXd1I1d3k5UVZVWUc2MjU1TXh4R3U4Tkhndk4wR2VtQm9sc2tGMlpVWnhPN0dTZFo2NC1tTEc2SGl2ZW43bnowR1AtbnRITk9jX3dxeEF0bGRwM2pOMDdELVNCanprV2RrMnRma0twV2haYmdwcDdrVG15VmJUNmRPMW5nRnVBQXhVNXItSzN4ejNYQWVQckl4MldGTmlpOFRxa2YyNnJKZkQwbFUwQXllZHNHZmp5eThVTE1qNHdCSFBVQnh2Xw?oc=5",
+      "date": "2026-12-19T08:22+00:00"
+     },
+     {
+      "titre": "Prime et hausse des salaires pour 15.000 employés de TotalEnergies",
+      "source": "20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFhNZkZ3R0diVkhjdG1NVU4xSjF5N3dYSUM3a1JhMS1tY1NJdjdqdFR3OWhtOVRMbUVLZ0pGZFA0bk5RYXZBaWRXUm5kVEJUV3FSeHVKZURiY0lvbGdocXVvNVQ3TnhSRnk0d2RqclpwT1YzM1lKR1U5MmpvQXJPSFZMZ25RdGVkcTNIWEhKdG04R192OGJGa2VUaUVlTVpneUtWTHBTX1NNSHhMMFRvZnFZLS1fei00OXBxMHNVeUtxNlF5?oc=5",
+      "date": "2026-12-18T19:14+00:00"
+     },
+     {
+      "titre": "TotalEnergies : Une prime d’au moins 3.000 euros et une hausse de salaire pour 15.000 employés du groupe",
+      "source": "Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KX3FCVjJOVDVXQnE0VlF5SGJmTUQ0X2VGaHJQM19wQk9tYXoyY1VrMVZTRUZ2TXdSN3ZaRmRuTWJKRkdUZW1PTUZrTVIxWU4xUzBVMmIwdng0cEZfYkxXUlRWdWtteEtZb3pGQXAwVFp0cWIwNUVBUzBhNA?oc=5",
+      "date": "2026-12-18T19:14+00:00"
+     }
+    ],
+    "date": "2026-12-19T08:22+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 117.4,
+   "devise": "EUR",
+   "variation": 0.69,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Vinci abaisse ses prévisions 2026 à cause d'une charge fiscale supplémentaire de 460 M€ en France.",
+    "points": [
+     "Charge fiscale supplémentaire : 460 M€",
+     "Résultat opérationnel et bénéfice net 2026 revus à la baisse"
+    ],
+    "note": 28,
+    "libelle": "Négatif",
+    "pourquoi": "Une hausse d'impôt de 460 M€ réduit directement les résultats 2026 de Vinci, ce qui pèse sur le cours ; l'effet reste toutefois concentré sur la fiscalité française.",
+    "sources": [
+     {
+      "titre": "Vinci ajuste ses prévisions pour 2026 et table désormais sur un résultat opérationnel et un bénéfice net inférieurs en raison d’une charge fiscale supplémentaire de 460 millions d’euros",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2FJclhMdjRuVlNUemJaczdJamcxT3hTV3JFU1ZQQS03eTdfNkdxX3drSW90Q0kyUkhGMlcwZFJJV2RCSmVEVTNuTmY1X3dsS2Y4TkRFa0lmaFllMU5MS3BiVXZVZ2tlVmc1T2tIbzItNzk5U2lGVlFscHQ2ZFdRWndISlA4SmxieU9jRjEzbFhPZXl6ZThxSjd2MWdFdFFOR0tUalVQNEQxdmswMjlZaWN1dHhkeTZoUjZ1Tm1qZlpxUDBQdEtJcmhFdGMwSU05Q3NkZ3l6V1dWMzdlV2FvbUU5R2RQcWlIN0drWFlhQVF1QQ?oc=5",
+      "date": "2026-12-18T20:52+00:00"
+     },
+     {
+      "titre": "Vinci Adjusts Full-Year Guidance For 2026 Due To Higher Tax Impact",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmQxbXRwbHNwcFlzWDlmNGNEV1JnMFJvWXFObENPT0sxQWtWdmVzTGhuNTVEZTJXZVppdTlJdVF6Wk5jai1PSWhaTE9TNkc1OXQ0UEpzTzdkSWxOVl9rVURLTFNXd3NreFV0YmtnZkxYdlhhck5HdkVFUnUwUGdfTUtNenJNSTdtT1VhczNzOUlHNTdoRDI5V1ItQUtXZzlwNlktU2JPUGRveGpBN0hVWW9zemFtVkRqUUhCdk9DNkVlSnJJdnhoR2hrV21XMV8t?oc=5",
+      "date": "2026-12-18T20:49+00:00"
+     },
+     {
+      "titre": "Vinci abaisse ses prévisions en raison d'une hausse de la fiscalité en France",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcXBSN1gtcW1sZGNkMzVVV3VHTmJYMmtna0F6VmJienRSQTlXamdzQjZfR09TU0RWbkdESmlfbWItNHF2Rkt5ZFc5d0ZaY1NtYXRFanQ3Q1NNajFwOElIOE15RU9COHRMUUhvTVR5YUl0RDk5UmtiMlZQaEZpXzBCUkg3X1FqNUJFem54XzR3S2FJQll0blU0SUlhUWo2REZvYUxZNVBoa0tnc2N5WU93OUpSdzNzLVdzVldxTDgyeTFSSnBnNlBMeXdqMkI5VHY1bWJn?oc=5",
+      "date": "2026-12-18T21:03+00:00"
+     }
+    ],
+    "date": "2026-12-18T21:03+00:00"
+   }
+  },
+  "V": {
+   "prix": 428.21,
+   "devise": "USD",
+   "variation": 1.08,
+   "seance": "2026-12-18",
+   "nb_titres": 2,
+   "actu": {
+    "resume": "L'Algérie veut mettre fin aux importations de cartes Visa et Mastercard pour l'allocation touristique.",
+    "points": [
+     "Mesure visant l'allocation touristique en Algérie",
+     "Concerne les cartes Visa et Mastercard importées",
+     "Marché concerné de taille limitée pour Visa"
+    ],
+    "note": 40,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "La décision d'un État de bannir les cartes Visa sur un flux précis est négative, mais le périmètre algérien et touristique reste limité, d'où un effet faible.",
+    "sources": [
+     {
+      "titre": "Allocation touristique : l’Algérie veut mettre fin aux importations de cartes Visa et Mastercard",
+      "source": "Maghreb Émergent",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVJOOEJXaHNRTjZpUXN4MG5UQ0N6TXFIbjRaSG9WSEd6UjZPZ09hYzlheVlfTDNrbW0tOTZPR0FWUnVpa2xoWElXS0NtYkV0Z2d3dENWT3VicVROZFVDbjVqMnlsRk1PaWp3S0lucUg3WEJJeV9SUjhtNlBRcTZXeTBXMTNqcWo5U3ZITHlUY2FVZXZfV2c0TzUwV1VBdUltZGlGaThYVlNMQldSRkJWbmYxTHNON1ViTTc3Zm5kaVh2dUVy?oc=5",
+      "date": "2026-12-19T09:58+00:00"
+     }
+    ],
+    "date": "2026-12-19T09:58+00:00"
+   }
+  }
+ }
+}
