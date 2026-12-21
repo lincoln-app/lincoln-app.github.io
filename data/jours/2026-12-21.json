@@ -1,0 +1,408 @@
+{
+ "jour": "2026-12-21",
+ "genere_le": "2026-12-21T12:30+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-20T20:30+00:00",
+  "fin": "2026-12-21T12:30+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 181.8,
+   "devise": "EUR",
+   "variation": -0.21,
+   "seance": "2026-12-21",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Première tranche d'un milliard d'euros de rachat d'actions finalisée, un soutien direct au titre.",
+    "points": [
+     "Première tranche : 1 Md€",
+     "Rachat d'actions soutenant le cours"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un rachat d'actions de cette taille soutient le cours et signale la confiance de la direction, mais l'effet reste modéré pour un groupe de cette taille.",
+    "sources": [
+     {
+      "titre": "Air Liquide finalise une première tranche de rachat d’actions d’un milliard d’euros",
+      "source": "Le Revenu",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUHlkX3h0VnJ5RFZJOURNTzR2SDRCQkgtbk5BRFoyQmVIbzlvT2hZMHlNb0lCcTd2UkNBNlBhY0RJcFFHMW5zYWNwcnhRbWt3cUxRa3dQQWM1STJmaWUxRktSQmI0Zmx3Q0wyNHdEWjJZeGZnNlJOMVc2VHg3UVdVWFVCYWZGRkl5QjNRVWtuRTlPRXFUVV9yUHlSb2E1cGpzbUxwQ1I3SkpPLTc0VzViM19uYUdqR0pFZXVNVmNTcFp2NVRTbHcxUjY0S2lfNTIxMDRuazRBcm1Bdw?oc=5",
+      "date": "2026-12-21T09:37+00:00"
+     }
+    ],
+    "date": "2026-12-21T09:37+00:00"
+   }
+  },
+  "AIR.PA": {
+   "prix": 205.2,
+   "devise": "EUR",
+   "variation": 2.87,
+   "seance": "2026-12-21",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Airbus livre son premier A330neo à Vietjet Air, un gros-porteur de 389 sièges pour ses routes en Asie.",
+    "points": [
+     "Premier A330neo livré à Vietjet Air",
+     "Gros-porteur de 389 sièges",
+     "Renforcement de la présence d'Airbus en Asie"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Livraison concrète d'un appareil à un client asiatique, positive pour le chiffre d'affaires et la cadence, mais d'effet modéré car routinière.",
+    "sources": [
+     {
+      "titre": "Airbus livre à Vietjet son premier A330neo, un gros-porteur de 389 sièges",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM2pmbnRWSTVmOVozVDZSV0dsUEwxYjRkVzZLWGZtUzdXQ040WGNIck51QWZKRWlVNkloZFFRZWVXX1BCMGRPeURPUEdtLWZZWXdfSVpXUUR6YTJ4RE10NlY0Q0dreExWS2ZWQW82bXlnN0dkNlN1cDJHR0FRSFZFWWFvTDRJR2NXYUNNQnFuZU1TSlk1Z2x4aDRDZVVfMHJJYWRPV3otSkxJZkg4UERYQmFYSWQwdXNyUHBmRWtrcXRrRU9kTGc?oc=5",
+      "date": "2026-12-21T09:07+00:00"
+     },
+     {
+      "titre": "Airbus livre son premier A330neo à Vietjet Air",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGNna241MGF5U3FfZnV2N2RDZUhMV3gzallqWVppdHROWDE3UmwtejM3eUIyd2pxYlBCVVJVZFJkVzBaaTVTZHVwU01vSVRweThNZWJWY05kQlp4eXZKdElvZ2pIajlHMG1aelp0SlJOeGpmN21vdk9aa2NaTlFtOVQ4RVFYeWV2M3YzaDV6UkFjVEpmTEsza01QLXhkbm4zTGlxUzF0bHI0QQ?oc=5",
+      "date": "2026-12-21T08:28+00:00"
+     },
+     {
+      "titre": "Airbus livre un premier A330neo à Vietjet Air",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa3FVZGI5NVNPNm5wU0hKS05pa2VxTFZjdGFIS051Vjk4V1pBYm4ycUJvcXlkcEtZRUZaeUdUd1hQRFFvNEEtYTJ1Z0phZWJPaE5MT0MxTEgxRHdIV21QYmExdm9qMzJ0MEVyajVzNE9EdHd6SHJDZ3cySzJiTDl3emtOb3pWV194QlVVaFlHQi1fUVY4akVKV2Q0Vjc1R00zdDlaVzl1R1gtRmJIZmRoNldGN2VGT1JtTGl0V21QcXp1dXFyVkhRYVdvU2xfaHQ4V2lzTm5tZWJ5aEdNSWdsQUc1emhZVTVleFk1NzZBcWVtd0R1ZVNxRGFB?oc=5",
+      "date": "2026-12-21T08:10+00:00"
+     }
+    ],
+    "date": "2026-12-21T09:07+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 337.76,
+   "devise": "USD",
+   "variation": 2.75,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Au Japon, Apple prévoit d'ouvrir trois fonctions de l'iPhone aux montres connectées concurrentes dès 2027.",
+    "points": [
+     "Trois fonctions de l'iPhone ouvertes aux montres tierces",
+     "Effet attendu au Japon à partir de 2027"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Ouverture contrainte par la réglementation, donc un coût pour l'écosystème Apple, mais l'impact financier reste limité à un marché et une échéance précis.",
+    "sources": [
+     {
+      "titre": "Apple prévoit d’ouvrir trois fonctions de l’iPhone aux montres connectées concurrentes au Japon en 2027",
+      "source": "Planet Sans Fil",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS1pQX2htODBHakdpeW13N3k3RnRaek53TUdWNURYZW5iUFFDNkpKVHowWUtybVprVWRYUDY2SmZOSGlKVUJhWjVSMEhMZG93YTNlTGdLWWtDb2hRdUlucnI2UFdGZzVoM2NRMFVnME1kTDNYVFFaR0VRXzE3Sjh6ZDZuNlQ3bk04engxbnFFbDRrOWhVb25FUlhkRlo5Yy1Z?oc=5",
+      "date": "2026-12-21T12:23+00:00"
+     },
+     {
+      "titre": "Samsung et Apple vont produire moins de smartphones pliables en 2027",
+      "source": "PhonAndroid",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUkVNTjExRmt3dVdIV19rWE1mcmczWVFwc2dZOGNuRkVEdmZzbW55WFh6Z2loeFZ4NG9pY0tUUlRHb3NXWjFoamNlUExGTFZ1OEsyUUQwUjVCWVU3NEFxaEd0UEZ6aFVHU185Z0NJV05BSXlZRFZrSDdiRncyNVNNSWNpOVJ5Yl94NW9ybmNmSzd5QW9kWGFYZnFnUHZ6d08ybWRN?oc=5",
+      "date": "2026-12-21T11:01+00:00"
+     }
+    ],
+    "date": "2026-12-21T12:23+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 47.18,
+   "devise": "EUR",
+   "variation": 0.36,
+   "seance": "2026-12-21",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "AXA s'associe à Oaktree pour un syndicat de réassurance au Lloyd's portant sur 1 Md€ de primes.",
+    "points": [
+     "Syndicat de réassurance au Lloyd's avec Oaktree Capital",
+     "Environ 1 Md€ de primes en jeu"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Partenariat de réassurance qui diversifie les sources de capacité d'AXA et élargit son activité sur le marché londonien ; effet positif mais mesuré vu le poids limité des primes.",
+    "sources": [
+     {
+      "titre": "AXA s'associe à Oaktree pour un syndicat de réassurance au Lloyd's, 1 Md€ de primes en jeu",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZTN1RWJiWnFPSU5ZZlNrUC1MSkgwbW9RbDdnUlkxblZJVFRYT2NhRVVYczRVc1NJcllybGxXeEZGM25tREp3VkpoNlEzQU1tS1ZnOVBsUVA2VGJYRmMyNlgyTTlvemtDLVpKeWVjaTc3VUpQNUFNb1NzTVJZRHR3ek12aFh5Z0JBdFNjS2JpWlZ2OFhMdWFnWWNXenlsRVZYX2p5d1VuOVJBMzdyTnE0a3pMekxrYkVKVWRhU0xuR2M3SVJmVk1VTF9ueWxaWjd3VVAzT0xfSzk?oc=5",
+      "date": "2026-12-21T08:37+00:00"
+     },
+     {
+      "titre": "Un syndicat de réassurance au Lloyd's créé pour AXA",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUEYtUUlDemVYUTBWT2JOelVQRGdLNllWVEtkcEVGUVN0RU5yTzY5V0pNWnVWeFlqcXpwRzZlZ1p5dktib21vTHhoOUwxcjZORDhpWGJWd2REV1k0TU5Ib29iNWZpM0hFSHVzdlJjU2NBa3JLb09OSzNCc0FVUTd5LVVGVWJBTGMwdml5MlFfYXJwc005N18xT25jdFJKYm5Ob1J1b2V6WjhXS3Vjcl9Ucg?oc=5",
+      "date": "2026-12-21T08:24+00:00"
+     },
+     {
+      "titre": "Axa lance un syndicat de réassurance soutenu par Oaktree Capital Management sur la plateforme de Lloyd’s",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMjg2bHNGRTZ5Ym9kNHAyVkxaRUswekNHeGhuTHlJYWFhMjZSUG5aTEJITldZRWZkaWJ2MHd3Tm9nY3BNRVJ3c1BDVmFXSDlLa3UtRUh1SjFVdmRETERLcXZjeEg1TG1nSW1KRDE0VUlkREZUUTRwUmRaWHJ3ckRQbjgzNFNLWjNkSDVmbUppbll6X2pxNHlTbmpBOWdLUlE2VTd4Q0RtNXZoODVZcVlyeGtLTUkxSmxNYVNLMlh6cmRPTTRuQ0pPSTRtMmYtX1I5UnM4QjdVNWZpT2FoZzhHWVpiNlVxTm8tQVo2emxHaDFnZw?oc=5",
+      "date": "2026-12-21T08:13+00:00"
+     }
+    ],
+    "date": "2026-12-21T08:37+00:00"
+   }
+  },
+  "BNP.PA": {
+   "prix": 93.23,
+   "devise": "EUR",
+   "variation": 1.02,
+   "seance": "2026-12-21",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "BNP Paribas cède sa filiale portugaise de crédit à la consommation Cetelem Portugal à CaixaBank pour 620 millions d'euros.",
+    "points": [
+     "Prix : 620 millions d'euros",
+     "Acquéreur : CaixaBank",
+     "Impact CET1 d'environ +5 points de base"
+    ],
+    "note": 57,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Cession d'une activité non stratégique pour 620 M€ avec un impact positif modeste sur le ratio CET1 ; effet net mais limité pour le cours.",
+    "sources": [
+     {
+      "titre": "BNP Paribas cède Cetelem Portugal à CaixaBank pour 620 millions d'euros",
+      "source": "Le Revenu",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTEhNNWU2NlhYN0ZSbndjUHRNYzBRSzhQckxaQW9kZENnRU4zeTgzNlpoSjNpVVBwb0dYU2VKNHlEN25OQmZjMGNlSzNfU2NsLUZkTDltTEd6QWpYZEl4dXpuSWFwaWNUSXRJd0doSlp2dWRyWkZGejN4bWxzelU0U1dpcDZfU3BpaHVnb0tYOWt1VEVaWUhySHdFMGZRUnVWOENyQlp6dndBeE9uUlBqX2ZBNU56b2hNelJNRXY5amZuRWhtWkszUUp3?oc=5",
+      "date": "2026-12-21T11:43+00:00"
+     },
+     {
+      "titre": "BNP Paribas cède Personal Finance Portugal à CaixaBank, impact CET1 de +5 points de base",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRlhYRXlXcXhaOUFfNXpHWHVjZ0tUSmdkeUZnZkVJXzBQbGtDckdBT21JNE44bjRIX3VRX2tYbnpDd0pWUDVUbXBLelRzMW5TVVc4UEQwRTlZdE1hNlpfRjdrWUVQeEd3NEswQTBIZHBBa2VfcjV2MjlTNkE4MXdBUVpnVWJHQ1FOemZtOFluRVFudHdTZVJDZjNpQzVyWlJHWjRaZWtqLTk2cFBpRVdxOGstZ0dWRDlsb0ZWVy1KeU9VVi04d2dRbUx1dk9aS0NWaS1SVnl6Nm9FcmJz?oc=5",
+      "date": "2026-12-21T08:35+00:00"
+     },
+     {
+      "titre": "BNP Paribas va vendre sa filiale portugaise de financement aux particuliers à CaixaBank",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdkNSN2Y1ZU53SlotUWd3RTltd2dlUnV4UHczT25tck9ubG9NOFJXaUZKdGZXcW5PVjZzZ0gxVlAxMGVwTkNmWVlvMFlEMEptMl9oN05QOFhoaHJZLXd2VldIQ3BTRDBXcDlyLXdJS1BSMlFUQTE0WVZGTnJXenlINDNmYkpDWF9VcWxVWUdPSUdrQU4xal9EMG1OaDRaaWFFckdKbE5Ubjd5R1ZMeUFmc1RVdk41TElMLWU1djBJV1AyZlU2SjlsdUpKWjZwakdKQmJldlZDMkRjTE9kV3Y2TE8wa0tqbWNu?oc=5",
+      "date": "2026-12-21T07:44+00:00"
+     }
+    ],
+    "date": "2026-12-21T11:43+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 47.08,
+   "devise": "EUR",
+   "variation": 0.51,
+   "seance": "2026-12-21"
+  },
+  "AVGO": {
+   "prix": 391.05,
+   "devise": "USD",
+   "variation": 0.51,
+   "seance": "2026-12-18",
+   "nb_titres": 4
+  },
+  "KO": {
+   "prix": 93.38,
+   "devise": "USD",
+   "variation": 0.64,
+   "seance": "2026-12-18",
+   "nb_titres": 7,
+   "actu": {
+    "resume": "Coca-Cola redevient sponsor officiel de la CAF pour la Coupe d'Afrique des nations (CAN) 2027.",
+    "points": [
+     "Retour comme sponsor officiel de la CAN 2027",
+     "Partenariat signé avec la Confédération africaine de football (CAF)"
+    ],
+    "note": 57,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouveau partenariat marketing sur un grand événement sportif africain, avec un effet attendu limité sur les résultats du groupe.",
+    "sources": [
+     {
+      "titre": "Coca-Cola retrouve la CAF comme sponsor officiel de la CAN 2027",
+      "source": "L'Economiste",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVg1M1ZxcG8zRXM5WGtLZG8ySUxXX094M0tPQ2Q0d1lDOXB0R1gtWHhzNkprQllDX1M2SmNiZFdoeDFEOV9IV0tXRmk5dndKM0pPN2pmODJfUnFiTE16UTd6WnhHZmJHNHlBbk9YVVVCb0l6VzgxYTdOVzQzSmV1Zkd4bWlIS0RDQ0x6eWE3LVR2WlIxcVRHS2dTeXZ1R3NSY19wUURhVQ?oc=5",
+      "date": "2026-12-21T11:02+00:00"
+     }
+    ],
+    "date": "2026-12-21T11:02+00:00"
+   }
+  },
+  "BN.PA": {
+   "prix": 65.7,
+   "devise": "EUR",
+   "variation": 0.0,
+   "seance": "2026-12-21",
+   "nb_titres": 3
+  },
+  "HIVE": {
+   "prix": 1.58,
+   "devise": "USD",
+   "variation": 8.22,
+   "seance": "2026-12-18",
+   "nb_titres": 6,
+   "actu": {
+    "resume": "Cantor Fitzgerald maintient HIVE à Surpondérer mais abaisse son objectif de cours de 4 $ à 2,40 $.",
+    "points": [
+     "Recommandation Surpondérer maintenue",
+     "Objectif de cours ramené de 4 $ à 2,40 $ (-40 %)"
+    ],
+    "note": 35,
+    "libelle": "Négatif",
+    "pourquoi": "La forte baisse de l'objectif de cours est un signal négatif pour le titre, mais la recommandation positive est maintenue, ce qui limite l'effet.",
+    "sources": [
+     {
+      "titre": "Cantor Fitzgerald maintains HIVE Digital Technologies at Overweight, lowers price target to $2.40 from $4",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPamdPVi1adjlEOUpabUxhZHZqd25rQ1lya1lENmJMVzZQZVRIbXFBQ0JUOFRjd0wya1ZvTE9fSHdRZGkwYTY2U2VJWUttWUVZaERRczdqTi16cjFSTHJ5OUJ0RXdOVmdVWFdXYWQ2WkVjMWxDY1ZYZjF6aHl1MU5QRDdFeDhiNDZCQ1c4VGRVXzgyeTZnaEtQdksteVB4TGxIUy1JVkhxVjRPTkJvN190d2M1NXFXbElPdjg2d2ZRVVBhZzhqUFhjUkU1SE5xbGlIMEZRT1FDLUZ4R0VQM1o2OGpLN1l5M1FnNVl1el9iNlJ1VzVnU1pR?oc=5",
+      "date": "2026-12-21T12:09+00:00"
+     }
+    ],
+    "date": "2026-12-21T12:09+00:00"
+   }
+  },
+  "MC.PA": {
+   "prix": 370.95,
+   "devise": "EUR",
+   "variation": 0.79,
+   "seance": "2026-12-21"
+  },
+  "NVDA": {
+   "prix": 141.22,
+   "devise": "USD",
+   "variation": 2.5,
+   "seance": "2026-12-18",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "L'UE ouvre un examen du projet de rachat de Hugging Face par Nvidia, qui peut retarder l'opération.",
+    "points": [
+     "Acquisition de Hugging Face examinée par la Commission européenne",
+     "Examen réglementaire pouvant allonger le calendrier de la transaction"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Un examen antitrust retarde l'opération sans la remettre en cause à ce stade, d'où un effet faible et légèrement négatif.",
+    "sources": [
+     {
+      "titre": "L’acquisition de Hugging Face par Nvidia fera l’objet d’un examen de la Commission européenne",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU1o0Snc4WmdWaktCN0lGOER2aGZiLXZ6WUR0dDV5WTBpWlYwRnRRd1d3TnpsQmNKaUlQdjBPemI0RFVtcVRSckRuT29TUzNvaTBSblpXV2p3NFVqdDNOUjExVUY3NFh6NlltVEtGZ2lFVXFSejlvNk5LZWxBYzdtRlhxalNTZnZ5VThhdU5hRXMyU01oYnNvLWx6cnlqbmVIaER3aXpTNTR4anhUQzNCY29hSk5rSm13azBDNG94YkVmalE2Q3ZWRDZweG1YRzJFbm5MdTNEdU9JUUdpczRNUVpOcDdaVzJaUE5PUQ?oc=5",
+      "date": "2026-12-21T11:41+00:00"
+     },
+     {
+      "titre": "L’acquisition envisagée de Hugging Face par NVIDIA passe à l’examen de l’UE",
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLXc4dmZnTlRUV09LOENpVk1jb3dneEljQkhNRzYyX1VkS05nQ00yOUlKTlhhZFdVZW9YNkI4UlNhUDY2ellaZW1kSXl4ZmVLaktpblE2RlFXMUtDWWdTVXlscjk0ZmpiTG56b19wRjJKZmNCZUJlenk0dnZlR1NfNWZtVVNnQlk?oc=5",
+      "date": "2026-12-21T11:40+00:00"
+     }
+    ],
+    "date": "2026-12-21T11:41+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 16.73,
+   "devise": "EUR",
+   "variation": -0.89,
+   "seance": "2026-12-21",
+   "nb_titres": 1
+  },
+  "SAN.PA": {
+   "prix": 96.87,
+   "devise": "EUR",
+   "variation": -0.05,
+   "seance": "2026-12-21",
+   "nb_titres": 3
+  },
+  "SU.PA": {
+   "prix": 233.65,
+   "devise": "EUR",
+   "variation": 1.23,
+   "seance": "2026-12-21",
+   "nb_titres": 8,
+   "actu": {
+    "resume": "SE Advisory, filiale de Schneider Electric, s'associe à REfresh Alliance sur l'électricité renouvelable.",
+    "points": [
+     "Partenariat dans les énergies renouvelables",
+     "Activité de conseil de Schneider Electric élargie"
+    ],
+    "note": 57,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un partenariat de la filiale conseil ouvre un nouveau champ d'activité sur les renouvelables, mais son impact financier reste limité et n'est pas chiffré.",
+    "sources": [
+     {
+      "titre": "SE Advisory de Schneider Electric s’associe à REfresh Alliance dans le domaine de l’électricité renouvelable",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQ0p6V2lyeXRWUk04cHZmalhwNGlkRWN6bHZQRGQ5cUFiM001QXhxcnYzVkJNMlVVTmtMUmZZZjJjUURmMllibVlMSE9NdTFJSlpoZVUwNE5GZ1JkSHYzQjJkb1BMX3VPRjhEOTkybWI1ckFucWF0OHJaR25Jd2dwSlItaDBuVVJwUzJyaE9jdFlFQWVBMTBLR3RjV3BQYWx3dksxMzQ2bXppcVVCUmNnLXNoSWZWdHNHeVo0UXBadGhORGJSWFJFaU1ZdGplUERxdHhuVkJNWm54RnkwWUZPWml0ckx1WDVsenFpN1N4Zw?oc=5",
+      "date": "2026-12-21T07:15+00:00"
+     }
+    ],
+    "date": "2026-12-21T07:15+00:00"
+   }
+  },
+  "TTE.PA": {
+   "prix": 77.54,
+   "devise": "EUR",
+   "variation": 1.27,
+   "seance": "2026-12-21",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Grève illimitée annoncée le 29 décembre au Gabon, avec une menace de réduire la production de TotalEnergies à 40 %.",
+    "points": [
+     "Grève illimitée prévue le 29 décembre au Gabon",
+     "Production menacée de chuter à 40 %",
+     "L'ONEP menace aussi de réduire la production à 40 %"
+    ],
+    "note": 30,
+    "libelle": "Négatif",
+    "pourquoi": "Un arrêt de grève et une baisse de production au Gabon réduiraient les volumes et pèseraient sur les résultats. L'impact reste limité à un périmètre précis, sans confirmation définitive.",
+    "sources": [
+     {
+      "titre": "TotalEnergies Gabon : grève illimitée le 29 décembre, la production menacée de chuter à 40",
+      "source": "Gabon Mail Infos",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakUyR05zNm4tcHJnNzhGSlhRM1RuOUo3SDdSZG1aUm03anBSU1RqcW5KS1dvaUc0a0NFZUZISEJ2d2lDNGZfU3NuWEF3bUp1QVNTNkFQdDdXdWZEZFZWUEdqVy1zZUxweVdMLU45Mk1oSGc5Q1lNempwU1c4U0xqNS00MlVEUXROTUduaGlXSGNOaXJUYWU3eEt5SS1xNW9aeFZVaWNlLWE5YkxESERuY1E3Q1RUdw?oc=5",
+      "date": "2026-12-21T12:13+00:00"
+     },
+     {
+      "titre": "TotalEnergies Gabon : L’ONEP menace de réduire la production à 40 %",
+      "source": "Direct Infos Gabon",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQejVlSFVPNC1MTWM2bkVQeU5FcGtZMUh2aW91WTBMb05mMHZ0X1BjcnRzdG1kY3lmWThfNHpfenk3dW1vYk1qM3F2dXZDV3VMWS11d1dhSGtBSjhFeUZCQk1Dei01UktOX09sX0dhM0NEZ1ZiLW9iUHhzUm5YUEtLOWttbVFTeE5XN1NrMGFTTEQ5Rlg4WWZn?oc=5",
+      "date": "2026-12-21T10:30+00:00"
+     }
+    ],
+    "date": "2026-12-21T12:13+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 113.75,
+   "devise": "EUR",
+   "variation": -3.11,
+   "seance": "2026-12-21",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Vinci décroche un contrat EPR2 d'environ 12 Md€, avec le pilotage des travaux de génie civil de Gravelines.",
+    "points": [
+     "Contrat EPR2 d'environ 12 Md€",
+     "Pilotage du génie civil des EPR2 de Gravelines",
+     "Prévisions 2026 déjà abaissées, sans effet nouveau"
+    ],
+    "note": 66,
+    "libelle": "Positif",
+    "pourquoi": "Un grand contrat nucléaire long terme renforce la visibilité du carnet de commandes, sans changer la baisse de prévisions déjà publiée.",
+    "sources": [
+     {
+      "titre": "VINCI Construction Grands Projets assurera le pilotage des travaux de génie civil des EPR2 de Gravelines",
+      "source": "Nord Littoral",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSmxTNmIyOElVMThEczU4Z2xsak5BYmhjaEUxVDVTVnV4LUYzOXQtZDBRTVBTNkFsZXZMUHA4YzdLaXNlV0VxY0s3NklOVElZY1BKTXM2aU5qZWxYZnhMVmRMSDNYZHl4azExVjgtR1Jpd0tFRmc3U3N1MTgzVEFvV2JzamF3RXdXWU9OT0p5bVpaZXR0QnFmZVFzX0dBOFBTYVptdkJLU0tEZzNWTUx6WURNN0gydDQtMDd5TGc0SjRPQUR2WWdIdg?oc=5",
+      "date": "2026-12-21T11:00+00:00"
+     },
+     {
+      "titre": "Action Vinci : contrat EPR2 de 12 Md€ mais prévisions 2026 abaissées",
+      "source": "XTB.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWjVQYmxqQkFWNmFYSzVnVVVPNEVmRnlhbmNRNktIVEpoS2FPeVoxSjN3cnBlbndZS1JKVm5jODhKSHVnc3B3OERkR0JpZnl2Ullkb0Nsa2VJSVVINjJYRXA1SDRZQmRCZUl6VjdlR3lWMGtJWWJ3bWtMWHZFUDBaNG9HSkI?oc=5",
+      "date": "2026-12-21T10:11+00:00"
+     }
+    ],
+    "date": "2026-12-21T11:00+00:00"
+   }
+  },
+  "V": {
+   "prix": 428.21,
+   "devise": "USD",
+   "variation": 1.08,
+   "seance": "2026-12-18",
+   "nb_titres": 0
+  }
+ }
+}
