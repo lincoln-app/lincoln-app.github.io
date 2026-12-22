@@ -1,0 +1,352 @@
+{
+ "jour": "2026-12-22",
+ "genere_le": "2026-12-22T12:20+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-21T20:20+00:00",
+  "fin": "2026-12-22T12:20+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 184.02,
+   "devise": "EUR",
+   "variation": 0.97,
+   "seance": "2026-12-22",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 207.25,
+   "devise": "EUR",
+   "variation": 0.0,
+   "seance": "2026-12-22",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Aircalin reçoit enfin son A350-900 Malaoui, une nouvelle livraison d'Airbus pour la compagnie calédonienne.",
+    "points": [
+     "Livraison d'un A350-900 à Aircalin",
+     "Nouvel appareil pour la compagnie calédonienne"
+    ],
+    "note": 56,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Une livraison concrète d'appareil à un client existant renforce légèrement le carnet de commandes et la production, sans effet majeur sur le cours.",
+    "sources": [
+     {
+      "titre": "Aérien : L'A350-900 Malaoui d'Aircalin enfin chez lui",
+      "source": "Outremers360",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlpVLXBjdWNnc2g3N1ViZHJOVEtlb2pHSUl1NTREc2poMTQ1WWpraWdQU1F3cG1GLTVEMXIxN1l2LXF5bkE0NEQ1ZHlsYThkZ3JRSFBnS0daR3hmZHUxdEowWVh5ajh3aEUxQ2FXU3dNc0tGMURod2NrSnNIOEpsNTJtZXpuWFB5MFZXdGFNZzZxUVE1NExKTDBMLVIzUQ?oc=5",
+      "date": "2026-12-22T10:10+00:00"
+     }
+    ],
+    "date": "2026-12-22T10:10+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 342.01,
+   "devise": "USD",
+   "variation": 1.26,
+   "seance": "2026-12-21",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple publie iOS 27.3.1 et iPadOS 27.3.1 pour corriger une faille zero-day peut-être exploitée, mise à jour urgente.",
+    "points": [
+     "Faille zero-day CVE-2026-145459 corrigée",
+     "Mise à jour urgente pour iPhone et iPad",
+     "Flottes MDM en alerte"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Correctif de sécurité urgent qui touche la confiance des utilisateurs, mais sans effet financier chiffré ni impact direct sur les ventes.",
+    "sources": [
+     {
+      "titre": "Votre iPhone et votre iPad doivent immédiatement être mis à jour : Apple vient de corriger une terrible faille de sécurité avec iOS 27.3.1 et iPadOS 27.3.1",
+      "source": "Presse-citron",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbUR3Um5PR2UyeEdDdnUtSDJPb2hIeHpDYVh4TEVaTW1YRjh5QVlvdzFPVlJUc3ZaSEpkM1U2UUpBVjJsNHpacWZSQ2Jud19wcm96bEhNOHlVaXFUZFdlcE9ReFk4dFllOXIzU2ZhRnpzX0RfVE95clVMckxGXzBjTU9PaC1ta0tJUHZ2d0E3SENhNklGc2JQOWItYUMyUDRQNTZpcUl3?oc=5",
+      "date": "2026-12-22T10:35+00:00"
+     },
+     {
+      "titre": "Apple publie iOS 27.3.1 contre une faille exploitée, les flottes MDM en alerte",
+      "source": "ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2RiSVdIOVd3aVlaeUdFakhsalo0RHFkMmRnc1RHN3R6VkpKUTFSZUxmUHJEbGp0YXBSVHhMOVV6dVlnY0xLeWNkTDNyM2lKZGlyWm42V1hic3JWT1Y1SlQ1NTBWQW03LVBCUThrSVBWWWh6UWdxQ0RtcE93Y05HRmxIUUtnS3g4dWpwaTVZLU8xSUJLbG5qemgzYUVicmkxay1DbVRNTjZ3c193c0N3U29ib0NSZ3plZXJ3MA?oc=5",
+      "date": "2026-12-22T10:17+00:00"
+     },
+     {
+      "titre": "iOS 27.3.1, la zero-day CVE-2026-145459 est corrigée",
+      "source": "Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0VnZmltYk9SZEFIQlFHQW1jQld0Uk1KV09NQU5Wd2xZc3ZCOFdZRUc3cjlzUldIb3ZaSGY4YURmVjVmWXdSdmtVc3NnRGxSLVI1UjYtaUwyajQ2Ung0SDJod2NqMmJZNDN3a29PbDF1WDZLOXgxWnM5Tm52YkcxeGUtb1BiNXpoRVBkV2FEWlVWSmRUZkVtUHRvUm9CeDJiVUE4?oc=5",
+      "date": "2026-12-22T10:17+00:00"
+     }
+    ],
+    "date": "2026-12-22T10:35+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 47.83,
+   "devise": "EUR",
+   "variation": 1.33,
+   "seance": "2026-12-22",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "AXA XL fournit 25 M$ de couverture d'assurance-crédit à GuarantCo pour des infrastructures en Afrique.",
+    "points": [
+     "Couverture d'assurance-crédit de 25 M$",
+     "Soutien à des infrastructures durables en Afrique",
+     "Contrat d'AXA XL, filiale du groupe"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouveau contrat réel, mais de taille modeste à l'échelle du groupe AXA, donc effet positif limité sur le cours.",
+    "sources": [
+     {
+      "titre": "AXA XL apporte une couverture d'assurance-crédit de 25 millions de dollars à GuarantCo pour soutenir les infrastructures durables en Afrique",
+      "source": "Financial Afrik",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNZW9wRy1nZ2tYYm92MEktLUdkeDY0VEdtWUtEaW43Vjktck94Q0RfLWg3NmhBRVRkXzBlT1RBR3NGTFlSNWxDeXlEdUxqNDA5SGIxMUdTYUZGcHY4MDBEaE9WM2d0b0FjR241LTBDdnpTbzY0MEpVeHQ5bl8zLXR5Y0lzZEhYY1lVZk4ybjRXRTlmbC1Vd2RrVjJFNF9jSDY0eUJmVW9LUDQxTkxzT1l3OWZqUEVaU2xEM2otZlh0Q0d4ZDlaRXpJVGRyMXlqX0p0VTFCczJNRWI5VVl1SHlBMTJTTUJtbklhODVIbTJ4RTM5UjlqQXNJTzhRMzBTUjFGSFFuM1czaWZjVlM3T0N3?oc=5",
+      "date": "2026-12-22T08:45+00:00"
+     }
+    ],
+    "date": "2026-12-22T08:45+00:00"
+   }
+  },
+  "BNP.PA": {
+   "prix": 94.02,
+   "devise": "EUR",
+   "variation": 0.8,
+   "seance": "2026-12-22",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "BNP Paribas remporte un mandat de banque dépositaire pour les fonds de l'assureur allemand Debeka.",
+    "points": [
+     "Nouveau mandat de banque dépositaire pour les fonds de Debeka",
+     "Contrat avec un grand assureur, sans montant communiqué"
+    ],
+    "note": 57,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouveau mandat concret qui renforce l'activité de services aux investisseurs, mais son montant n'est pas précisé, donc effet modéré.",
+    "sources": [
+     {
+      "titre": "BNP Paribas gagne un mandat de banque dépositaire pour les fonds de l’assureur Debeka",
+      "source": "L'Agefi",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQemFpMUdTMmQ2QnpKcHNxNzVvSi1rS3dET3VMVUYzREpseUgxYWR1WVRPZFRidk1Pbi1lQUp3NkVPUjZNR2pxTjlYUWJjaXRHX1lxMXRHT2tVU3JaMFdIZ1Z1dlhOek14TlltSFZZZExEY3pwaFBvcEgtQ2U1dTNYclg3b0NQX3lMQW9QUEIyaVN3TS1rRHpmYzE4blk4R3NObEs0UkFlT3I4TmtBOXMtX3hFSkFFN241M1E4b0xMWi1PSDBnR0pQODVaS3hWQQ?oc=5",
+      "date": "2026-12-22T09:36+00:00"
+     }
+    ],
+    "date": "2026-12-22T09:36+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 47.63,
+   "devise": "EUR",
+   "variation": 1.25,
+   "seance": "2026-12-22",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Lancement des travaux du tunnel sous la Tamise, plus grand projet routier britannique depuis 30 ans.",
+    "points": [
+     "Lower Thames Crossing : tunnel routier sous la Tamise",
+     "Travaux réalisés avec Murphy via Bouygues Construction"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Le démarrage concret d'un grand chantier renforce le carnet de commandes de Bouygues Construction, mais l'effet reste modéré faute de montant précisé dans les titres.",
+    "sources": [
+     {
+      "titre": "C'est le plus grand projet routier du Royaume-Uni depuis 30 ans » : Bouygues démarre un tunnel géant sous la Tamise",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZXp3X0NUMXFrd2M4NkNSWFpOMkluRUVaaV8wRFpnWC1weWNOWkxQOUpxeXpjcUMzTC1YVTRSNEp1RzE3cmplTW9wRnJzZk5nRENFeGRnUVFUUENQS2R4Zk1qWHhSWVdldHFmVzQ5TW1aWEV1cTFIZm5IS2FpbHJPVE5sbFpJX0RxN2swY19QY2ZUdnFQZ05IcmtfRG5HUEFzQmwwMDZzMVlYOU84SnBzdnRTUi1tSWtwOEdPd2ljYnlfd3JlRC1TTHJ5MWNYQkdsWEoyQTBVN2VpOWk3RnhMbzNROGRBWWpQNHdMVmlLRVE3YUwwRUkxNk5uRkNUSGVVeksxd2dqRQ?oc=5",
+      "date": "2026-12-22T07:27+00:00"
+     },
+     {
+      "titre": "Lower Thames Crossing : le plus grand projet routier du Royaume-Uni depuis 30 ans en construction avec Bouygues Construction et Murphy",
+      "source": "Bouygues Construction",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUEhEbENTTDhQVXYzRXpGai1lOVc3TVVjd2VJT0kwTm1oZkVoSFFkaXV6b09Ra3NtaG55UGpNeXQ1cnJtclRwcVR3NEhvTDhzeXFYT01WdTNkZzJlT0xmOWJZaEptZGNVVDhRMlpEMklKS09DN1hKNjZxMlVpVkhKYnE3aGdNdTNxRzRqU0g3RXNQMF9vVUFJQzlIbmZKZzh5ZFNDcDRCQTlzZk1XZU44UmNqZWttak10M1FyVExBbmNxWWZfd0dibDZPN0tfUlpTWnIyYkpVNDNlRG1aVEdUV3ZsWFUwSjEyd2lHdHFFaXJBWGtNMzBMUmo0LUh0QQ?oc=5",
+      "date": "2026-12-22T06:32+00:00"
+     }
+    ],
+    "date": "2026-12-22T07:27+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 399.79,
+   "devise": "USD",
+   "variation": 2.24,
+   "seance": "2026-12-21",
+   "nb_titres": 6,
+   "actu": {
+    "resume": "Broadcom soutient le financement de la puce IA d'OpenAI ; l'action AVGO grimpe à la suite de l'annonce.",
+    "points": [
+     "Soutien au financement d'une puce IA pour OpenAI",
+     "Action AVGO en hausse à la suite de l'annonce"
+    ],
+    "note": 66,
+    "libelle": "Positif",
+    "pourquoi": "Nouveau partenariat dans l'IA, un segment porteur pour Broadcom, mais l'ampleur financière reste peu détaillée dans les titres.",
+    "sources": [
+     {
+      "titre": "L’action AVGO grimpe alors que Broadcom soutient le financement de la puce OpenAI",
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORWdDeW9uZlNESVBsYTBsWXBIQklXaDNsWEZ6Q2Q5Zk94SkNfTnpadGZBWHBXdlFQNjNWclNyQkpsdVcwNm1GcWJrYm1Ec01QNV9FLVZUOElLS3lPV2ZtY2pRb1V6d1ExMkVwVm9md3ZmcDZMM0Q4VlNqRGRnNmpzLU5aa2FULU5hUWc?oc=5",
+      "date": "2026-12-21T23:00+00:00"
+     }
+    ],
+    "date": "2026-12-21T23:00+00:00"
+   }
+  },
+  "KO": {
+   "prix": 92.78,
+   "devise": "USD",
+   "variation": -0.64,
+   "seance": "2026-12-21",
+   "nb_titres": 5
+  },
+  "BN.PA": {
+   "prix": 66.28,
+   "devise": "EUR",
+   "variation": 0.58,
+   "seance": "2026-12-22",
+   "nb_titres": 2
+  },
+  "HIVE": {
+   "prix": 1.49,
+   "devise": "USD",
+   "variation": -5.7,
+   "seance": "2026-12-21",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "HIVE Digital intègre les indices Russell 2000 et Russell 3000 à compter du 14 décembre 2026.",
+    "points": [
+     "Entrée dans Russell 2000 et Russell 3000",
+     "Effective au 14 décembre 2026",
+     "KBW : objectif ramené à 2 $, avis Hold"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "L'inclusion aux indices Russell peut attirer des achats passifs et institutionnels, d'où un effet positif modéré. L'objectif abaissé par KBW pèse légèrement.",
+    "sources": [
+     {
+      "titre": "HIVE Digital added to Russell 2000 and Russell 3000 indexes",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWFCUHItVW9idjMxSmdGQkc1cGo0bWM2eGpXWTU1QzB5cng0aDQtTlE5S3hJcWZGZVl0YlBBeXdhYUZsTWtRNFpiN2xWb3ZyUWJSMzgzUVJPaU01d2tFZHZDMm1Jbi03STVwYWNhQUl3eE1GMXFWNHZQUGlQT1RjWmtjRzZiSzQ5eWVYRDcyOXVjSDdCZDlTWDdRb3IybG9kNW9zZlBCcjk3NE1EeXBvRGVmc3VLQk0?oc=5",
+      "date": "2026-12-22T11:12+00:00"
+     },
+     {
+      "titre": "HIVE Digital Technologies Added to Russell 2000®and Russell 3000®Indexes Effective December 14, 2026",
+      "source": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV19Hb0Q5UmxyeF9haXpTU0JuODg4aFZheG5IZG9rZDUwdTBHS3VmbE9IamJYTlhZdmttck1wbm14NHF4T20zRWhQWVpFb2lTYUhpWXlHd2dwdURERE5rQXlnZkhMTzU2VktWbnE5M3RMM0lXbVdsZVdKOWpFMVhweHlNQXFWWVNkMzZMWlVQYnlpcDFKdGhMeFRMdFFSNkgxMDNZVWNGMHdKT0NDS0Ixc0VSSFJ2V0tOWDVBUFVOclNjWm12TUF3dTczSGJndHI1?oc=5",
+      "date": "2026-12-22T06:00+00:00"
+     },
+     {
+      "titre": "KBW Maintains HIVE Digital Technologies(HIVE.US) With Hold Rating, Cuts Target Price to $2",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdldqck5HMTctaTBPalNQREI1UFNMMG94TmxLeXVQaWIxampoRWdDYkRxdlJaWXlycG5zMVkxNnhrUGZiRjJlSlZ1SW5xQXF3ejVQaEFDc3Bramxpb2FncVo2WHFESXRHZ3VRZzltLXdjaGEybXZTa2xnRU1EOEprZ1BILXVJbU1HNzdkeThWVk5vSFpHRE5FU0c1WEhoUmlpSnZoWUJsNWF5emY4V1FLTXln?oc=5",
+      "date": "2026-12-22T03:12+00:00"
+     }
+    ],
+    "date": "2026-12-22T11:12+00:00"
+   }
+  },
+  "MC.PA": {
+   "prix": 368.9,
+   "devise": "EUR",
+   "variation": -0.24,
+   "seance": "2026-12-22"
+  },
+  "NVDA": {
+   "prix": 141.44,
+   "devise": "USD",
+   "variation": 0.16,
+   "seance": "2026-12-21",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "La Chambre américaine adopte à 331-0 un projet de loi durcissant les restrictions sur les puces vers la Chine.",
+    "points": [
+     "Vote 331-0 sur le projet de loi",
+     "Nvidia et ASML directement visés",
+     "Restrictions renforcées sur les ventes vers la Chine"
+    ],
+    "note": 32,
+    "libelle": "Négatif",
+    "pourquoi": "Un durcissement des règles d'exportation vers la Chine limite un débouché important pour Nvidia, même si le texte doit encore passer les étapes législatives.",
+    "sources": [
+     {
+      "titre": "Projet de loi puces adopté à 331-0 : Nvidia, ASML en jeu",
+      "source": "Admirals",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZXRCT2xoYUtydW11enBEQ0tTTDh1SXU1M2NsU1Nhb0dMU0RNbTdMWUpacjAtT0VSUEVyU2lVX0dfWnlWZFpVblhkUGNLV20tZHJTdHB4WjVaZXpJb243bDY3bmJPUUR2ZnR2eEVWZGRjSTc1V0xiamRfMEplN3NVVjl0TXJVdFljTU1yVTZLYnprVms?oc=5",
+      "date": "2026-12-22T09:41+00:00"
+     },
+     {
+      "titre": "Semi-conducteurs : le Congrès américain veut durcir les restrictions visant la Chine, Nvidia et ASML en première ligne",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSTRDR3p6WUFPVE5ucDlVMmlsY2VUbE1EbldGZjVSSzUxUXdTQ0g2SFY2NF9MWkhhM2IwMTJ2TlRqN2F1MkQyWWRZMWR0N0FQSXpIQzZDeGpoQUIxV3BYRjFHUHNHS2o3aTFjYXM2TmJMdHRnS3JMRkNVc3V4T0pNR3NWbVZ0bGlnNHJKc1dqaThWbGZHUjRTVUc5ZGJYRnQ2ZXJFM1NqY2Nzb1BHMHN5ZVd1Y051NnBSMkZKcXRmY0l4akhxcUY3S3JwNnd0bTRpcUktYU9fdkJRcFFINjJibkptN3pZN0QtM0dWaFMySGpCQ3V6cmlvbnVhdDZPOG9LMFZkQw?oc=5",
+      "date": "2026-12-22T10:06+00:00"
+     },
+     {
+      "titre": "Puces : la Chine juge \"particulièrement répréhensibles\" les restrictions votées aux Etats-Unis",
+      "source": "SNRTnews",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFVyV1IyTzNucnFsZ3hTRjhGVjZHaW1haDlWb1ZnS0JWa2hWQ243N3JkeVhlRzg5MkJlZHBYX1BuekNRSlp5YW1BZDJsdDRQQWFJMkRuN1lwbmJTNkhNS0NSQ1NQREZOR2RjNzNoNF8zWHRTTm1WMFFLZ2JrUjJLUG9nVWx4dHl0NkpoLUdRU2hLLXVCblJUcTRZeVFsNGc5TTJaOUpac0Q3V1lneVRhc3lyb2NkNGI2Z2hfZGJ6OA?oc=5",
+      "date": "2026-12-22T09:56+00:00"
+     }
+    ],
+    "date": "2026-12-22T10:06+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 17.04,
+   "devise": "EUR",
+   "variation": 1.37,
+   "seance": "2026-12-22",
+   "nb_titres": 5
+  },
+  "SAN.PA": {
+   "prix": 98.45,
+   "devise": "EUR",
+   "variation": 0.85,
+   "seance": "2026-12-22",
+   "nb_titres": 8
+  },
+  "SU.PA": {
+   "prix": 230.65,
+   "devise": "EUR",
+   "variation": -0.37,
+   "seance": "2026-12-22",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 79.09,
+   "devise": "EUR",
+   "variation": 1.46,
+   "seance": "2026-12-22"
+  },
+  "DG.PA": {
+   "prix": 114.45,
+   "devise": "EUR",
+   "variation": 1.28,
+   "seance": "2026-12-22",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Vinci décroche en Allemagne une première à 500 M€ : une route fédérale réalisée en partenariat public-privé.",
+    "points": [
+     "Montant : 500 M€",
+     "Route fédérale en partenariat public-privé",
+     "Première du groupe en Allemagne"
+    ],
+    "note": 63,
+    "libelle": "Positif",
+    "pourquoi": "Nouveau contrat significatif à l'international, mais d'ampleur modeste face à la taille du groupe, donc effet net mais limité.",
+    "sources": [
+     {
+      "titre": "Le français VINCI a été retenu par l’Allemagne pour une grande première à 500 millions d’euros dans le pays : une route fédérale réalisée en partenariat public-privé",
+      "source": "Media24.fr",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcHB2WnF5MU9ISFBkM210ZlhvSW1RYlE4TWlMVUpNN3lHSnhHRzlrSU1YS1dsaE5sbXVjY1dheURmRmFxN0t4d1ZQVS1hcnNFZlV6YmVYRV8xOFFUdU1TZC1vX1M5eFFwSUo4R0NXbU9HZDUzellvbVZQbWdoT1N6ZkozV25CUGlWOU9ldnMwTGZMMmZ5NkIwZjlVVkxEWWNPT0hKSGJNV0JWQjJ4VnJwM2tHTl9kTnhJMGVCVE9fLWdCdUxyb2hJazVibko0d2hmb0NvbDhFekdxdjJKcDFOd1I4V2hkdzdpVW5vRjY1bEtGeHFqZzhUekVIaW5MNmlyZTg1NGY1SGJwZ0psTENmOEx2WTVoQQ?oc=5",
+      "date": "2026-12-22T07:15+00:00"
+     }
+    ],
+    "date": "2026-12-22T07:15+00:00"
+   }
+  },
+  "V": {
+   "prix": 432.7,
+   "devise": "USD",
+   "variation": 1.05,
+   "seance": "2026-12-21"
+  }
+ }
+}
