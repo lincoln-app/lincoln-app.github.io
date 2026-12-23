@@ -1,0 +1,353 @@
+{
+ "jour": "2026-12-23",
+ "genere_le": "2026-12-23T11:56+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-22T19:56+00:00",
+  "fin": "2026-12-23T11:56+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 185.4,
+   "devise": "EUR",
+   "variation": 0.73,
+   "seance": "2026-12-23",
+   "nb_titres": 8
+  },
+  "AIR.PA": {
+   "prix": 209.7,
+   "devise": "EUR",
+   "variation": 1.11,
+   "seance": "2026-12-23",
+   "nb_titres": 15
+  },
+  "AAPL": {
+   "prix": 341.54,
+   "devise": "USD",
+   "variation": 1.12,
+   "seance": "2026-12-22",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Siri AI sur HomePod provoque une incompatibilité avec certains accessoires domotiques, signalée par plusieurs médias.",
+    "points": [
+     "Incompatibilité de Siri AI (HomePod) avec des accessoires domotiques",
+     "Problème produit, impact limité sur les ventes"
+    ],
+    "note": 44,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Défaut logiciel touchant un produit d'Apple, mais limité à certains accessoires domotiques et sans effet chiffré annoncé.",
+    "sources": [
+     {
+      "titre": "HomePod : Siri AI bloque certains accessoires domotiques",
+      "source": "iPhonote",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ1NVR0VQNDRJd29pSHowWXg2SmRGaDlJOVBmWkI4dW84aFFCNlZObVRQM2JpbGpnbl9ETzBOdzdST2JaMFljY01HdkxmSlIwTGVPOXp2Z3Qta2VrY1pNTlc2MXNmRlVaMFBReHVCMlA0Q0hITFlSS3RKckR4OXJwLQ?oc=5",
+      "date": "2026-12-23T09:27+00:00"
+     },
+     {
+      "titre": "Siri AI sur HomePod provoque une incompatibilité avec certains accessoires domotiques",
+      "source": "iPhoneSoft",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa004a3duNG1PeGtfc0tpcnVkaVZVY1BPNU9QVDdrYV9mNEVVckNSNkFSN3QxT25jYU5PTGV1dWMwNDJFWEpOZFhlS1J1T3h0SGFjaDJJTEExRU02VnNlTFhZWjNYQ0FwWWJsNGRNbWtmaVhmX3pXZkVYTGM5bF9ndHM5bExOTXJJLVdlRENEc05HTEthN2ExTmZxQmw?oc=5",
+      "date": "2026-12-23T08:58+00:00"
+     }
+    ],
+    "date": "2026-12-23T09:27+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 48.58,
+   "devise": "EUR",
+   "variation": 1.12,
+   "seance": "2026-12-23",
+   "nb_titres": 11
+  },
+  "BNP.PA": {
+   "prix": 95.61,
+   "devise": "EUR",
+   "variation": 1.72,
+   "seance": "2026-12-23",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "La filiale luxembourgeoise BGL BNP Paribas bloque ses accès en ligne après des connexions suspectes.",
+    "points": [
+     "Accès au site et à l'application bloqués par précaution",
+     "Clients touchés par une panne des services en ligne",
+     "Maintenance en cours au Luxembourg"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Incident de sécurité et de service chez une filiale, avec risque réputationnel et opérationnel. L'effet financier reste limité tant que son ampleur n'est pas connue.",
+    "sources": [
+     {
+      "titre": "Les clients de BGL BNP Paribas ne peuvent pas accéder aux services en ligne de la banque en raison d'une panne",
+      "source": "Virgule.lu",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd2w2dWxYcXFtUFdmaHJOeVZkSWozczYxMFdGd3dGLTNhYlJFM2dmcUlwMjJvcFZRWnRsdlBQRG9PWHBwY1E2aFU3ZmVHck9PVTR0LTN2Z3VJMlRPd3Y2c1JyWVFDSjlrN0UwQ1BuMHZpR0E5Zm9KLURjQjZVN0M0d3VvR04xTnZ1UWpqV0xYYW5IaF9uVTFTS09jUVcwVlJhanlvRDhxZmQxWXUycTI3SGtTaVNGTndveGlDeFM5TGZJWTBUTV9Hd1JCYVo4S3Q4ZHNtUHBBMUlIa1NzVG41MzNrb0ZZTXc5aFBTblI3cw?oc=5",
+      "date": "2026-12-23T11:31+00:00"
+     },
+     {
+      "titre": "\"Connexions inhabituelles\": Les accès au site et à l’application de la BGL bloqués par précaution",
+      "source": "RTL Lëtzebuerg",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU25GcHlKWmxhaHQ4a1RvVVFjbEdUNjBjSkpwd3UtekxTSWdWWklVZVVZODh5amVxSVZkV2lOanVKT1hGc0RZcGo3M0JiSC1yN2pGQTM5ZThNVGpBZGNoSk5jalpuaDVWeDczLWFNR0VzNk1McjZVb0U5TmF5cTdNbVFkOXJtOEtxT3ZNaFZxLTU5WUthbU9WSnRXWDliaXhGVUtmWEhsdTFxcks4dVJPUFFISlpEQ00?oc=5",
+      "date": "2026-12-23T10:31+00:00"
+     },
+     {
+      "titre": "Luxembourg: BGL BNP Paribas en maintenance après des connexions suspectes",
+      "source": "L'essentiel",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdFNMTnV4T0R6dmNuRGU1UnVNZzE2dDNrdy1EYjAtUjBMY0NtaUk0bTdRMXlGb2VlVk9QdnFhRzJsblpSMU9pejctbXVjRFFuNE95bEY5SVc5SmNldmFkOTNiRGVIb1dkZXhkRjNuWDR3aW92YWN5YnVrOWN1cTJTZ3VEcndfbTg1dXczcm5wUjRabXo1Q25YdkswYlllQ0w1M3dVSWw5OGl5S1hJVnhZ?oc=5",
+      "date": "2026-12-23T10:17+00:00"
+     }
+    ],
+    "date": "2026-12-23T11:31+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 48.38,
+   "devise": "EUR",
+   "variation": 1.19,
+   "seance": "2026-12-23",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "Bouygues Bâtiment Sud-Est et Oteis retenus par la Région Sud pour un programme de rénovation énergétique.",
+    "points": [
+     "Contrat de rénovation énergétique obtenu auprès de la Région Sud",
+     "Attribution réalisée par l'appel d'offres régional, montant non précisé"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un contrat public nouveau, mais de taille régionale et sans montant communiqué, donc un effet modéré sur le cours.",
+    "sources": [
+     {
+      "titre": "Rénovation énergétique : Bouygues Bâtiment Sud-Est et Oteis retenus par la Région Sud",
+      "source": "MySweetImmo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnBacEpTUFhNVU1uTGVicUZuQXgzb2F3UEo2RWdMckNQV3M3WXc1QU1ZZXptM1BYemllQ2E1T1haeWVqaE9DbXFoSmtsdjlnRExkVHVrcmdQNHVQRkRwVGVMcXZCenVnSVh2M2UzRElXYW54a1ZEblRRNWZHWGVtRjVJT2NQUGV1OS1jM2xoRC1NcWVrdXBFVm1tRmgwc1hjX0txSkYtby0?oc=5",
+      "date": "2026-12-23T09:03+00:00"
+     }
+    ],
+    "date": "2026-12-23T09:03+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 388.94,
+   "devise": "USD",
+   "variation": -0.54,
+   "seance": "2026-12-22",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "Erste relève sa recommandation sur Broadcom et reste optimiste pour 2027.",
+    "points": [
+     "Relèvement de recommandation par le broker Erste",
+     "Optimisme affiché pour 2027"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Un relèvement de recommandation d'analyste est un signal positif, mais l'effet reste modéré faute de chiffres ou d'objectif de cours communiqués.",
+    "sources": [
+     {
+      "titre": "Erste relève Broadcom, SpaceX et Inditex et reste optimiste pour 2027",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDluZ0FZT1JOZk4xc0tCRFZ3RTdURGVBTjZDLVREc0p0b1NmeHRMT2Z0RnpfTDBRcUVBZkRiVEpkUF9DeUphdm42Mkp6UFdVUXpqaVY3eXp2b3l0bGZ2T0N4ZVpuN1FJMUxfamtYQ0Fhb2U4U253b1NyNXdtUmpJdnN3blR0dTFtMWhUeV96cVNOU3psVDNzUWJ6d0lOeDI1dVNiR2Exd3c4RU52SlI3SDFObnBFdlFrNHNpRlJ2TFJkZw?oc=5",
+      "date": "2026-12-23T11:37+00:00"
+     }
+    ],
+    "date": "2026-12-23T11:37+00:00"
+   }
+  },
+  "KO": {
+   "prix": 93.28,
+   "devise": "USD",
+   "variation": -0.11,
+   "seance": "2026-12-22",
+   "nb_titres": 9
+  },
+  "BN.PA": {
+   "prix": 66.6,
+   "devise": "EUR",
+   "variation": 0.57,
+   "seance": "2026-12-23",
+   "nb_titres": 2
+  },
+  "HIVE": {
+   "prix": 1.52,
+   "devise": "USD",
+   "variation": -3.8,
+   "seance": "2026-12-22",
+   "nb_titres": 8
+  },
+  "MC.PA": {
+   "prix": 371.9,
+   "devise": "EUR",
+   "variation": 1.2,
+   "seance": "2026-12-23",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Louis Vuitton ébranlé en Chine : LVMH revoit ses stratégies de prix et de vente",
+    "points": [
+     "Louis Vuitton affaibli sur le marché chinois",
+     "LVMH révise sa politique de prix et de distribution"
+    ],
+    "note": 35,
+    "libelle": "Négatif",
+    "pourquoi": "Une révision des prix et des ventes signale une faiblesse commerciale en Chine, un marché clé pour le luxe, ce qui pèse sur les attentes de croissance. L'effet reste mesuré faute de chiffres précis.",
+    "sources": [
+     {
+      "titre": "Louis Vuitton ébranlé en Chine : LVMH revoit ses stratégies de prix et de vente",
+      "source": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQjFLeFZMdnhITWlCZnJNVkpIWjk5dlNTRmdnRjAwREdaN2x3M3E1Ukw4ZXpCNXkyNlh1S2hmMDN5b3hnRFBteVNwSzJpUXVlY3NJTjI5ZVB3MVM2cnR6eg?oc=5",
+      "date": "2026-12-23T02:55+00:00"
+     }
+    ],
+    "date": "2026-12-23T02:55+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 134.93,
+   "devise": "USD",
+   "variation": -4.45,
+   "seance": "2026-12-22",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Des puces Nvidia retrouvées dans des drones iraniens visant l'armée américaine, Washington sous pression",
+    "points": [
+     "Puces Nvidia trouvées dans des drones iraniens lancés contre l'armée américaine",
+     "Renseignement américain saisi, pression politique à Washington sur la société"
+    ],
+    "note": 22,
+    "libelle": "Négatif",
+    "pourquoi": "Le risque réputationnel et réglementaire est majeur : des puces Nvidia se retrouvent dans des armes utilisées contre des forces américaines, ce qui peut durcir les contrôles à l'export et les sanctions.",
+    "sources": [
+     {
+      "titre": "\"C'est une véritable menace\": des puces Nvidia ont été retrouvées par le renseignement américain dans des drones iraniens, une annonce qui met Washington sous pression, et tombe mal pour la société de Jensen Huang",
+      "source": "BFM",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOUFFNZVpFTFFTel94VV9iNnFyWEVOT2dxMFJpMjBEbnRfZ1NPWjhXYlV5aHlSdk50MWM0cEJSSjROVTY3cFNvWXNlZzc5bGx0SHRwSnZmblQwUUo2U1ZqbTllYjNZb3BvenFtVllHbXBnVFU1WF96R1d6RVlnaVYtSnE1SVpTX0tScFFTdTQwX2VGMzAwcXZhQlFBTGdtdnA4Y3FSTmsybnd4ZXg2X29tX3k3aFR0c2wybTFLTWhNUklXcnJvbmZLSGFUMWxybWN6SU1EaXlCbUdGU3ZWZ3lUN3lUc0w3X2Y4aTB4Z1poQVJQS3RCTEU2eVJjMEFMNWFlXzg2UUVZci0zeG93cFVUSW1VTzU1TXVCLWFvWkQ2NU15VkN1cDF6ano4MFYxTmo3N0hkZ29nS2dqWE01S0RRbFdJSFhOeWt1bmljN0NfNDQzOUliWHpqMVFEVGxRZU1RYk9pd2tUcXRfdFVOcHAyQWNLSGpOUXZCaTMyaXg0SFEyZHE0?oc=5",
+      "date": "2026-12-23T11:22+00:00"
+     },
+     {
+      "titre": "Des puces NVIDIA retrouvées dans des drones iraniens lancés contre l'armée américaine",
+      "source": "Clubic.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVF0U1pkRWIySTVPOEVSM2tyN3FNSXY5U3p6THZfUnNRbU1LdzMzVmJ2a00xS0xDdVdkR2phdEd5U1Vnd1B6R296OGJ1MDZyc1FTMllNcjlmZEZ2SWp0WHoyZngxcnU4YjRuSGZXOGJOTWdsbUdST2M2Z25LSTZVYU44UUdPTUdRdlZKVjFaSUtsREFBNENxUzlPWDA5ekM2SVNvT1lKNUI0OTE5UURxVWV0QkRIcy13azFoMXV5N2V4R3ZfN0ljWFdn?oc=5",
+      "date": "2026-12-23T10:22+00:00"
+     },
+     {
+      "titre": "Nvidia dans la tourmente : ses puces IA les plus avancées retrouvées dans des drones de l'armée iranienne",
+      "source": "Frandroid",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaGFZZUUxV0lzLVVrMklablB1WGxCZUN4QU1neTNIdlRLMkVUUDdiWGxoUkVBMDZSQWl3T0hQOXBJa1VNbzFWOUt6NG5nUmt5cG5XVG5FcFVnZlhQLWZqTVQ1aXBaR2Zzd2dTNE5pNjRfYmRUeVYxNDJTSFJlNTV3RHI2RzA1ZDdoRWIxVS1JNnVzMDUtY2lzMncxQXlaZjNoV0pyaGQ5TDBoTU1NSzFLVUYtRElMWGFSdl9MTW10UHA4NVFKal9JMGRkcU91SjVrR3g5d3JSWXZvWG9SOXNDUGdfTjJWVkxUTS10QkRsWGZLTWozWmN5TXdFOGg4NzIxbzRIZ04wd3Jzdw?oc=5",
+      "date": "2026-12-23T09:53+00:00"
+     }
+    ],
+    "date": "2026-12-23T11:22+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 17.23,
+   "devise": "EUR",
+   "variation": 1.12,
+   "seance": "2026-12-23",
+   "nb_titres": 3
+  },
+  "SAN.PA": {
+   "prix": 99.95,
+   "devise": "EUR",
+   "variation": 0.65,
+   "seance": "2026-12-23",
+   "nb_titres": 3,
+   "actu": {
+    "resume": "Euroapi fournira à Sanofi 18 principes actifs pendant six ans, à partir du 1er janvier 2027.",
+    "points": [
+     "Contrat de fourniture sur six ans",
+     "18 principes actifs, dont le site de Vertolaye",
+     "Sécurise l'approvisionnement de Sanofi"
+    ],
+    "note": 56,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Le contrat sécurise l'approvisionnement de Sanofi sur la durée, mais son impact financier semble limité pour le groupe.",
+    "sources": [
+     {
+      "titre": "Euroapi : six ans de fourniture de 18 principes actifs pour Sanofi, dont Vertolaye, à partir du 1er janvier 2027",
+      "source": "Revue économique de France",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMDZzZ0RHX25kTUwxUjh3LWJYeUNncnJPTDE4dzhTbFZSdERNWnBYcGlaSW1YSlJrNTZxZXN6QkJTRG1EWC1iVWhnWmZDVGhsTVVHUDJIdUJObmZiRFV3bGs1UzVWMGtWRk1iZjU4Vktzak05alhVdTlSSXdZYTFYR280UjNFZktoc2x6UEJ6eXd6MEs1R25tZmtTMHIwOXRRUHFSaWtUTjJGdEZ0Wlp0ZzRIcjZYMmZzcGh3clpDNU1CZWZ3eUlxMQ?oc=5",
+      "date": "2026-12-23T09:30+00:00"
+     }
+    ],
+    "date": "2026-12-23T09:30+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 234.9,
+   "devise": "EUR",
+   "variation": 1.4,
+   "seance": "2026-12-23",
+   "nb_titres": 11
+  },
+  "TTE.PA": {
+   "prix": 78.67,
+   "devise": "EUR",
+   "variation": -0.2,
+   "seance": "2026-12-23",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "TotalEnergies suspend la distribution de GPL dans 250 stations, en raison d'un risque de brûlure à -30 °C.",
+    "points": [
+     "Suspension dans 250 stations",
+     "Risque lié au GPL par grand froid"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Décision opérationnelle ponctuelle de sécurité, sans impact financier chiffré communiqué ; effet faible sur le cours.",
+    "sources": [
+     {
+      "titre": "Faire le plein de GPL peut brûler à -30 °C : TotalEnergies suspend la distribution dans 250 stations",
+      "source": "Caradisiac",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmprRVYtb0VuTzdWSTR5ajNvekI2cTBRMnZ2NUF0YU9oZW5mQ3RnQV95d3lQUVlrLS1zaUg1emxPQXY3ZHVGVmFLWkJXOFduV0t2RWREOGZGbG5ySklETThoZTQzZnBrR296UENmaEFYS244SWJjYmI4TTRMSWdBZVMybnpQcnVZOWhlcVV4RWgyM1gzbU9mQTd2SWNhZWcyU3l5dDRZSk54ejZFV0poRlhtNA?oc=5",
+      "date": "2026-12-23T10:30+00:00"
+     }
+    ],
+    "date": "2026-12-23T10:30+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 115.9,
+   "devise": "EUR",
+   "variation": 1.49,
+   "seance": "2026-12-23",
+   "nb_titres": 14,
+   "actu": {
+    "resume": "Vinci finalise l'acquisition de neuf autoroutes en concession en Inde pour 1,5 Md€, soit près de 700 km.",
+    "points": [
+     "Neuf concessions autoroutières en Inde",
+     "Valeur : 1,5 Md€",
+     "Environ 700 km d'autoroutes"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Acquisition finalisée d'un portefeuille de concessions routières, source de revenus récurrents et d'expansion hors de France. Effet net mais limité au regard de la taille du groupe.",
+    "sources": [
+     {
+      "titre": "Vinci finalise l'acquisition de neuf autoroutes en concession en Inde pour 1,5 md d'euros",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUlNvMlV4R1hvZmp1XzRTTmVGdnJlNnRFNFA4eVE0MHF0cm00YlV3VGlzM3ZGNlVrTzJhVHlmVDNQX1Y0bnh0Tzh1SXZ4WW15ME9QNXVLN2NkUmZiQ05xbmE0Q2Y5S0ZrRXpWTzgxQk1ESmFrWk5pQmVLbV85SGdrdG1XYkdwMWgtRU9yUUJxdlZYZjJKNjlPYm5KUkIwU1plenBVbzlyZlVibWljdTBqLVYwRXFiNTRLWEZ6dlkxQ29QSW1Demh4ODhUcTQ5ektqTWV6c3h3Sm1QYnBYVE13SzJmQlpTaDUweEVGQmFTZFFrbFFhMi1nR21HSWFtWnpx0gGAAkFVX3lxTFBSU28yVXhHWG9manVfNFNOZUZ2cmU2dEU0UDh5UTQwcXRybTRiVXdUaXMzdkY2VWtPMmFUeWZUM1BfVjRueHRPOHVJdnhZbXkwT1A1dUs3Y2RSZmJDTnFuYTRDZjlLRmtFelZPODFCTURKYWtaTmlCZUttXzlIZ2t0bVdiR3AxaC1FT3JRQnF2VlhmMko2OU9ibkpSQjBTWmV6cFVvOXJmVWJtaWN1MGotVjBFcWI1NEtYRnp2WTFDb1BJbUN6aHg4OFRxNDl6S2pNZXpzeHdKbVBicFhUTXdLMmZCWlNoNTB4RUZCYVNkUWtsUWEyLWdHbUdJYW1aenE?oc=5",
+      "date": "2026-12-23T07:19+00:00"
+     },
+     {
+      "titre": "La filiale de Vinci finalise l’acquisition de Safeway Concessions en Inde",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT19wQWVIcHdkZTBsQXl2TV9EUUJzYmFaTkpMRzU2SXZXRndCWWJNWjA1WjdnMGtKLVRMUzBRRzZGWElNZktIZnZFUmlvb1h2eDdTVFVRNXJWZWtIcUZhVDFJX21wY2FrN3lZNldjU3dodGZoRHFHWWFnTVJpallGQ2dKa2ZXN21oX3k5TmI2bUpNeC1mQ2d3aF9EZXpPNUd0QVg1dmpaYURZOWtleG5fTjh6WXpxNlZmSC1feDdvUnQ0OEJhWjVLbDlKbDg4OGc?oc=5",
+      "date": "2026-12-23T04:34+00:00"
+     },
+     {
+      "titre": "Vinci rachète près de 700 km d'autoroutes en Inde, valorisés 1,5 milliard d'euros",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdXRrLWM0THUzXzZHVDN2ZG5zN19BVV9XUU94MGNHOUlHSjVFbWNYcjRpMWFLcWxoSWhlb0YtWGlXc3lzcVRTTXFaUUdyRVlLMjVJRTQzMVNVcEtLMXBYWVBxS0hnSWZJUWdPSUFzOXhMUkZsUC1OWjFrdEw1aVdhUURrVk90RXZUcV8yQ054YU03S24zMWczTjlPMlVYVVRMQnR5eE5xVHg0cVhIZXhZTHFqSHgzNmM0MnZ5V1FGSUgtSzJuVHFKMlV2cDQ?oc=5",
+      "date": "2026-12-23T08:03+00:00"
+     }
+    ],
+    "date": "2026-12-23T08:03+00:00"
+   }
+  },
+  "V": {
+   "prix": 438.72,
+   "devise": "USD",
+   "variation": 2.45,
+   "seance": "2026-12-22",
+   "nb_titres": 0
+  }
+ }
+}
