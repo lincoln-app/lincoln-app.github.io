@@ -1,0 +1,228 @@
+{
+ "jour": "2026-12-24",
+ "genere_le": "2026-12-24T12:01+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-23T20:01+00:00",
+  "fin": "2026-12-24T12:01+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 185.86,
+   "devise": "EUR",
+   "variation": 0.53,
+   "seance": "2026-12-24",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 210.8,
+   "devise": "EUR",
+   "variation": 0.21,
+   "seance": "2026-12-24"
+  },
+  "AAPL": {
+   "prix": 342.43,
+   "devise": "USD",
+   "variation": 0.26,
+   "seance": "2026-12-23",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "En Californie, la vérification de l'âge des mineurs s'appliquera aux applis Apple dès 2027.",
+    "points": [
+     "Vérification de l'âge des mineurs dans les applis Apple",
+     "Application prévue dès 2027 en Californie"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Nouvelle contrainte réglementaire pour l'écosystème d'applications d'Apple, avec un effet financier probablement faible et lointain.",
+    "sources": [
+     {
+      "titre": "En Californie, l'âge des mineurs arrive dans les applis Apple dès 2027",
+      "source": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY21JTFlndmo1T3QyY2ZZZE1ManRuRnRjN0F5UW1YX0lOSnUzSXphVXN1NVFCWGNBbDdXeHBWcF8wUjZrYTZhWUo2Z1M1bERmRzVoSlNfYzdQRTMzbEZNQVRzb2JzZ3UzZUVIanBSc0JBU3h6RGs4czY4ekxlbG5yRVpSb2k0cnd2QVBuaw?oc=5",
+      "date": "2026-12-24T10:48+00:00"
+     }
+    ],
+    "date": "2026-12-24T10:48+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 48.73,
+   "devise": "EUR",
+   "variation": 0.47,
+   "seance": "2026-12-24",
+   "nb_titres": 10
+  },
+  "BNP.PA": {
+   "prix": 95.91,
+   "devise": "EUR",
+   "variation": 0.64,
+   "seance": "2026-12-24"
+  },
+  "EN.PA": {
+   "prix": 48.52,
+   "devise": "EUR",
+   "variation": 0.52,
+   "seance": "2026-12-24",
+   "nb_titres": 8
+  },
+  "AVGO": {
+   "prix": 399.65,
+   "devise": "USD",
+   "variation": 2.75,
+   "seance": "2026-12-23"
+  },
+  "KO": {
+   "prix": 93.59,
+   "devise": "USD",
+   "variation": 0.33,
+   "seance": "2026-12-23",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Coca-Cola fait face à une pénurie de boissons dans les Outre-mer, dans un contexte compliqué.",
+    "points": [
+     "Pénurie de boissons signalée dans les Outre-mer",
+     "Cause décrite comme un contexte compliqué, sans détail"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Perturbation d'approvisionnement locale qui pèse légèrement sur les ventes, mais son ampleur et sa durée ne sont pas précisées dans le titre.",
+    "sources": [
+     {
+      "titre": "Coca-Cola : la pénurie de boissons causée par un contexte compliqué",
+      "source": "Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEFWRjU0cW5YNkhnV0xxcTZoZXF0TzdtdElMZHBZY3dJVVhIald2RUhoY2JxT0YzdTFBbDlZRmphRnE3UnQtaUk0MlVtRThSWlU1dU1PNW5PakdaeEFhczlFUzJCY3RFMFdCT1BlLVBJQVJUUFZJR2U5a2RLeGpTXzlQdHc1V1UzUW1OVTNDZ2swY1h3SHFjTW93eFN4TlZBUjBxbWswbkt6cUZkSVktTmJwSDJGdw?oc=5",
+      "date": "2026-12-24T02:15+00:00"
+     }
+    ],
+    "date": "2026-12-24T02:15+00:00"
+   }
+  },
+  "BN.PA": {
+   "prix": 66.76,
+   "devise": "EUR",
+   "variation": 0.3,
+   "seance": "2026-12-24"
+  },
+  "HIVE": {
+   "prix": 1.59,
+   "devise": "USD",
+   "variation": 4.61,
+   "seance": "2026-12-23",
+   "nb_titres": 11
+  },
+  "MC.PA": {
+   "prix": 374.1,
+   "devise": "EUR",
+   "variation": 0.48,
+   "seance": "2026-12-24",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "La famille Arnault fixe à 426 € par action le prix de l'OPR sur Christian Dior SE, maison mère de LVMH.",
+    "points": [
+     "Prix de l'offre publique de retrait : 426 € par action",
+     "Offre sur Christian Dior SE, qui contrôle LVMH",
+     "Étape concrète après la préparation annoncée le 19 décembre"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "L'effet direct sur LVMH reste limité, car l'offre vise la holding Dior et non LVMH. Le prix fixé est une étape officielle qui clarifie la réorganisation.",
+    "sources": [
+     {
+      "titre": "La famille Arnault fixe le prix de l'offre publique d'achat sur Christian Dior SE à 426 € par action",
+      "source": "Hypebeast",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1RFWm83X3JWYUd0T3RZRDItbG9keS1wQy1aNXg5MzNFNi03dEs0ZDk1Q0hhcnZwb2czbWNYRWJtSlRwSVU3dVJGZXZiZlI5TV9mTWZDampfWGl1cTRuMWNOYmRSX3VubGY4NXZnUTlMbWM5STNLNGhTN0hZcllUM09FeU1vUDlWandLVkFhajV2ZHc?oc=5",
+      "date": "2026-12-24T11:00+00:00"
+     },
+     {
+      "titre": "Christian Dior : l’offre publique de retrait fixée à 426 euros par action",
+      "source": "Le Revenu",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNEtPWWQ5cHF6VUdDMEVBVTJHeTNLcHlXU0ZUd0V6Tm9jWXZMeEYwV2E5VXZsdXZiSHc5VDluS2RTWktfc25ERjFpbnF2SmJERU5aM25qa0p4cF8wZFllQ25walNsby1mYkNCamRHWHN6cXAzTHY4UWs2LVRIRkZaT29ISHl1RGdZd1d5VkxNY2pJdVdua09lOFpHVUYzYmE4b0ZaRWlweG9UTnEwb0lWbzdfaDVkcWJnaTFCWHpIeG1ZUk90ZFE?oc=5",
+      "date": "2026-12-24T08:33+00:00"
+     },
+     {
+      "titre": "Le prix fixé pour l'OPR sur les actions Christian Dior",
+      "source": "Option Finance",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGF4RXBTUkpLWlFQQ0d6VlphT25seUZkdDlmVEpvSlRqN3dUaF9naXdWcTlPQnVpMHFSdVZFYzA4ZkZjQ1BsbFVFZ2JCZlN0bGlITWVSbXJrbHhDVm1UU2I2RWNYdEx2LXBtaWhBa3ZmTlVnUnl2dUU1SDQxRTh3RU51ZTE2MHJkR0RwT1lsU2R6NkgzdGxKd25QMTQxdC1rOWdubzFMQnJnRVZiZUVkSlBTSjFkWDQ4QnhqQ0hXX2hoS056U0E?oc=5",
+      "date": "2026-12-24T06:43+00:00"
+     }
+    ],
+    "date": "2026-12-24T11:00+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 140.81,
+   "devise": "USD",
+   "variation": 4.36,
+   "seance": "2026-12-23",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "SpaceX prévoit d'acheter 250 milliards de dollars de puces Nvidia l'an prochain, selon la presse.",
+    "points": [
+     "Achats prévus : 250 milliards de dollars de puces",
+     "Horizon : l'année prochaine (2027)",
+     "Projet rapporté par la presse, non confirmé officiellement"
+    ],
+    "note": 66,
+    "libelle": "Positif",
+    "pourquoi": "Une commande potentielle très importante pour Nvidia, mais il s'agit d'un projet rapporté, sans contrat signé ni confirmation officielle.",
+    "sources": [
+     {
+      "titre": "SpaceX et Nvidia : 250 milliards de dollars de puces ?",
+      "source": "SpaceX France",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDJleFFuWlU3OThXaGhlVnRuWnV6XzY1SGZMY0V4WmJTVUNwVUlzSmQtUjRCQVhiMXVZNnlMR1ZyUk45MFotd2Y2STRBbHAwejJBeU5hMXIxQW5Ua2MyT3hRY1I1QnpjU3pOR0JCbG1yOGFPcl9WQ1Y0OXd3X1lpdUltWGhRcjd6UnhZ?oc=5",
+      "date": "2026-12-24T10:55+00:00"
+     },
+     {
+      "titre": "SpaceX Reportedly Plans to Buy $250 Billion of Nvidia Chips Next Year. So What’s the Catch for Nvidia?",
+      "source": "TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOHJBN2ViTXdFQklWaUcyQktSdDVvQllPUEF5dUtSZUNlcS11dHJfN3FNZ245OUNvdUhEUnJGcjdNYWdtSmJaUk00TDF0dm1xcFpmNkpEVUNpdWNFelg1ZVQ0WklqRENwVDI3clJZVDJTdk5hOG9Uc0JWZjNMS21SdjFNYy1PM2trZkhXREVzcG1kZHpRQ3NwazNJdUplMzN4NXA5V2JEN1k4Q2RuNG83T280SkZkU3NMM2RaWkZKYjV4NFJtT2hV?oc=5",
+      "date": "2026-12-24T10:12+00:00"
+     }
+    ],
+    "date": "2026-12-24T10:55+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 17.27,
+   "devise": "EUR",
+   "variation": 0.17,
+   "seance": "2026-12-24",
+   "nb_titres": 1
+  },
+  "SAN.PA": {
+   "prix": 100.58,
+   "devise": "EUR",
+   "variation": -0.08,
+   "seance": "2026-12-24",
+   "nb_titres": 5
+  },
+  "SU.PA": {
+   "prix": 236.7,
+   "devise": "EUR",
+   "variation": 0.36,
+   "seance": "2026-12-24",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 78.99,
+   "devise": "EUR",
+   "variation": -0.05,
+   "seance": "2026-12-24",
+   "nb_titres": 15
+  },
+  "DG.PA": {
+   "prix": 116.3,
+   "devise": "EUR",
+   "variation": 0.13,
+   "seance": "2026-12-24"
+  },
+  "V": {
+   "prix": 440.76,
+   "devise": "USD",
+   "variation": 0.46,
+   "seance": "2026-12-23",
+   "nb_titres": 1
+  }
+ }
+}
