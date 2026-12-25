@@ -1,0 +1,276 @@
+{
+ "jour": "2026-12-25",
+ "genere_le": "2026-12-25T11:53+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-24T19:53+00:00",
+  "fin": "2026-12-25T11:53+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 186.0,
+   "devise": "EUR",
+   "variation": 0.61,
+   "seance": "2026-12-24",
+   "nb_titres": 11
+  },
+  "AIR.PA": {
+   "prix": 210.2,
+   "devise": "EUR",
+   "variation": -0.07,
+   "seance": "2026-12-24",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Vietnam Airlines prévoit d'acquérir cinq A350-900, une commande potentielle pour Airbus.",
+    "points": [
+     "5 A350-900 envisagés",
+     "Projet, pas encore une commande ferme"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Une commande de gros-porteurs serait favorable à Airbus, mais l'achat n'est pour l'instant qu'un projet non signé.",
+    "sources": [
+     {
+      "titre": "Vietnam Airlines prévoit l'acquisition de cinq Airbus A350-900",
+      "source": "horticulture-abadie-pyrenees.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LYVh5dWhJb094d3NJbi1ERDR3NnBtOEhWRUV2TmxlN0Y2MEtQNTlVVVZFVG1NdTA3WmFvZGFYVjBnOWlhNVlHd0EtN1p1c1pKSmdCQ3lmSVhOOTFnT09mMlJpV1c0b0NnN1Rz?oc=5",
+      "date": "2026-12-25T03:39+00:00"
+     }
+    ],
+    "date": "2026-12-25T03:39+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 345.67,
+   "devise": "USD",
+   "variation": 0.95,
+   "seance": "2026-12-24",
+   "nb_titres": 15
+  },
+  "CS.PA": {
+   "prix": 48.73,
+   "devise": "EUR",
+   "variation": 0.47,
+   "seance": "2026-12-24",
+   "nb_titres": 6,
+   "actu": {
+    "resume": "AXA publie des résultats annuels records, et le titre franchit une résistance clé en Bourse.",
+    "points": [
+     "Résultats annuels records publiés",
+     "Le titre franchit une résistance technique clé"
+    ],
+    "note": 70,
+    "libelle": "Positif",
+    "pourquoi": "Des résultats annuels records sont une nouvelle positive pour l'entreprise, même si les chiffres détaillés ne figurent pas dans les titres. Le franchissement de résistance n'est qu'un signal technique.",
+    "sources": [
+     {
+      "titre": "L'action AXA franchit une résistance clé après des résultats annuels records",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTjhmT20yb0w0VFNxWU0xaTFRcWRMaW5IQTA4SHktMmZlQ0VWMUhIZ09kN2dGMmtCbnhlSkNwZGlfdVRaMWRDa1pxN2F0TXdkOTBJRy1qWmF2bXhFRmhmQ2N2UjY0WUF5M0JMVDktYnVtQmtmcGV3dldOai1YaWVwWE9SRUx6RUoxNkltb3Q3SG1yM2lSOW1PREVNODcxek0ydjU1NUg0V2l3dnNCNUREaFJUYjhCMTdGSnFNc1FjcmowQlZN?oc=5",
+      "date": "2026-12-25T10:49+00:00"
+     }
+    ],
+    "date": "2026-12-25T10:49+00:00"
+   }
+  },
+  "BNP.PA": {
+   "prix": 95.51,
+   "devise": "EUR",
+   "variation": 0.22,
+   "seance": "2026-12-24",
+   "nb_titres": 11
+  },
+  "EN.PA": {
+   "prix": 48.55,
+   "devise": "EUR",
+   "variation": 0.58,
+   "seance": "2026-12-24",
+   "nb_titres": 6,
+   "actu": {
+    "resume": "Bouygues Immobilier va transformer un domaine classé du 17e siècle près d'Aix-en-Provence en logements.",
+    "points": [
+     "Domaine classé du XVIIe siècle, près d'Aix-en-Provence",
+     "Transformation en logements par Bouygues Immobilier"
+    ],
+    "note": 54,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Projet immobilier local de taille modeste, sans chiffre communiqué ; effet faible sur le cours.",
+    "sources": [
+     {
+      "titre": "Près d'Aix-en-Provence, un domaine classé du 17e siècle va être transformé en logements par Bouygues Immobilier",
+      "source": "Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOTRnc0xYX3drX3hQdWFkbjNmbkNhcHFLaVljX3pWMG9ZTUNXQVl5dEd1NTh0cjFHcFdvcDlGajVHbF9UOFdfaDVTV1hsTmZqU29YZ05sR1hCWGFRY0ZHd3NsZUJSeWZaOW52Z1RHSFg2dWxlR3BwRjFYdWVyREZ0SDlIM3ZRNkgwZjRQcWpZYlAwTXNadTNWek13LXllTFQ0SGJDZW1DUkNmVUhGSU4tYXNha1FHcUZmMXhoWWVmdUg3bHBrNmpneVRpOGNKclZQeXpSMHBXNy1oYmRwUEFXWWlpWW1oMGtVZHFxWmlPR3VVb0U2SDdtbkhPRHI2ZVM4WWdPZklPS3FINTk4?oc=5",
+      "date": "2026-12-25T07:26+00:00"
+     }
+    ],
+    "date": "2026-12-25T07:26+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 398.38,
+   "devise": "USD",
+   "variation": -0.32,
+   "seance": "2026-12-24",
+   "nb_titres": 6
+  },
+  "KO": {
+   "prix": 94.07,
+   "devise": "USD",
+   "variation": 0.51,
+   "seance": "2026-12-24",
+   "nb_titres": 15
+  },
+  "BN.PA": {
+   "prix": 66.84,
+   "devise": "EUR",
+   "variation": 0.42,
+   "seance": "2026-12-24",
+   "nb_titres": 4,
+   "actu": {
+    "resume": "Produits Danone, Magnum et Kronenbourg menacés de retrait chez Intermarché, dans un conflit sur les prix.",
+    "points": [
+     "Risque de disparition des rayons d'Intermarché pour Danone et d'autres marques",
+     "Origine : guerre des prix avec l'enseigne, pas une pénurie"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Un retrait en grande distribution pourrait peser sur les ventes d'un distributeur majeur, mais l'information reste au stade de risque et de négociation.",
+    "sources": [
+     {
+      "titre": "Danone, Magnum, Kronenbourg absents des rayons d'Intermarché ? Ce n'est pas une pénurie, c'est une guerre des prix",
+      "source": "BuzzWebzine",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdTNrVkMzb2ZBZUVPNGFuSGFaQjZDcDFCd1JMZHJDY04xbmhMTzZjaFFLTF90LXl5dmU5dHZtbkpmV1l1N3J0TjVNeDBkd0p3LWhFaVVMMGxYZnVSSzRPWmdRNV9nejhoNW9HNS14SzdnQktES0F1MFhoQkJOR0VmMHNhRFJRaWJMN3pxWXNzc3FCdmV3aEw3bVBhX2w?oc=5",
+      "date": "2026-12-25T10:15+00:00"
+     },
+     {
+      "titre": "Magnum, Danone, Mondelez, Kronenbourg : pourquoi ces produits risquent de disparaître des rayons d’Intermarché",
+      "source": "Presse-citron",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMzI2Q3ktc000S0paWEN3NVA0Y29kQmRfS0s4VzBUWUt3cWpKc01uX3hjenVWbmlpMGp5cWVPdlFvb1d5ZkkxYk1zWklpQVl6TTZXZ1BSZzBXRGxMeW1ldkRjbTh6anVVeE9JcHZFUnYwRDBha2tQei1hMHBwQ09fMDdGaHI5enVkRDNFaDRzRk9IYW5hOFV0eWRaeFU2YVkyeGNqN1hBU1J5Mk1DdFg0LW1KLWxGaEw0d3BrQjVLNHRTNGRKSjJrRkJaNjNTT1BR?oc=5",
+      "date": "2026-12-25T10:00+00:00"
+     }
+    ],
+    "date": "2026-12-25T10:15+00:00"
+   }
+  },
+  "HIVE": {
+   "prix": 1.69,
+   "devise": "USD",
+   "variation": 6.29,
+   "seance": "2026-12-24",
+   "nb_titres": 2
+  },
+  "MC.PA": {
+   "prix": 373.2,
+   "devise": "EUR",
+   "variation": 0.24,
+   "seance": "2026-12-24",
+   "nb_titres": 5
+  },
+  "NVDA": {
+   "prix": 141.83,
+   "devise": "USD",
+   "variation": 0.72,
+   "seance": "2026-12-24",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Trump renonce au veto de poche : les restrictions américaines sur les puces IA vers la Chine avancent.",
+    "points": [
+     "Pas de veto de poche de Trump sur la restriction des exportations",
+     "Ventes de puces IA vers la Chine plus encadrées"
+    ],
+    "note": 35,
+    "libelle": "Négatif",
+    "pourquoi": "Étape concrète vers l'entrée en vigueur d'une loi limitant les ventes de puces vers la Chine, ce qui pèse sur un marché important pour Nvidia.",
+    "sources": [
+     {
+      "titre": "Restriction des exportations de puces : dans le sillon du scandale Nvidia, Donald Trump n’utilisera pas son « veto de poche »",
+      "source": "Challenges",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQYWdFZklQUUlMa3RnM21BU01FZmpJb0QtVjdrWlY3RmFEWDZ6NXNQOE1IbFRGejNrYzlBZkNUd01vZ1ZyakwtMnhrNnRJVVdCanFqRjlBLVdhR3F3dklXX3M1cFQ5MEc5TFMzMGd0QjRVRDNBWVM5R2Z2UDJ2SEhRQnVYLUNWYWg5bGwwd3M5UEZ2OHNTOS1wbVl1VDJOMFBFX2JZeTNFdWNRaEtzanV3Y3FJSHZIaDNmdTlOa3pMSnZsa0NUWTNxNjZRYWk2THRGWjFHcmpNX1ZGZ3ZmU1pmQkJQYm45V3lQbGxGR19kd2lUQ04xRUJIa2hXWkJkVVBnb21NaVM0WQ?oc=5",
+      "date": "2026-12-25T11:19+00:00"
+     },
+     {
+      "titre": "Les restrictions US pèsent sur le marché des puces Nvidia",
+      "source": "KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0M3cU9Yb0xtQTJLZTVOUkF4RXRRY3h1eG54RGwtQ2tUZjN2SVlVUFhRUGI0SVcwNnd4Nm1xMWIxY2lsUTFVeTZUMWprNHU0Q0tCY0lrODZOTmNCc05hU0VUdVcwN1VmOVY2b2NRZlFsUTdzbWwyZlNtN2VlOXJRZEQzelZfWGd0N0NRSWR6YmV2SXcyU3NZOHl5bnR1SUtWbV8yZWpmeXFYUE9rMDdGQ3Bqejc0UVA1UV9ESzNIMA?oc=5",
+      "date": "2026-12-25T04:18+00:00"
+     }
+    ],
+    "date": "2026-12-25T11:19+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 17.25,
+   "devise": "EUR",
+   "variation": 0.06,
+   "seance": "2026-12-24",
+   "nb_titres": 0
+  },
+  "SAN.PA": {
+   "prix": 100.8,
+   "devise": "EUR",
+   "variation": 0.14,
+   "seance": "2026-12-24",
+   "nb_titres": 2
+  },
+  "SU.PA": {
+   "prix": 235.85,
+   "devise": "EUR",
+   "variation": -0.0,
+   "seance": "2026-12-24",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 78.89,
+   "devise": "EUR",
+   "variation": -0.18,
+   "seance": "2026-12-24",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Cyberattaque chez TotalEnergies Belgique : portail coupé et données personnelles de clients possiblement compromises.",
+    "points": [
+     "Portail belge coupé",
+     "Données clients potentiellement compromises",
+     "Enquête en cours"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Incident de sécurité touchant une filiale et des données clients ; impact financier probablement limité, mais risque réputationnel et réglementaire.",
+    "sources": [
+     {
+      "titre": "Vous êtes client de TotalEnergies ? Une cyberattaque pourrait avoir compromis vos données personnelles",
+      "source": "Econostrum.info",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOXzFySVFYWUxoa1dsSXVFSjdOOURKeGNfUXRNWThXNDB4MjNjVnNNYWIycmprZW5VcVJENHV6ODNGNGYxYTBMSkxhQmxSNG1KZklnVmpiRUlIRGdaemZyV2JQYW1rUjFLYkpVVUh1QzFEVkQ2YjVGVnM2R3FjU3VFR0Qyaw?oc=5",
+      "date": "2026-12-25T08:05+00:00"
+     },
+     {
+      "titre": "Cyberattaque chez TotalEnergies Belgique et portail coupé",
+      "source": "Linformatique.org",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSW9nN0VkRTJqNld5cllxQjZUTlhNYUxMMzlUVUlkZXIxXzNuWWhPVzJ3YmRuV2lXUVNSSjNKSVVmcjFmVjRjM2YxS0RGaVp6b0lwWF9yV3BZbDB6MmU0aFJ3RkxKU2h6ZDNwUEprc3czUEpPbkJNTnFzQlJwUWZFaWlHa1JOME42MDRKd1UzaGVjUjRrQi1SaWgwNHF4UG94?oc=5",
+      "date": "2026-12-25T07:58+00:00"
+     },
+     {
+      "titre": "TotalEnergies touché par une cyberattaque : « Nous enquêtons pour savoir quelles données sont concernées »",
+      "source": "RTL Info",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTFJqQjJFanlqa0Q1RHVBR195WkJtV1lSUS15aWx6SnU5NFU1a0pJZEVXYzBENlo2YmtmUGRLbWRLZUh4dmlSNGFBQVdEQ19kOXc0MXh4S2tJWXB6bS04d3lTUHlicUFNbmI0R3EzQ3VsN1BVc1Fibmt4N1FTQUNMeENYMVRLLVc4SUxOWE9nREJWNmwyUm1RMUlWTmg0RzV3bG8zSEJleEl2ZWRjUkpuUVdfOUxDR3NDWmRnd0JLSXp5aTh6dUxoODBwUGgzLXhpaFh2NGZEa2F0aG8?oc=5",
+      "date": "2026-12-25T06:49+00:00"
+     }
+    ],
+    "date": "2026-12-25T08:05+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 116.6,
+   "devise": "EUR",
+   "variation": 0.39,
+   "seance": "2026-12-24",
+   "nb_titres": 4
+  },
+  "V": {
+   "prix": 447.41,
+   "devise": "USD",
+   "variation": 1.51,
+   "seance": "2026-12-24",
+   "nb_titres": 0
+  }
+ }
+}
