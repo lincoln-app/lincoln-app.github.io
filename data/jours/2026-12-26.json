@@ -1,0 +1,233 @@
+{
+ "jour": "2026-12-26",
+ "genere_le": "2026-12-26T11:23+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-25T19:23+00:00",
+  "fin": "2026-12-26T11:23+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 186.0,
+   "devise": "EUR",
+   "variation": 0.61,
+   "seance": "2026-12-24",
+   "nb_titres": 1
+  },
+  "AIR.PA": {
+   "prix": 210.2,
+   "devise": "EUR",
+   "variation": -0.07,
+   "seance": "2026-12-24",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "Air Côte d'Ivoire réceptionne deux Airbus et annonce la reprise de ses vols vers Casablanca et Johannesburg.",
+    "points": [
+     "Deux Airbus livrés à Air Côte d'Ivoire",
+     "Reprise des vols vers Casablanca et Johannesburg"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouvelle livraison concrète, qui confirme la cadence commerciale d'Airbus. L'effet sur le cours reste faible, car il s'agit d'appareils déjà commandés.",
+    "sources": [
+     {
+      "titre": "Air Côte d’Ivoire réceptionne deux Airbus et annonce la reprise de ses vols vers Casablanca et Johannesburg",
+      "source": "Sika Finance",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMjl5b08tcE5aODMwWTRCaWtOSGNsVWs2emNidUJiQ25HMXVTUGhjbm9tU19hWDdRb0RzMUwyTGFBbkl4enE0c0YwcFdsMTZ3Tms3NGlSNk83NlBIWFBpc28zWkc1S3NEeGIwb1htVHZkOGktS3J6UFo4RlJuaHB6MXFhRkg2UTkwVzFkY1hSOGp5ODRBYTZ3QW9FZ0h2TnZ0b09uN1QwWmZXelFsemJIb3ZiSl92ZnJlWmZJRWxUa0k3VHBxR2NjM0IyZzdxSUVZaDF6Qkp6aUwySmJiY0p4THpB?oc=5",
+      "date": "2026-12-26T10:00+00:00"
+     }
+    ],
+    "date": "2026-12-26T10:00+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 345.67,
+   "devise": "USD",
+   "variation": 0.95,
+   "seance": "2026-12-24",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple lance un rachat d'actions propres de 100 milliards $, poursuivant sa politique de rémunération des actionnaires.",
+    "points": [
+     "Rachat d'actions propres de 100 Md$",
+     "Suite de la politique de rémunération des actionnaires"
+    ],
+    "note": 68,
+    "libelle": "Positif",
+    "pourquoi": "Un rachat de cette ampleur réduit le nombre d'actions en circulation et soutient le cours, sans changer les fondamentaux. L'effet reste net mais contenu, car la politique est déjà connue.",
+    "sources": [
+     {
+      "titre": "Apple rachète pour 100 milliards de dollars d'actions propres : la stratégie de rémunération des actionnaires se poursuit",
+      "source": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Pa2lXLW5WU0pCaGxCM0tLNHBXUzA2Z0ZMSmF5SlVaU3Q1VWM4QTNqTjgwemxwOVJHdU9UR01fODVyWm1PR0dUam5QU2ZzVEJmS0J4aWVMYzNyNFBYX0ZjTQ?oc=5",
+      "date": "2026-12-26T07:55+00:00"
+     }
+    ],
+    "date": "2026-12-26T07:55+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 48.73,
+   "devise": "EUR",
+   "variation": 0.47,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "BNP.PA": {
+   "prix": 95.51,
+   "devise": "EUR",
+   "variation": 0.22,
+   "seance": "2026-12-24",
+   "nb_titres": 7
+  },
+  "EN.PA": {
+   "prix": 48.55,
+   "devise": "EUR",
+   "variation": 0.58,
+   "seance": "2026-12-24",
+   "nb_titres": 6
+  },
+  "AVGO": {
+   "prix": 398.38,
+   "devise": "USD",
+   "variation": -0.32,
+   "seance": "2026-12-24",
+   "nb_titres": 7
+  },
+  "KO": {
+   "prix": 94.07,
+   "devise": "USD",
+   "variation": 0.51,
+   "seance": "2026-12-24",
+   "nb_titres": 7
+  },
+  "BN.PA": {
+   "prix": 66.84,
+   "devise": "EUR",
+   "variation": 0.42,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "HIVE": {
+   "prix": 1.69,
+   "devise": "USD",
+   "variation": 6.29,
+   "seance": "2026-12-24",
+   "nb_titres": 1
+  },
+  "MC.PA": {
+   "prix": 373.2,
+   "devise": "EUR",
+   "variation": 0.24,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "NVDA": {
+   "prix": 141.83,
+   "devise": "USD",
+   "variation": 0.72,
+   "seance": "2026-12-24",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Nvidia dévoile PRQ, une méthode de quantification de 1 à 3,5 bits pour llama.cpp et le nouveau Nemotron",
+    "points": [
+     "Poids de 1 à 3,5 bits",
+     "Compatible llama.cpp",
+     "Lié au nouveau modèle Nemotron"
+    ],
+    "note": 53,
+    "libelle": "Neutre",
+    "pourquoi": "Annonce produit concrète mais de portée limitée pour le chiffre d'affaires de Nvidia, donc effet faible et légèrement positif.",
+    "sources": [
+     {
+      "titre": "NVIDIA dévoile PRQ pour llama.cpp, des poids de 1 à 3,5 bits pour un nouveau Nemotron",
+      "source": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFZ0WF9zUS1hMUd2ME1JYnBSaHFjc2xRRWhzbGFKOXoxbUVnNDd1Qjk5eHp6VmZsVWVocFg2Mm84LWUwajRsT2VZcFFOLXp3OUQxV0h0cnpaMVdlUzNBZUdhNTBNckpQVS1pSEFvVlE3cWo3TzBFcHlTdm8xemJmVEczek9nSjJ2NWpsRU5ORHNOZ2RMWUprSFpZOWM5RTJhR1E?oc=5",
+      "date": "2026-12-26T08:40+00:00"
+     }
+    ],
+    "date": "2026-12-26T08:40+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 17.25,
+   "devise": "EUR",
+   "variation": 0.06,
+   "seance": "2026-12-24",
+   "nb_titres": 0
+  },
+  "SAN.PA": {
+   "prix": 100.8,
+   "devise": "EUR",
+   "variation": 0.14,
+   "seance": "2026-12-24",
+   "nb_titres": 3,
+   "actu": {
+    "resume": "La nouvelle directrice générale de Sanofi taille dans les effectifs de la recherche du groupe.",
+    "points": [
+     "Coupes dans la recherche",
+     "Nouvelle directrice générale à la tête du groupe"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Des économies sur la R&D peuvent soutenir les marges, mais elles font peser un risque sur le pipeline de médicaments à long terme. L'effet attendu reste modéré.",
+    "sources": [
+     {
+      "titre": "Sanofi : la nouvelle patronne taille dans la recherche de Sanofi",
+      "source": "L'Essentiel de l'Éco",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUWRzMVg1WE5DVXhwYmc0ZzlyUWxTb2RHVF9fb3hVRFpjbTMxdW1pRHJXM0oxS3VWVHpNeXE1UEltVFhjVUtwRm8xVUtwd29yc3BsRHAxZEtPa3hMQWRzVjdOc3RtcnNKT0RvRUctWU1wcHkxX1ZaamxRSFlaNTY4bVptcDBMRmI2UzloZHVEVFh0OHlDOG9nUXBTRF8?oc=5",
+      "date": "2026-12-26T09:09+00:00"
+     }
+    ],
+    "date": "2026-12-26T09:09+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 235.85,
+   "devise": "EUR",
+   "variation": -0.0,
+   "seance": "2026-12-24",
+   "nb_titres": 5
+  },
+  "TTE.PA": {
+   "prix": 78.89,
+   "devise": "EUR",
+   "variation": -0.18,
+   "seance": "2026-12-24",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "La grève illimitée du 29 décembre au Gabon est suspendue, le ministre doit recevoir les syndicats lundi 28 décembre.",
+    "points": [
+     "Menace de baisse de production de 40 % écartée pour l'instant",
+     "Rencontre avec le ministre prévue lundi 28 décembre"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "La suspension réduit le risque immédiat sur la production gabonaise, mais le conflit n'est pas réglé tant que la rencontre n'a pas abouti.",
+    "sources": [
+     {
+      "titre": "Pétrole, la grève du 29 décembre suspendue, le ministre reçoit l’ONEP lundi 28 décembre",
+      "source": "TV Plus Afrique",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fVnp3LTJGUGpEaklIMWpmTzl1S19kTkVJdjd0WEpYdWUyNHFVLWJBX25USXFsc21NcDhuc1lhSkhyRWxVNnBNMVRudEVOS2hqdlE?oc=5",
+      "date": "2026-12-26T11:12+00:00"
+     }
+    ],
+    "date": "2026-12-26T11:12+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 116.6,
+   "devise": "EUR",
+   "variation": 0.39,
+   "seance": "2026-12-24",
+   "nb_titres": 5
+  },
+  "V": {
+   "prix": 447.41,
+   "devise": "USD",
+   "variation": 1.51,
+   "seance": "2026-12-24",
+   "nb_titres": 0
+  }
+ }
+}
