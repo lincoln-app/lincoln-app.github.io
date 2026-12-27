@@ -1,0 +1,156 @@
+{
+ "jour": "2026-12-27",
+ "genere_le": "2026-12-27T11:31+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-26T19:31+00:00",
+  "fin": "2026-12-27T11:31+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 186.0,
+   "devise": "EUR",
+   "variation": 0.61,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "AIR.PA": {
+   "prix": 210.2,
+   "devise": "EUR",
+   "variation": -0.07,
+   "seance": "2026-12-24",
+   "nb_titres": 10
+  },
+  "AAPL": {
+   "prix": 345.67,
+   "devise": "USD",
+   "variation": 0.95,
+   "seance": "2026-12-24",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple lance au Japon une édition limitée d'AirTags Daruma, vendue dans une boîte surprise.",
+    "points": [
+     "Édition limitée réservée au Japon",
+     "Vendue dans une boîte surprise"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Lancement produit mineur, à faible impact financier pour Apple, sans effet notable attendu sur le cours.",
+    "sources": [
+     {
+      "titre": "Apple lance des AirTags Daruma en édition limitée au Japon, vendu dans une boîte surprise",
+      "source": "iPhoneSoft.fr",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0xHUHMwa2xIdFBwREdOdDRBdGdsV254ekxnZGplSkxqVmtrOG05cml2S1VHcXRsYVYwWm9fNTNxMlVSQzFLX1Rhc0VwVVlFQ1ZUV1o3NmwySDlybGdwNUdlOXRMVHczN1BMM0dlVS1PWWhFNVFDOVhCRTV3Wm9Yb1VfZktqZW1RcnRZUk5sWW56LUhIdWo1SU1ob1I?oc=5",
+      "date": "2026-12-27T07:15+00:00"
+     }
+    ],
+    "date": "2026-12-27T07:15+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 48.73,
+   "devise": "EUR",
+   "variation": 0.47,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "BNP.PA": {
+   "prix": 95.51,
+   "devise": "EUR",
+   "variation": 0.22,
+   "seance": "2026-12-24",
+   "nb_titres": 8
+  },
+  "EN.PA": {
+   "prix": 48.55,
+   "devise": "EUR",
+   "variation": 0.58,
+   "seance": "2026-12-24",
+   "nb_titres": 6
+  },
+  "AVGO": {
+   "prix": 398.38,
+   "devise": "USD",
+   "variation": -0.32,
+   "seance": "2026-12-24",
+   "nb_titres": 1
+  },
+  "KO": {
+   "prix": 94.07,
+   "devise": "USD",
+   "variation": 0.51,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "BN.PA": {
+   "prix": 66.84,
+   "devise": "EUR",
+   "variation": 0.42,
+   "seance": "2026-12-24",
+   "nb_titres": 1
+  },
+  "HIVE": {
+   "prix": 1.69,
+   "devise": "USD",
+   "variation": 6.29,
+   "seance": "2026-12-24",
+   "nb_titres": 1
+  },
+  "MC.PA": {
+   "prix": 373.2,
+   "devise": "EUR",
+   "variation": 0.24,
+   "seance": "2026-12-24",
+   "nb_titres": 4
+  },
+  "NVDA": {
+   "prix": 141.83,
+   "devise": "USD",
+   "variation": 0.72,
+   "seance": "2026-12-24",
+   "nb_titres": 15
+  },
+  "ORA.PA": {
+   "prix": 17.25,
+   "devise": "EUR",
+   "variation": 0.06,
+   "seance": "2026-12-24",
+   "nb_titres": 2
+  },
+  "SAN.PA": {
+   "prix": 100.8,
+   "devise": "EUR",
+   "variation": 0.14,
+   "seance": "2026-12-24",
+   "nb_titres": 1
+  },
+  "SU.PA": {
+   "prix": 235.85,
+   "devise": "EUR",
+   "variation": -0.0,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "TTE.PA": {
+   "prix": 78.89,
+   "devise": "EUR",
+   "variation": -0.18,
+   "seance": "2026-12-24",
+   "nb_titres": 7
+  },
+  "DG.PA": {
+   "prix": 116.6,
+   "devise": "EUR",
+   "variation": 0.39,
+   "seance": "2026-12-24",
+   "nb_titres": 6
+  },
+  "V": {
+   "prix": 447.41,
+   "devise": "USD",
+   "variation": 1.51,
+   "seance": "2026-12-24",
+   "nb_titres": 0
+  }
+ }
+}
