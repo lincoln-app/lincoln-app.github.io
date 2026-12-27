@@ -2,10 +2,16 @@ name: Brief du matin
 
 on:
   schedule:
-    # 7 h à Paris été comme hiver : 5 h UTC (été) et 6 h UTC (hiver) ;
-    # le script ne garde que le passage qui tombe après 6 h 45 à Paris (GitHub peut décaler de quelques minutes)
-    - cron: "0 5,6 * * *"
-  workflow_dispatch: {}
+    # Créneaux de secours : GitHub lance souvent ces tâches avec plusieurs heures de retard.
+    # Le déclenchement principal à 7 h vient d'un service extérieur (cron-job.org, voir README).
+    # Le script ne fait le brief qu'une fois par jour, et pas avant 6 h 45 à Paris.
+    - cron: "47 4,5,6 * * *"
+  workflow_dispatch:
+    inputs:
+      planifie:
+        description: "Brief du matin (une seule fois par jour)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -27,7 +33,7 @@ jobs:
       - name: Préparer le brief
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python scripts/brief.py ${{ github.event_name == 'schedule' && '--planifie' || '' }}
+        run: python scripts/brief.py ${{ (github.event_name == 'schedule' || inputs.planifie) && '--planifie' || '' }}
       - name: Fiches entreprise (seulement celles qui manquent ou ont plus de 90 jours)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

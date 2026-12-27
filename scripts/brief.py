@@ -216,8 +216,12 @@ def main():
     sans_ia = "--sans-ia" in sys.argv
     planifie = "--planifie" in sys.argv
     maintenant = datetime.now(timezone.utc)
-    debut = maintenant - timedelta(hours=FENETRE_H)
     local = maintenant.astimezone(PARIS)
+    # fenêtre ancrée sur le brief de 7 h : depuis 15 h la veille (7 h − 16 h), même si la tâche démarre en retard
+    ancre = local.replace(hour=7, minute=0, second=0, microsecond=0)
+    if local < ancre:
+        ancre -= timedelta(days=1)
+    debut = min(maintenant - timedelta(hours=FENETRE_H), (ancre - timedelta(hours=FENETRE_H)).astimezone(timezone.utc))
     jour = local.date().isoformat()
     fichier = DATA / "jours" / f"{jour}.json"
     if planifie:

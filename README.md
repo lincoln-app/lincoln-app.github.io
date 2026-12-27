@@ -36,3 +36,15 @@ L'actu de tes actions en 30 secondes. Chaque matin à 7 h (Paris), Lincoln lit l
 Test local sans IA (collecte seule) : `python scripts/brief.py --sans-ia`.
 
 Lincoln est un outil d'information, pas un conseil en investissement.
+
+## Déclenchement à 7 h
+
+Les tâches programmées de GitHub peuvent démarrer avec plusieurs heures de retard. Le brief est donc déclenché à 7 h (Paris)
+par un service extérieur gratuit, [cron-job.org](https://cron-job.org), qui appelle l'API GitHub :
+
+- URL : `https://api.github.com/repos/lincoln-app/lincoln-app.github.io/actions/workflows/brief.yml/dispatches`
+- méthode `POST`, corps `{"ref":"main","inputs":{"planifie":"true"}}`
+- en-têtes `Accept: application/vnd.github+json` et `Authorization: Bearer <jeton>` : un jeton GitHub « fine-grained »
+  limité au dépôt `lincoln-app.github.io`, avec la seule permission *Actions : Read and write*.
+
+Les créneaux de GitHub restent en secours ; le script ne fait jamais deux briefs du matin le même jour.
