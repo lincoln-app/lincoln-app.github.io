@@ -1,0 +1,207 @@
+{
+ "jour": "2026-12-28",
+ "genere_le": "2026-12-28T07:13+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-27T14:00+00:00",
+  "fin": "2026-12-28T07:13+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 186.0,
+   "devise": "EUR",
+   "variation": 0.61,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "AIR.PA": {
+   "prix": 210.2,
+   "devise": "EUR",
+   "variation": -0.07,
+   "seance": "2026-12-24",
+   "nb_titres": 15
+  },
+  "AAPL": {
+   "prix": 345.67,
+   "devise": "USD",
+   "variation": 0.95,
+   "seance": "2026-12-24",
+   "nb_titres": 15
+  },
+  "CS.PA": {
+   "prix": 48.73,
+   "devise": "EUR",
+   "variation": 0.47,
+   "seance": "2026-12-24",
+   "nb_titres": 6
+  },
+  "BNP.PA": {
+   "prix": 95.51,
+   "devise": "EUR",
+   "variation": 0.22,
+   "seance": "2026-12-24",
+   "nb_titres": 10
+  },
+  "EN.PA": {
+   "prix": 48.55,
+   "devise": "EUR",
+   "variation": 0.58,
+   "seance": "2026-12-24",
+   "nb_titres": 10,
+   "actu": {
+    "resume": "Une filiale de Bouygues alerte ses clients après une cyberattaque visant ses systèmes informatiques.",
+    "points": [
+     "Cyberattaque visant une filiale de Bouygues",
+     "Clients alertés par la filiale"
+    ],
+    "note": 32,
+    "libelle": "Négatif",
+    "pourquoi": "Incident de sécurité informatique pouvant entraîner des coûts et une atteinte à la réputation, mais limité à une filiale, d'où un effet négatif modéré.",
+    "sources": [
+     {
+      "titre": "Cyberattaque : une filiale de Bouygues alerte ses clients",
+      "source": "French Breaches",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzNYQWVfWU1VdS1oc1lKNmtkeFZocEVhTkdjZlVtcWZIdURrbVYxX3FQS2MzVnJhSThRN0k5WlhWT3EzdzZCZTVhY2JpbWZSM2RhZlFoMHZhOUpvNy1vNllZME92OGhkNl9zaExBRl9pTDJvbnJtUVVETUJUTGFZQzB4SE90Q0l4WmRWXzJYdmtkcS1TeF9jby12RDlJUXhhLWlVdlRoTzU3U0tRQ3lwVGYyUWJmQQ?oc=5",
+      "date": "2026-12-27T19:40+00:00"
+     }
+    ],
+    "date": "2026-12-27T19:40+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 398.38,
+   "devise": "USD",
+   "variation": -0.32,
+   "seance": "2026-12-24",
+   "nb_titres": 2
+  },
+  "KO": {
+   "prix": 94.07,
+   "devise": "USD",
+   "variation": 0.51,
+   "seance": "2026-12-24",
+   "nb_titres": 5
+  },
+  "BN.PA": {
+   "prix": 66.84,
+   "devise": "EUR",
+   "variation": 0.42,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "HIVE": {
+   "prix": 1.69,
+   "devise": "USD",
+   "variation": 6.29,
+   "seance": "2026-12-24",
+   "nb_titres": 3
+  },
+  "MC.PA": {
+   "prix": 373.2,
+   "devise": "EUR",
+   "variation": 0.24,
+   "seance": "2026-12-24",
+   "nb_titres": 2
+  },
+  "NVDA": {
+   "prix": 141.83,
+   "devise": "USD",
+   "variation": 0.72,
+   "seance": "2026-12-24",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Singapour inculpe Megaspeed, soupçonnée d'avoir détourné des puces Nvidia vers la Chine.",
+    "points": [
+     "Inculpation pour infractions financières à Singapour",
+     "Affaire de contrebande présumée de serveurs équipés de puces Nvidia H800",
+     "Nouvelle étape judiciaire après les soupçons déjà publiés"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Étape judiciaire nouvelle mais visant un tiers ; elle ravive le risque réglementaire sur le contrôle des exportations de puces, sans impact financier direct pour Nvidia.",
+    "sources": [
+     {
+      "titre": "Nvidia: l'entreprise Megaspeed inculpée d'infractions financières à Singapour",
+      "source": "La Libre.be",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbk1hTDhBSHVDTm9lMGd4TmV0MklqTk1ZU2RIY19zc3E1UzJwZ2F2c0trdzlLMjBDdG1SZXhKRzM1bDEyU0hfa2d5bXBSUEFmM2xKVUFMSlMxSkRPOW5IaEh6cjU5SHMxTlJMTTh1VVF3blNIQlpsQlVjMy1sSmpOMUhsNTBkcFRzMWp1ZUFGUmVhTENpbkJNcm9FVTk1MnlWMms4TTBDeG9JaGJzaUlPaE5VZnN3MU5PaWQ0eGo3RFFkcERkMzNDYTJQSlJwVTBCeGhpczJrWW53QVM5UlB1blR6ZHh6OWo4QlVJa2x5WGp0czB2c09DZw?oc=5",
+      "date": "2026-12-28T07:08+00:00"
+     },
+     {
+      "titre": "Singapour inculpe Megaspeed pour un transfert présumé de serveurs équipés de puces Nvidia",
+      "source": "NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXhsamZEYXlWNWhheTE1Mm8teHNPLXI0SktfSkZmWmVZbkU3Vi1aY2pVY2VGU1AyWThnQXpFbUtPNXRGYkdSS1hYMlBhZFh2Y09xUEFCLTNtSFZyR1U5Tk11NXFDQVRsbGwteHFQbnpMNGtJQS0waGpILUstSUx3U2N0N05venJDRlUxVWpTSkNYS2JzblBGc0xaS0J5ZGZtWFZULUJxT0JPOVlTU3J5Zm5sTW5qQQ?oc=5",
+      "date": "2026-12-28T05:00+00:00"
+     },
+     {
+      "titre": "Megaspeed inculpé à Singapour pour participation présumée à une contrebande de puces Nvidia",
+      "source": "Boursier.com",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSExBeG14UVdyQ3I5eGlYNjNwTzUtOHR5MjJPSlc4bzg1MDhrQ0VDc3pQSjVLY3luU2V0RGxSeGZKRVVadFg3UzlxUGFRRkRickdJLUhxMkZiczhTdlZuQTRNQ0IxUDMxYXZkNkpvT21HZmpKSk5vSWlKb1ZUUnJNTWhMTEVWU1FQWkNTbEtwdUh0cXVkWEpJYzl6eGlXaU9uYjdCWXZleUpONDhaMGNfNkpkRHE1OVpaUEtYRkk5b1RFelh0blRiN0F0c0d1dTU5UFdfQ00zTkY5T2pNeVdSVQ?oc=5",
+      "date": "2026-12-28T04:57+00:00"
+     }
+    ],
+    "date": "2026-12-28T07:08+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 17.25,
+   "devise": "EUR",
+   "variation": 0.06,
+   "seance": "2026-12-24",
+   "nb_titres": 0
+  },
+  "SAN.PA": {
+   "prix": 100.8,
+   "devise": "EUR",
+   "variation": 0.14,
+   "seance": "2026-12-24",
+   "nb_titres": 1
+  },
+  "SU.PA": {
+   "prix": 235.85,
+   "devise": "EUR",
+   "variation": -0.0,
+   "seance": "2026-12-24",
+   "nb_titres": 14
+  },
+  "TTE.PA": {
+   "prix": 78.89,
+   "devise": "EUR",
+   "variation": -0.18,
+   "seance": "2026-12-24",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "TotalEnergies continue de miser sur le GNL russe malgré l'interdiction européenne qui se profile, selon Le Monde.",
+    "points": [
+     "Interdiction européenne du GNL russe à venir",
+     "TotalEnergies maintient ses achats de GNL russe"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Le risque réglementaire et réputationnel lié à des approvisionnements russes pèse sur l'entreprise, mais l'impact financier reste incertain à ce stade.",
+    "sources": [
+     {
+      "titre": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZXk2VUl2Ti1pTjdpS0VVejRQX1JqVktFUEplYXR5bmVRMjFkUkdQLWJBWGNhRGtCQ2pCb1FPdjNGVDY4MlQ2Mk1uQkFLbEYtUlEtV1k1YjFUT0F0RXFtSjVlZTBUeWUwZnJhZ29McnpzR3NiM2F1VzB6bExudElfVHY2bU9rdk9JLU5BcWhZVDFESXlKWDJHY2ZrVHRFTXIxbzhQSjFZT3RubHE0V1hDcTZDcDllY1RBVXg4RTRGUXo4bHdQU0QzOWtDZXRUZXhqbkhxRUFJYnl1ZlphRUE3RzV4NmN2akxmZVgtTXFscw?oc=5",
+      "date": "2026-12-28T04:45+00:00"
+     }
+    ],
+    "date": "2026-12-28T04:45+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 116.6,
+   "devise": "EUR",
+   "variation": 0.39,
+   "seance": "2026-12-24",
+   "nb_titres": 12
+  },
+  "V": {
+   "prix": 447.41,
+   "devise": "USD",
+   "variation": 1.51,
+   "seance": "2026-12-24",
+   "nb_titres": 0
+  }
+ }
+}
