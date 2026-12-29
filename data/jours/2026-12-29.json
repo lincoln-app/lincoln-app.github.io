@@ -1,0 +1,372 @@
+{
+ "jour": "2026-12-29",
+ "genere_le": "2026-12-29T05:58+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-27T14:00+00:00",
+  "fin": "2026-12-29T05:58+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 186.54,
+   "devise": "EUR",
+   "variation": 0.9,
+   "seance": "2026-12-28",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 209.4,
+   "devise": "EUR",
+   "variation": -0.45,
+   "seance": "2026-12-28",
+   "nb_titres": 15
+  },
+  "AAPL": {
+   "prix": 343.76,
+   "devise": "USD",
+   "variation": -0.55,
+   "seance": "2026-12-28",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Le Pentagone retire le fabricant de RAM CXMT de sa liste noire, bonne nouvelle pour l'approvisionnement d'Apple.",
+    "points": [
+     "CXMT retirée de la liste noire du Pentagone",
+     "Effet favorable sur l'approvisionnement en mémoire RAM d'Apple"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Lever une restriction sur un fournisseur de RAM réduit un risque d'approvisionnement pour Apple, sans effet chiffré annoncé à ce stade.",
+    "sources": [
+     {
+      "titre": "CXMT retirée de la liste noire du Pentagone, ce qui change pour Apple et la RAM",
+      "source": "Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTmRLdTNOTUg3dzNLXy1zZnVTbWxkcTItcjRzcFEwVldEYUNneXZ1UjgtY08wRVB3cWhIaTBSUUh2eC1YYlI3dWFQa1J3bE9LU1N1X2I1MFliaEx5N0FCVU9GZzY3V3NFVzF2TG1nSG5tbmY0cHNhaDEyWW45MzlpYg?oc=5",
+      "date": "2026-12-29T04:07+00:00"
+     },
+     {
+      "titre": "Le Pentagone retire CXMT de sa liste : effet pour Apple",
+      "source": "KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3U5dnk0bkd0dmdHZVkzVzJTZTlZX2dpY2x0T0gyZkY4NVNHeXRzaE0tcFRrMVhqcG8yNWkzUDB0ZUlZRGlKV3pVbEp4M09jNkFhb2hUbXNvRENXVjBmZnJJcEc4aUdySW5DeEZLeEdEa213MnJ6bXhDTVlhR3RJUF9pTHlkdmxHdG9BRk4tLTVGSTV3d1prTEgzRUFCZnpJTlFCZFNwUWpvd3dZS0NNbENzQU93Sm1MWld2d1BiNA?oc=5",
+      "date": "2026-12-28T22:31+00:00"
+     }
+    ],
+    "date": "2026-12-29T04:07+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 48.9,
+   "devise": "EUR",
+   "variation": 0.82,
+   "seance": "2026-12-28",
+   "nb_titres": 14,
+   "actu": {
+    "resume": "AXA vise 25 Md€ de trésorerie sur 2027-2029 et mise sur l'IA pour soutenir sa croissance.",
+    "points": [
+     "Objectif de trésorerie de 25 Md€ sur 2027-2029",
+     "Intelligence artificielle mise en avant"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un objectif chiffré de trésorerie sur trois ans est un signal positif pour les investisseurs, sans effet immédiat sur les résultats. L'annonce reste peu détaillée dans le titre.",
+    "sources": [
+     {
+      "titre": "Axa vise 25 milliards de trésorerie sur 2027-2029 et mise sur l’IA",
+      "source": "L'Essentiel de l'Éco",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnFVN0U1VlRsOWFQLXByQlAzODAwbmp6WjNjMzRfTVhaYTk5THoxNjZVallkM3hwTkY1ZURtcHVJM21mdFotQWRnSjVwZ1lKQUFobGtHVEtVMFFfWjhBZC1ueW1ZcjU2SXZwNDU2Q09VTkc2SkNHX3lpSlpnMzdCYlFCYVhmaGZYYTRJRjZmemRNdTRjWl9iaVE2RVV0bzVf?oc=5",
+      "date": "2026-12-28T07:50+00:00"
+     }
+    ],
+    "date": "2026-12-28T07:50+00:00"
+   }
+  },
+  "BNP.PA": {
+   "prix": 96.46,
+   "devise": "EUR",
+   "variation": 1.22,
+   "seance": "2026-12-28",
+   "nb_titres": 15
+  },
+  "EN.PA": {
+   "prix": 48.26,
+   "devise": "EUR",
+   "variation": -0.02,
+   "seance": "2026-12-28",
+   "nb_titres": 13
+  },
+  "AVGO": {
+   "prix": 404.12,
+   "devise": "USD",
+   "variation": 1.44,
+   "seance": "2026-12-28",
+   "nb_titres": 14,
+   "actu": {
+    "resume": "Broadcom aurait investi 5 millions de dollars dans HyperLight, une start-up de l'optique pour l'IA.",
+    "points": [
+     "Investissement estimé à 5 millions de dollars",
+     "Cible : technologie optique HyperLight pour l'IA",
+     "Broadcom défend aussi le cuivre dans ses connexions"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Investissement minoritaire et de taille modeste rapporté par la presse, sans effet financier notable pour Broadcom ; la diversification vers l'optique IA est un signal positif mais faible.",
+    "sources": [
+     {
+      "titre": "Broadcom aurait misé 5 millions de dollars sur HyperLight",
+      "source": "Brief IA",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckxvOTlBdTRTaU43NlpUamQ2OWIzZXBmZDFXWFB5VGtzcDFqdm94QmVsVGpkWnp5UG9nV1Nxdk5qS1ZJYmFTZHhmd19JdTBkVjdGc202Q2FmeERVcmJ2ZmI0WEk1YzIyN0dNM1NreFFOakIzT2xNamwxRmdZajlFREVEZERDaHhVb0xxS01uc2lvQQ?oc=5",
+      "date": "2026-12-28T09:11+00:00"
+     },
+     {
+      "titre": "Broadcom défend le cuivre et explore la lumière avec HyperLight pour l’IA",
+      "source": "lebigdata.fr",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01Y19HMTVjREVBWHl2RWpLN0ZpNjREdGl0UzlwRng2STZQOFVXYnFFTHRROTl6blJCb3VMZF9qZWxnYlB1SENZRHFJY2R0UklpU3FTTlI5N1BSTHFSNnhGMWJMcVZ4QnNOTE5DUExmNnhaM2NwcUlvcGRzTQ?oc=5",
+      "date": "2026-12-28T08:36+00:00"
+     }
+    ],
+    "date": "2026-12-28T09:11+00:00"
+   }
+  },
+  "KO": {
+   "prix": 94.86,
+   "devise": "USD",
+   "variation": 0.84,
+   "seance": "2026-12-28",
+   "nb_titres": 8,
+   "actu": {
+    "resume": "Le courtier Freedom Broker relève son objectif de cours sur le titre à 97 dollars.",
+    "points": [
+     "Objectif de cours relevé à 97 $",
+     "Relèvement annoncé par Freedom Broker"
+    ],
+    "note": 64,
+    "libelle": "Positif",
+    "pourquoi": "Un relèvement d'objectif de cours par un analyste est un signal positif modéré pour le titre. Les titres ne précisent pas l'ancien objectif.",
+    "sources": [
+     {
+      "titre": "L’objectif de cours de Coca-Cola relevé à 97$ par Freedom Broker",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEo5STMySUIxOHZvMGFlblNUQkx6VW5fY0FnNVNXYVBCYm9mUnRlZHRuUHpuYXdvT2laQy1OSUswbVZmSXk1UUhMd3lrTkVXWmVBWlRqeTVxeEZBdUwwQi0yNEYxUXJheUVpaEozUmhXLV9tbm1WMnBQT3dET2FpVUN2ZWN4QXo3MTAyUHpvRjFnQ1FCcU1HQ2pSbzBqYk1QY0U0aFQzLXdaRXE3NXJncy1lNWRQYnJKTW4xTw?oc=5",
+      "date": "2026-12-28T15:51+00:00"
+     }
+    ],
+    "date": "2026-12-28T15:51+00:00"
+   }
+  },
+  "BN.PA": {
+   "prix": 67.16,
+   "devise": "EUR",
+   "variation": 0.9,
+   "seance": "2026-12-28",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "Intermarché suspend ses commandes de produits Danone après avoir menacé de les retirer des rayons.",
+    "points": [
+     "Commandes suspendues pour Danone, Magnum, Mondelez et Kronenbourg",
+     "Conflit sur les prix avec Intermarché toujours en cours"
+    ],
+    "note": 32,
+    "libelle": "Négatif",
+    "pourquoi": "La suspension des commandes par un grand distributeur français peut peser sur les ventes de Danone en France, mais l'effet reste limité à un seul distributeur.",
+    "sources": [
+     {
+      "titre": "Intermarché suspend les commandes de Danone, Magnum, Mondelez et Kronenbourg",
+      "source": "Grande Consumo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcEJLeTE5Yi1XZzVnZ2tYZGlxTzhSa3RfUm5xU2p2dnRjQlMyUEF2Q0ZEMzhoZ1lJRGxNTUsta2lRRFRybHcwRjNFUjRjZmV5YlhlWm5ZZmVBZmNtdE05MmF0U0YzY2txLXlJb1h0Y3pjSDRKTlpjRVIzMWxEcndTRTY5OFVzeWNySmxwR29wS0JNaE8xdlZOalJ1UjNiQ3NBQVRTM0lNNmFWVzdydVZZ?oc=5",
+      "date": "2026-12-28T08:24+00:00"
+     },
+     {
+      "titre": "Intermarché : pourquoi les produits des marques Magnum, Danone ou Kronenbourg seront absents des rayons de l'enseigne ?",
+      "source": "melty.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQmFMQWtXYnFCOXFFeGEtVXBYc2lFOFBKd3ZjbTlQYTBaRktOcW5mTDYxUWk3ekhFbGZVeUx1N3FNNm9DTGVDc19UOWNVa09CSVpReW9fTGhGQ2ZYVTNRdi1mMXRwN1psaDFBNVZmYzdSZFI0ak9fT0lrOHJyVC1UelE2WC1YTm8tdFBNdTFLOGJZX0ltVXN1YkVVVXVtaEljSGJobEtCcmdJSW9oQU5WSksxVkxoVThmSnZwYUExSnZRSDhtQmZIX0dNRnhzOElDTzZHUC1pNGNOUmxUbFVISVg3N3JINEE5XzI0?oc=5",
+      "date": "2026-12-28T09:00+00:00"
+     }
+    ],
+    "date": "2026-12-28T09:00+00:00"
+   }
+  },
+  "HIVE": {
+   "prix": 1.65,
+   "devise": "USD",
+   "variation": -2.37,
+   "seance": "2026-12-28",
+   "nb_titres": 9,
+   "actu": {
+    "resume": "Les acomptes versés par les locataires IA de sa filiale BUZZ HPC ont triplé en trois mois, selon son président.",
+    "points": [
+     "Acomptes des locataires IA multipliés par 3 en trois mois",
+     "Activité de centres de données IA via BUZZ HPC"
+    ],
+    "note": 68,
+    "libelle": "Positif",
+    "pourquoi": "Une forte hausse des acomptes clients pour l'hébergement IA est un signal commercial positif, mais l'information reste une déclaration sans chiffre de revenus ni de contrat.",
+    "sources": [
+     {
+      "titre": "BUZZ HPC president says data center deposits for AI tenants have tripled in three months",
+      "source": "www.thestreet.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzYxYlBGS2s3MGpwVjQ5aTlweXBvaWZHdm95c2w3cXdxZEYzbXZjc0E5ZlhsS0RLQ0VIZXI5NG1PSnd4QlZTallVSDZwQTdIQXBuTTZFM2RJei1aSmkzX3YxODdJRHhYYlZ0cHJ2WkxKRG9DS2ZyRW40Szl5OGtXYlhaNjExbjVmZWFMZVhpOGRrVjVsVGs0ODVsZHBVRzkxcmVvZ25xT1VlU3VOeUlVZnpZM2FGd1lYUE8xN0VrXzZGa1J0RG4tZmY5VXA?oc=5",
+      "date": "2026-12-29T05:35+00:00"
+     },
+     {
+      "titre": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
+      "source": "TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXFtaE5pQjFYcUVJT19hSXR2bG9HcjdQTDZpNjdJNXlOQUVQbUQ4Mkw1bVQ5SzdPS3Y1RDRISUp4QndiUUZWUUktUXNYc2k4RV9TVzYyVFF3N2ZMMUp2bGd1YlI0ajFQUXpIU0N5Y0UyLTdJMWVhREl4bnJBMFJpalpyMWdydW5pMDJCMG1QcVJsam9lVHhzUjB4MURUeGdzSUEyV09zbTczLUF0UkVIRWJn?oc=5",
+      "date": "2026-12-28T21:00+00:00"
+     }
+    ],
+    "date": "2026-12-29T05:35+00:00"
+   }
+  },
+  "MC.PA": {
+   "prix": 375.5,
+   "devise": "EUR",
+   "variation": 0.86,
+   "seance": "2026-12-28",
+   "nb_titres": 9,
+   "actu": {
+    "resume": "Sephora confirme une fuite de données concernant ses clients français, filiale du groupe LVMH.",
+    "points": [
+     "Fuite de données clients confirmée en France",
+     "Filiale Sephora concernée, impact financier non chiffré"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Incident de sécurité chez une filiale, avec un risque réputationnel et réglementaire. Montant et suites non précisés, donc effet limité sur le cours.",
+    "sources": [
+     {
+      "titre": "Sephora confirme une fuite de données concernant ses clients français",
+      "source": "Cyberattaque.org",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOXNzdlZZUEp3S0NwLWg4dzgxTFp1b2dFMGI4YmZSVDFvdmd2VGhLLUZBOWlSdUgycS1sd2xmX3NmTlkwUGs5RHJkNzRNMFp6bEVYTThVWWFNNG53cTVnYXJ2dTVzV2ZWbUVrejk5bk9lNkM0X1NZazBtTjh4cmxKQ2pPX2tVcDRXOXlxeWxZQmJSSlpfM3lLSko1NThoeW9qeERmb3d4ZHNGR215WXkzam1n?oc=5",
+      "date": "2026-12-28T22:24+00:00"
+     }
+    ],
+    "date": "2026-12-28T22:24+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 141.85,
+   "devise": "USD",
+   "variation": 0.01,
+   "seance": "2026-12-28",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Amazon prêterait 80 milliards de dollars à Nvidia, un financement que la presse juge à risque.",
+    "points": [
+     "Prêt annoncé de 80 milliards $ d'Amazon à Nvidia",
+     "Présenté comme un risque calculé par la presse"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Un financement de cette taille est une information majeure, mais le titre ne donne pas de conditions et le ton est celui de l'analyse, d'où une note légèrement négative et mesurée.",
+    "sources": [
+     {
+      "titre": "Risque calculé : le prêt de 80 milliards $ d’Amazon à Nvidia",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNUg2VHZCLWo0YURCWklqLVIzUGVqS2VmU0RyMUpoSzdaUFpFLUpMOUFaY2tMM1NXelJ1Qk0xczlkeE55QWRSYlBYVDdYQlVRbl9OOWNFMGhxeS03UXZUSnBtTzlyeTAtUWxoVUtYTlRWS2lSd2ctT2xjalVHLXVFdmtOTzRxMksyTERURHpUeDgtYnRlekJ1SmY1bjhWaFNzRlZMUUFES1NCZzJkV0lORF9GZw?oc=5",
+      "date": "2026-12-28T22:12+00:00"
+     }
+    ],
+    "date": "2026-12-28T22:12+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 17.21,
+   "devise": "EUR",
+   "variation": -0.2,
+   "seance": "2026-12-28",
+   "nb_titres": 1
+  },
+  "SAN.PA": {
+   "prix": 100.68,
+   "devise": "EUR",
+   "variation": 0.02,
+   "seance": "2026-12-28",
+   "nb_titres": 7,
+   "actu": {
+    "resume": "Cession de trois sites industriels et de 20 médicaments au groupe Cheplapharm, selon Le Journal des Entreprises.",
+    "points": [
+     "Trois sites et 20 médicaments cédés",
+     "Acquéreur : Cheplapharm"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Cession d'actifs non stratégiques qui simplifie le portefeuille, avec un impact financier limité sur le groupe. Les détails chiffrés manquent dans les titres.",
+    "sources": [
+     {
+      "titre": "Sanofi cède trois sites et 20 médicaments à Cheplapharm",
+      "source": "Le Journal des Entreprises",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSFZYUEE2YlBSVGdBU2xWQVJEaF9VSGQtdmFEdThZODVBcnNZakFBQm96X3I3czJBWXlqeE9ianFacGpWeEJNZ3Y2aVQtUms0WU9hdVBRYzRkb0ZkTUtBeTBpQTZhODdSZVYzSV9yX3VnMGQ0dFpxVE43SUdza1VyUEZTdWNjeWtCajFsZldEVTV5ZGx4V3dUcmNGaFNGUUxFbGVfRFVDcEpaTVVPdzA5N1RYdjZsdFRZeGtzcDRuMlk?oc=5",
+      "date": "2026-12-28T07:50+00:00"
+     }
+    ],
+    "date": "2026-12-28T07:50+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 236.95,
+   "devise": "EUR",
+   "variation": 0.47,
+   "seance": "2026-12-28",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 79.66,
+   "devise": "EUR",
+   "variation": 0.8,
+   "seance": "2026-12-28",
+   "nb_titres": 15
+  },
+  "DG.PA": {
+   "prix": 116.6,
+   "devise": "EUR",
+   "variation": 0.39,
+   "seance": "2026-12-28",
+   "nb_titres": 13,
+   "actu": {
+    "resume": "Un consortium incluant Vinci décroche le quartier général du SHAPE à Mons, pour 922,6 M€ au total.",
+    "points": [
+     "Contrat OTAN pour le QG du SHAPE à Mons",
+     "Montant global de 922,6 M€ pour le groupement",
+     "Part exacte revenant à Vinci non précisée"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Contrat public de grande taille et de prestige qui renforce le carnet de commandes, mais la part de Vinci dans le groupement n'est pas précisée.",
+    "sources": [
+     {
+      "titre": "OTAN : le groupement Eiffage, Jan De Nul, Vinci et EEG décroche le quartier général du SHAPE à Mons pour 922,6 millions d’euros",
+      "source": "Revue économique de France",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa1FpX0hkSkRzTlg5MlRMX29kSWIyYTBCS0ppZm9xVzRXWF84VXlCSmRSVVRWc0ZkYktON1BpeTlZN2dKeVg5dXdQX3RMUUg0WlpoanIwRExuTGNvb1lBU3NyX3ljdklFVDVVQ0RPWXBtdUt1dE9GVTFvaHZidkJ0TElEQmZWX2NaakxrSngzaGo0ZG9IWDFqTGpVN2pXXzdUVEpYbF9MR3ZFSkhwRlpBSXRIeEhpeVNMTTJoQTBib0tHblNCNXBhRnpmOGtfNW1IYXQ5VzVZWmZrUQ?oc=5",
+      "date": "2026-12-28T14:00+00:00"
+     }
+    ],
+    "date": "2026-12-28T14:00+00:00"
+   }
+  },
+  "V": {
+   "prix": 447.08,
+   "devise": "USD",
+   "variation": -0.07,
+   "seance": "2026-12-28",
+   "nb_titres": 3,
+   "actu": {
+    "resume": "Truist relève son objectif de cours sur Visa à 482 $ ; Visa s'associe à MoonPay pour une carte stablecoin.",
+    "points": [
+     "Objectif de cours Truist relevé à 482 $",
+     "Partenariat avec MoonPay pour une carte stablecoin"
+    ],
+    "note": 64,
+    "libelle": "Positif",
+    "pourquoi": "La hausse d'objectif de cours par un analyste est un signal positif modéré. Le partenariat stablecoin ouvre un nouveau produit, mais son impact financier reste limité à ce stade.",
+    "sources": [
+     {
+      "titre": "Weekly Recap: Visa Truist raises price target to $482 and partners with MoonPay on stablecoin card launch",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPamw0RXNVVmVuMjNQU2MzNU9hZV8zSDVCZG40Njd4T0tncFQ2ZVBadEw4SzlFVG1ObGlYZFkyWFpYOUl5ZlJYSDd1Y1ZGc3BUdmtVNnRyVnZ5dlZDcDlKcUpLeXFPSmRZS0VKY05fdGNPZEhoc1dvLXlSRTk5cElfNC1jdkZHM1Zha0VPb2xZb2JQVDl0WnlmcEdaUW5xaW9qMUxCeUtIRjl4U3ZoYUE5NGVXM2hPVFpvQWFaWFptYUpxSDBEeExsT3E2VVFuWlVkSkJmSGtTQVE0VV9fR1ZIWXRSZFBVSy03WU50bmltcWxvMU9ETjB3?oc=5",
+      "date": "2026-12-28T11:00+00:00"
+     }
+    ],
+    "date": "2026-12-28T11:00+00:00"
+   }
+  }
+ }
+}
