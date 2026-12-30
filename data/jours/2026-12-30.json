@@ -1,0 +1,309 @@
+{
+ "jour": "2026-12-30",
+ "genere_le": "2026-12-30T05:58+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-28T14:00+00:00",
+  "fin": "2026-12-30T05:58+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 186.0,
+   "devise": "EUR",
+   "variation": 0.0,
+   "seance": "2026-12-29",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 208.95,
+   "devise": "EUR",
+   "variation": -0.59,
+   "seance": "2026-12-29",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Air Austral ne vole plus avec l'A220 d'Airbus, un retrait qui réduit la présence de cet avion dans sa flotte.",
+    "points": [
+     "Air Austral a définitivement retiré l'A220",
+     "Perte d'un utilisateur de la gamme A220"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Un client de l'A220 quitte la flotte, ce qui pèse légèrement sur la demande de cet appareil. L'effet sur les comptes d'Airbus reste limité.",
+    "sources": [
+     {
+      "titre": "Air Austral a définitivement tourné la page de l’Airbus A220",
+      "source": "Le Journal de l’Aviation",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOFY3NnRSQW91QjJVbk5ESWEzekx6YUJ0Rjl5N3lFWlZQRmtuZlZyRGF2LUZ6S0RUSnhaZkI3bUdhV3MycHM0UmFhbVVRSUxoLS0zVEpta25zbU9hSUtFVnhRVDJVdndUYWdDUnpPeXhjRTNBdkg5bGZOcGNIb0pDZGh4d2JCdEtrQzVPWWcwTmtvcGMtc1Bab0JTcnd3NE9fN2NkQkIyS3ZpNllaSGFsWWhiajg3MjE5NEFBY0owZDNHNGo3Ui1xOXlxdElCMjlfRjRvZzBlcVdQTXFWZWJkQmlMWHgydGxEX3Jj?oc=5",
+      "date": "2026-12-29T14:53+00:00"
+     }
+    ],
+    "date": "2026-12-29T14:53+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 343.4,
+   "devise": "USD",
+   "variation": -0.1,
+   "seance": "2026-12-29",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple plie devant la justice dans le litige sur l'app Rave, qualifiée à tort de malware.",
+    "points": [
+     "Apple cède dans un litige judiciaire",
+     "L'app Rave était classée à tort comme malware"
+    ],
+    "note": 47,
+    "libelle": "Neutre",
+    "pourquoi": "Décision judiciaire concrète, mais impact financier probablement limité pour Apple.",
+    "sources": [
+     {
+      "titre": "Qualifiée à tort de malware, l’app Rave fait plier Apple devant la justice",
+      "source": "iPhoneAddict.fr",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUpmbjRWTGhmdk9lcnJ6enBZXzRfeV9yaS1lSS15RUJzU296VGZFMHRlbUZ1Mkg1SHdxVXVVbERCR3ZYRzRjUTZ2dzFHY0w4dEFDQ1FsVE13VkxVSXRWakdLNVo3TG1pNnVvYXRRMmlGN09NREl6WGg4a3k5VUlIVHFZOXZic1ZZMU1ZaGg3VUlVR3BOd3JxOGp0NFVDbXF3dUE?oc=5",
+      "date": "2026-12-29T19:46+00:00"
+     }
+    ],
+    "date": "2026-12-29T19:46+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 48.96,
+   "devise": "EUR",
+   "variation": 0.47,
+   "seance": "2026-12-29",
+   "nb_titres": 7,
+   "actu": {
+    "resume": "Axa met la main sur Prima, une pépite technologique, via une acquisition révélée par L'Agefi.",
+    "points": [
+     "Acquisition de Prima, start-up technologique",
+     "Montant de l'opération non précisé dans les titres"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Acquisition technologique ciblée qui peut soutenir la stratégie IA d'Axa, mais son poids financier n'est pas précisé, d'où un effet faible.",
+    "sources": [
+     {
+      "titre": "Avec Prima, Axa a mis la main sur une pépite technologique",
+      "source": "L'Agefi",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSXRkRWxERk1nM09qSUhLUVFQWlFyQ0lxYW9YLUczbG51Rlk4U0ZBYThfazAwcnRQbWF5bzhpQjluWTdvQ2xzZ1lFWDJjTzA1WW1ycnI0R0dMVkc1dDlBR1U2eUQ1U04tV3pKTlh6aGNJZTNyVTM5Z1FfQjhZbFRoRWpJM1RYNnZxVUhBN053aUd4aWtMRXFnbjNJZmxFWUYxbHc?oc=5",
+      "date": "2026-12-29T17:43+00:00"
+     }
+    ],
+    "date": "2026-12-29T17:43+00:00"
+   }
+  },
+  "BNP.PA": {
+   "prix": 96.92,
+   "devise": "EUR",
+   "variation": 1.48,
+   "seance": "2026-12-29",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "La filiale Arval finalise le rachat d'Athlon Car Lease, créant un géant européen du leasing automobile.",
+    "points": [
+     "Rachat d'Athlon Car Lease bouclé",
+     "Arval, filiale de BNP Paribas"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Opération annoncée auparavant dont la finalisation renforce la position de BNP Paribas dans le leasing automobile en Europe ; impact limité pour le groupe.",
+    "sources": [
+     {
+      "titre": "Le Récap de l'année - Comme prévu, Arval boucle le rachat d’Athlon Car Lease donnant naissance à un nouveau géant du leasing en Europe",
+      "source": "Auto Infos",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU1pjYTVOUDRyOXVmaGpsQnNOei1YZk1DMTY1ZGJQRTlqNERoeE5TbE5qWl83anhYOTlpVlVCMUh0MkJWNWxjcU92Y3FUSk1zUFdNVTVHOXE0bjlBQ2tKb1NRakVlM1pSVFg0NHpKbzBIaXBOdkNDU3BqMDFaRmJ0NW1HOFdSa0NoLVZrd2J2WjVSNkk4dV91VHJleEEzcUlKZ1g1YXJnZDR2Zlo2ck5SSnlhQjFieDdjWG1sZ0pxeFZMdWZQYU9zakZSMWF5TnlOTDllZzZxUHZSZ2tkaUlFTjhiaC1pMmM?oc=5",
+      "date": "2026-12-29T15:50+00:00"
+     }
+    ],
+    "date": "2026-12-29T15:50+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 48.2,
+   "devise": "EUR",
+   "variation": -0.72,
+   "seance": "2026-12-29",
+   "nb_titres": 15
+  },
+  "AVGO": {
+   "prix": 397.98,
+   "devise": "USD",
+   "variation": -1.52,
+   "seance": "2026-12-29",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "Oracle emprunte jusqu'à 16 Md$ à Broadcom pour acheter les puces IA Jalapeño d'OpenAI (The Information)",
+    "points": [
+     "Prêt pouvant atteindre 16 milliards de dollars",
+     "Financement lié aux puces IA Jalapeño d'OpenAI",
+     "Information rapportée par The Information"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Un financement important lié aux puces IA de Broadcom renforce la demande attendue pour ses accélérateurs. Le montant reste à confirmer officiellement.",
+    "sources": [
+     {
+      "titre": "Oracle emprunte jusqu’à 16 milliards de dollars à Broadcom pour acheter les puces d’intelligence artificielle (IA) Jalapeño d’OpenAI, selon The Information",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN1ZZTUtDdUtlZmFTcE40UFJrVXpDemxONTFXNzF5YmtlUzh1YUgzd2taeEpYZm5qUkhtbkg5dEtMTVVTU04tbHBkb2FmLUpkYUN0X21SWWdMYWZCZDdRemUzODRZQXY0eU1GcTdTYWJJU2U5WTd1cjBSTXhYcG1NNlY1UmVkRnJRYXJGUl9vWlJTQzBjMC0zVkF3c3p1T0ExeEtwUTZXQ0NoRndhTmFja0pxN2ZvY05Hcmtic0t1WFJGenY0VnZIZllDOGY5cEZZYmhnOERKMjZuVGJRQjFNN3FJX3lyYjJJZ3NJT0Nybw?oc=5",
+      "date": "2026-12-30T02:46+00:00"
+     }
+    ],
+    "date": "2026-12-30T02:46+00:00"
+   }
+  },
+  "KO": {
+   "prix": 94.7,
+   "devise": "USD",
+   "variation": -0.17,
+   "seance": "2026-12-29",
+   "nb_titres": 10
+  },
+  "BN.PA": {
+   "prix": 66.2,
+   "devise": "EUR",
+   "variation": -0.96,
+   "seance": "2026-12-29",
+   "nb_titres": 5
+  },
+  "HIVE": {
+   "prix": 1.58,
+   "devise": "USD",
+   "variation": -4.24,
+   "seance": "2026-12-29",
+   "nb_titres": 8
+  },
+  "MC.PA": {
+   "prix": 372.3,
+   "devise": "EUR",
+   "variation": -0.24,
+   "seance": "2026-12-29",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Damien Bertrand, 53 ans, prend la direction de Louis Vuitton, la marque phare du groupe.",
+    "points": [
+     "Nouveau dirigeant de Louis Vuitton : Damien Bertrand, 53 ans",
+     "Changement à la tête de la principale marque du groupe"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Un changement de direction à la tête de la marque phare pèse sur la stratégie du groupe, mais l'effet attendu sur le cours reste limité et l'information ne dit rien des résultats ou de la politique à venir.",
+    "sources": [
+     {
+      "titre": "Damien Bertrand, 53 ans, prend les rênes de Louis Vuitton",
+      "source": "Luxe.net",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBscVNJU1o5MjJqQ2Q2R091aTVhZllPelJ1X2k3LURFeGpvSkp6aHlGUmMzek53Qnh6VGtJWGdkcTFYcDJjN0NXMjVXaEgya1VPQWhKUXA5by1lMU1KX1N1TzdNSjFKcEpGVnIwYWJmQXdlMEU?oc=5",
+      "date": "2026-12-29T16:05+00:00"
+     }
+    ],
+    "date": "2026-12-29T16:05+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 140.11,
+   "devise": "USD",
+   "variation": -1.23,
+   "seance": "2026-12-29",
+   "nb_titres": 15
+  },
+  "ORA.PA": {
+   "prix": 17.23,
+   "devise": "EUR",
+   "variation": -0.12,
+   "seance": "2026-12-29",
+   "nb_titres": 4
+  },
+  "SAN.PA": {
+   "prix": 100.5,
+   "devise": "EUR",
+   "variation": -0.3,
+   "seance": "2026-12-29",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "Sanofi et Stēto misent ensemble sur le suivi des patients diabétiques traités à l'insuline.",
+    "points": [
+     "Partenariat avec Stēto",
+     "Diabète sous insuline"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Partenariat à effet probablement limité sur le cours ; les termes financiers ne figurent pas dans les titres.",
+    "sources": [
+     {
+      "titre": "Diabète sous insuline : Sanofi et Stēto misent sur le suivi",
+      "source": "Presse Agence",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOanlxVFZRalhCeU9BaUlOVUhNRDRnbG0wSmtuaVdUY0RZb3VpYlZDOFdZUmFUcUh2ZDltaktjQXhsZGFrcHUwWW9zbXdMWXozOWNCQlRCSE12VGVPeW5hT214ZWk4ZG1HUGkzTTA1THdjTXYxSjRRaV90THYwZGhLS3prR3owNlZaVDNKaUJnNGQwOVFMWEJqc2hqSDVpN2N5WkJQSHBsSUE?oc=5",
+      "date": "2026-12-29T13:00+00:00"
+     }
+    ],
+    "date": "2026-12-29T13:00+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 238.5,
+   "devise": "EUR",
+   "variation": 1.12,
+   "seance": "2026-12-29",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Schneider Electric et Veolia s'associent pour refroidir les centres de données par liquide.",
+    "points": [
+     "Partenariat Schneider Electric et Veolia",
+     "Cible : refroidissement liquide des centres de données"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Alliance commerciale sur un marché porteur pour les data centers, mais l'impact financier chiffré n'est pas précisé, d'où un effet modéré.",
+    "sources": [
+     {
+      "titre": "Schneider Electric et Veolia s’associent pour le refroidissement liquide des centres de données",
+      "source": "Revue L'Eau, L'Industrie, Les Nuisances",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRTd3MkdwZlNtemxyamRnLTFaaVVBcjJxVktrMEFLNF8tbTZKWGt4WFdOdTl2ck4waWtYX1NzYjRvN2ZHaU5Xang4bXZuSXFWV1FVNzZWS3h4OVZDdEl3M0dYZWMzRHB2STdIeUI3M3NvWjZ1NE5FUXIwX0owVElKQ25tMFkxb3JHNHV1X1ByTDViYVk2c1pfNjAxMU5xSWpKQnU0WjI0dUFSaTMtWlZINnlCLU01end1b2VLWHlsd1ZZTU9jR2F6d3AzVQ?oc=5",
+      "date": "2026-12-29T21:01+00:00"
+     }
+    ],
+    "date": "2026-12-29T21:01+00:00"
+   }
+  },
+  "TTE.PA": {
+   "prix": 80.49,
+   "devise": "EUR",
+   "variation": 2.03,
+   "seance": "2026-12-29",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Dividende de 0,90 € par action pour TotalEnergies, avec mercredi comme dernier jour utile pour le toucher.",
+    "points": [
+     "Dividende : 0,90 € par action",
+     "Dernier jour utile : mercredi"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un dividende annoncé soutient légèrement le titre pour les actionnaires, mais le montant reste dans la continuité et l'effet sur le cours est faible.",
+    "sources": [
+     {
+      "titre": "TotalEnergies : 0,90 € par action, dernier jour utile mercredi",
+      "source": "https://www.leconseilpatrimoine.fr/",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWJBY2FPYjBNZ0JoSEdiY0UzUkNvc3B3SzBBdzhGNllpcHEtV1dfZE5UbUt4a2Y1Wm1od09QUnpVT293OVhscEtRWEEzYXJwcE5NMGdWVmM4REVxaVNXV2RIU3dhdE5tZ1hSVjZkVHJPNEFHVU92cWg1aTZIREN0OURZaGZ2RnlYM0NCODZyQkdhbk5TNmpfekNDeE5IS2lrc0s1VFpaWDI?oc=5",
+      "date": "2026-12-29T16:01+00:00"
+     }
+    ],
+    "date": "2026-12-29T16:01+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 116.15,
+   "devise": "EUR",
+   "variation": -0.39,
+   "seance": "2026-12-29",
+   "nb_titres": 11
+  },
+  "V": {
+   "prix": 446.89,
+   "devise": "USD",
+   "variation": -0.04,
+   "seance": "2026-12-29",
+   "nb_titres": 0
+  }
+ }
+}
