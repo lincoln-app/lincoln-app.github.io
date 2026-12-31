@@ -1,0 +1,322 @@
+{
+ "jour": "2026-12-31",
+ "genere_le": "2026-12-31T05:58+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-29T14:00+00:00",
+  "fin": "2026-12-31T05:58+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 186.44,
+   "devise": "EUR",
+   "variation": -0.05,
+   "seance": "2026-12-30",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 209.55,
+   "devise": "EUR",
+   "variation": 0.07,
+   "seance": "2026-12-30",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "AerCap et Air Europa créent une coentreprise pour financer 17 Airbus A350",
+    "points": [
+     "Coentreprise entre AerCap et Air Europa",
+     "Financement de 17 A350 d'Airbus"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Un financement sécurisé pour 17 A350 soutient les livraisons et les commandes futures d'Airbus, ce qui est positif sans être un événement majeur.",
+    "sources": [
+     {
+      "titre": "AerCap et Air Europa vont créer une coentreprise pour financer des Airbus A350",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWGx4cFI3WlZkWDZQakRqcUc3YXF4YnRkcEZSTjloWmViZTVJeThxZDN5YjlCVUx2OWdELW9DTW5HZGFTdzVGLUhmbWxCa0RWcjdNaDB1Q3hxMmlYa2pZYW5WTnNsZ3JDamVWXzV3LXNyYmZDVThOaUpkSzdEOWdNZzdhVFd1bmdmaVFoNm43b2hpWkprdHZOSTVPRUd3NnVNN0lkT0VJak0zYmNQNWlHcW9PZFFVZE5VdDI1LXFTMExNQ2VFOXd3N3d5WW5UMnl0WEljLQ?oc=5",
+      "date": "2026-12-30T21:17+00:00"
+     },
+     {
+      "titre": "AerCap et Air Europa créent une coentreprise pour financer 17 Airbus A350",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVlVuaC1YRzJjSHZST3V3ZE1wVHpiUG8wOXgtSUswcUxIWWZWbmNzUk5hbUdBVUdXN2JDdDFvWUZSSzlfYTREbkVyQXlkUVJPeDJOcXhncDJWY1JBRWgtVlNGb0lDOW80X3ViTVVwLU91NXN3a2lwOW4xMXNUSHBtMGhwM2YzN1lLMVNaQ0lRU1BrZ3hiWF9xalBVOVdpYzFHUVEwWS1iTGNUQ0gxMTRwcUFIekdXUnNqVzNHb3JjS3FwcldLNTRJcA?oc=5",
+      "date": "2026-12-30T21:05+00:00"
+     }
+    ],
+    "date": "2026-12-30T21:17+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 339.98,
+   "devise": "USD",
+   "variation": -1.0,
+   "seance": "2026-12-30",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple accepte une hausse de 30 % du prix de la mémoire vive mobile fournie par Samsung, ce qui pèse sur ses coûts.",
+    "points": [
+     "Hausse de 30 % du prix de la RAM mobile",
+     "Fournisseur : Samsung",
+     "Pression possible sur les marges"
+    ],
+    "note": 35,
+    "libelle": "Négatif",
+    "pourquoi": "Des composants plus chers réduisent les marges d'Apple, sans décision de rupture ni impact chiffré immédiat connu.",
+    "sources": [
+     {
+      "titre": "Apple accepte une hausse de 30 pour cent du prix de la mémoire vive mobile de Samsung",
+      "source": "Business AM",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV2VIa29qWVVxOWhvcEl3U0lKZ1dnOEZwREZFNWJzVzhPZ3ZuWm9kNldSTk51UHQyak0xOTZBSmRXalFMZmtZSWlnTkllcUNOc1hIMGdOT3hVRHowRzZXZkVjVDYzVzhrTk9UcmlwSHF0SXJqeC1NMFprU3l2NU1ucjNPRDMzbndHcDVPWUpBYlVFYXZQanc5YnBOVDZvQVJZTTViZl82QVd3V2ZneE9fTw?oc=5",
+      "date": "2026-12-30T21:14+00:00"
+     }
+    ],
+    "date": "2026-12-30T21:14+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 49.08,
+   "devise": "EUR",
+   "variation": 0.37,
+   "seance": "2026-12-30",
+   "nb_titres": 14
+  },
+  "BNP.PA": {
+   "prix": 97.03,
+   "devise": "EUR",
+   "variation": 0.59,
+   "seance": "2026-12-30",
+   "nb_titres": 15
+  },
+  "EN.PA": {
+   "prix": 48.28,
+   "devise": "EUR",
+   "variation": 0.04,
+   "seance": "2026-12-30",
+   "nb_titres": 13,
+   "actu": {
+    "resume": "Bouygues rachète M6, La Poste Mobile et Equans, selon une analyse des Echos sur sa stratégie d'acquisitions",
+    "points": [
+     "Acquisitions visées : M6, La Poste Mobile, Equans",
+     "Les Echos explique la logique de ces rachats"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Des acquisitions dans les médias, la téléphonie et les services techniques peuvent renforcer le groupe, mais le titre ne donne ni prix ni calendrier, donc l'effet reste modéré.",
+    "sources": [
+     {
+      "titre": "M6, La Poste Mobile, Equans : pourquoi Bouygues rachète tout",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT050aXhfNW92Nzd0cG9jTGxqT3dULTRpMExaaG0yM3RRSHI0cVIwdXJaTXBVeHpwdVlwSlZ6S0JvUjRwNDM3cmExbl9wR1pnQWJrQUg0NzZRWHBid2tHV0dJQ3QyUzJIQklZaFZPdVFvblJXZ1M3enphV2hjUE1ucTBZZXdaYWRoSWxxUm1GeHNnRUNfbXRuaGxVN05yci1qNl9xVDc5S0JrTUE?oc=5",
+      "date": "2026-12-30T17:28+00:00"
+     }
+    ],
+    "date": "2026-12-30T17:28+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 393.69,
+   "devise": "USD",
+   "variation": -1.08,
+   "seance": "2026-12-30",
+   "nb_titres": 15
+  },
+  "KO": {
+   "prix": 94.11,
+   "devise": "USD",
+   "variation": -0.62,
+   "seance": "2026-12-30",
+   "nb_titres": 7
+  },
+  "BN.PA": {
+   "prix": 66.44,
+   "devise": "EUR",
+   "variation": -1.07,
+   "seance": "2026-12-30",
+   "nb_titres": 9
+  },
+  "HIVE": {
+   "prix": 1.47,
+   "devise": "USD",
+   "variation": -6.96,
+   "seance": "2026-12-30",
+   "nb_titres": 10
+  },
+  "MC.PA": {
+   "prix": 370.75,
+   "devise": "EUR",
+   "variation": -1.26,
+   "seance": "2026-12-30",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Accord avec Nicolas Puech, héritier d'Hermès, qui mettait fin à un litige sur 14 milliards d'euros d'actions",
+    "points": [
+     "Litige sur des actions Hermès réclamé à 14 milliards d'euros",
+     "Fin de toutes les procédures judiciaires entre les parties",
+     "Montant de l'accord non précisé dans les titres"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "La levée d'une incertitude judiciaire majeure est plutôt favorable ; l'impact financier de l'accord n'est pas précisé dans les titres.",
+    "sources": [
+     {
+      "titre": "LVMH et Nicolas Puech mettent fin à leurs procédures judiciaires",
+      "source": "www.prudencia.media",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1VNWU1LZE1KZzVJZEZrb09YdXljRFZGQjNtVENYaTlNYVVBMUQzODlTeFBubXlZRGk4amV4UFUwRVFQTmFCOFRRdmJ4cGNGcnlVc0pRSU9wSmJFYzdyam15ZTNYTEk0MEFKWjhTQ3duU2NEOWxwbi1pT2s3ZERDN1p4T0prX1hhS1RXYUd3aVlpMG1qTXhTTVg2THlRZW94aW9aMHVNNk1WbXlXRW9z?oc=5",
+      "date": "2026-12-31T00:40+00:00"
+     },
+     {
+      "titre": "Affaire des actions Hermès : LVMH annonce la fin des procédures judiciaires avec l'héritier Nicolas Puech",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd3hoajc4Vzh5NkJzUUNPLWNvZXpESDh1ellVUklXTFR5T0IwRVZleWNaQkxfNWxNYVpWdkZNVkVGSlBrQVFBZzlRdjRzdk4ydC1LLVl0NUg3WV9kaXRsdmtEYnlhaWtETHRKdzZOOHZWUmVPVUZqd1RCRmRPaElPakJCTGgtRnBZUkFMeWNES21aWXZldVhvRDl0TVZGOHhVZHVyT25KS1hIT19QbjBOc3luUWFrWFBZUDdyRkN0dndKeU8zalJfRlZWY2dHYURwd1ZmM2IzcjdEUWhvaG16N3VudThaVzVNcDJOMGdpZkJ5UXNfWUE?oc=5",
+      "date": "2026-12-30T20:21+00:00"
+     },
+     {
+      "titre": "L'héritier d'Hermès s'estimait dépossédé de 14 milliards d'euros d'actions: LVMH et Nicolas Puech ont conclu un accord mettant fin à leur litige",
+      "source": "BFM",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOZ0R3ajh3OFRUWnpHbzg5Z1ljd0t2dXhMZXN6bWFPXzlYaHZqZ01DemF3OWlNZG0wVmZBQVhYOG9aVy1kNlcxR2hoR3ZFSHdTdWdzTEJ4bGU3WG1qU3ljNnNESTA1aVp1U3lnSW9UdjAtandJS2xQM1FlbnNQZjU3aHpMZ2Qxb1hHeGEwY3VMRlZaQUVMTTFBVE11T1dmV3E3cmZEejR3YWVOaFdxQjZ4bnpodTFzMXpWNE1JQU5UYVljV1VDc2xkOFBZSzlVUmZJWkpwYktObXltemEyRUtzZ3lFaTk1OGFtZEpsNk9Da2R1TDczbjh5V3FQanBGWUtmUXJmZ3VXeVlHTG0zVDZCSUl3NFdYOXRTcjlacDZfQWM1dmppRmQ5Q2N2SU5IcGhR?oc=5",
+      "date": "2026-12-30T19:50+00:00"
+     }
+    ],
+    "date": "2026-12-31T00:40+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 136.67,
+   "devise": "USD",
+   "variation": -2.46,
+   "seance": "2026-12-30",
+   "nb_titres": 15
+  },
+  "ORA.PA": {
+   "prix": 17.27,
+   "devise": "EUR",
+   "variation": 0.38,
+   "seance": "2026-12-30",
+   "nb_titres": 2
+  },
+  "SAN.PA": {
+   "prix": 100.56,
+   "devise": "EUR",
+   "variation": -0.12,
+   "seance": "2026-12-30",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "Le groupe de pirates Red John revendique une cyberattaque portant sur près de 440 000 données.",
+    "points": [
+     "Cyberattaque revendiquée par Red John",
+     "Environ 440 000 données revendiquées",
+     "Vérifications des entreprises clientes au 30 décembre"
+    ],
+    "note": 35,
+    "libelle": "Négatif",
+    "pourquoi": "Une fuite de données revendiquée fait peser un risque réputationnel et réglementaire sur le groupe, mais l'ampleur financière reste inconnue à ce stade.",
+    "sources": [
+     {
+      "titre": "Sanofi dans le viseur des pirates : près de 440 000 données revendiquées",
+      "source": "FrenchBreaches",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWswLUpFOGJlcmU5SGV0cXVtYy1nZUpod1RZWXZ4ODdNZ2JMU2N6NDhjMFlGYUIwQ1UwZEljdW5saGFVM3ZFeTZEUlBRbEg5Z0FhT0hZOXZKNFBCNUYwU0VibkR1VlpvNWJ4cXMtWkg4a1hyMDBXc1NTbVY3S0E3S2FRQ3NzNG9UQjhGbWxFb2JHeHNVSHRfVXlrTE1lWV9ubmF4eF9YbEpzWUU?oc=5",
+      "date": "2026-12-30T10:51+00:00"
+     },
+     {
+      "titre": "Sanofi : cyberattaque revendiquée par Red John, vérifications des entreprises clientes au 30 décembre 2026",
+      "source": "dpo partage",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNGZSTnFqOHoyUDF1SkFhWEg4R3FZQmp0b0FlZlB6R0lnUFFtcW15ZjNtNUc1NmJ4YmM2aFl3S3pyXzlOWmtwVjBJenEzbmhscF9LZTlKRkxlTkVGeXd4YnFsdWYxVW5fYjh5U05FZmtPakxoRVZEVS0xLUwweVl5ZkdaVWZNTGx6dTN2b0xEVjVLRVNh?oc=5",
+      "date": "2026-12-30T09:01+00:00"
+     }
+    ],
+    "date": "2026-12-30T10:51+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 237.55,
+   "devise": "EUR",
+   "variation": 0.25,
+   "seance": "2026-12-30",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 80.69,
+   "devise": "EUR",
+   "variation": 1.29,
+   "seance": "2026-12-30",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "TotalEnergies met en service 327 MW d'énergies renouvelables sur trois sites à Oman, pour l'industrie pétrolière.",
+    "points": [
+     "327 MW renouvelables en service",
+     "Trois sites à Oman",
+     "Projets destinés à l'industrie pétrolière"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "La mise en service de capacités renouvelables renforce la croissance verte du groupe, avec un effet financier probablement modeste à court terme.",
+    "sources": [
+     {
+      "titre": "Oman inaugure trois projets d'énergies renouvelables d'une capacité cumulée de 327 MW",
+      "source": "TotalEnergies.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRm1XdGZBNWFBNDlNQzFQYk9XMHhzQmoyYUxVNkJ6bFFKV1haeTFPWWp6VGtIZ3dueDlZUHowMHdKMnFtMVktX1UzRy1rdVl3S01MdFRzcEZZVjZkdFkxeUUyOUhBYWZMNDdfbkllaVA5eWVYbnZCcmZsRThLdkdKanNMUkhKRHV5ckNhUlVxVmlqd21MU19vNEVpVk56dUZLb3h2RzVMcU11eDg1UWJ3bFE0NXllb0xaelo4OVV6NVMtWm5yd1NR?oc=5",
+      "date": "2026-12-30T13:25+00:00"
+     },
+     {
+      "titre": "TotalEnergies met en service 327 MW verts à Oman",
+      "source": "Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM05Ka1VTM3h4bHdoazFYNEFDdC1qWnFjdnBvR05JNlFwNGs2RTlSMy1xU1BuUENuc2h3ek5uSzJMWlhVSzE2NjhZRHFMWmtfQ1ZseWk2NHY5bEVETWxJZjk4UEdXaTNLcnlyN0pZOF9nSV8wOGRaS1hNTHB4QnBqU0g0Z1Y4RFFIalZzMFpKUFJQR1hvZHc?oc=5",
+      "date": "2026-12-30T22:52+00:00"
+     },
+     {
+      "titre": "TotalEnergies : mise en service de trois sites d'énergies renouvelables à Oman...",
+      "source": "Fortuneo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZ1VjNNS2lmQTZPQzRMazZWajNhandqQzdmT0RTN25VSnNFSFFOcm5renJlcUM5QXdsV0ZkcXdaaHE1anFaQ3ZPVTVlSmRvSURIN0JndEtjWHFDQm5PZXQ2Zk5rWmRnb0o0Q2E5S3VkZUZUa0ktZGFPTnZfdzFEMkF1VkN0NHBhcmZsTkExd1BET2FlbC1IOHR2WWxwU1VqN0RtR3FLeUtfSnVTVnZLbUhWZWMwMGg2d1hkbnp1WdIBxAFBVV95cUxOdG1fOFl1d3hTeWJTNnpyd0x2VkswNWJGNEhXUEo2UURpQnE2UVpBc01GSmFvcU1LUjFtUkViRG56STh3Y0Jmb056VW1xNFZzX3VEemxraUpqN2F1c2VtMlNKY3JlQVVvdEl6N0RGT0YwUUFPeW10THNrY2hMa2Q2cmNxQTdGMDNWZk1GdFBXMk1NRThaV1ZLV0ZPQWNPOXNDZVRPeDFMYlh0RkR4aE45TFhyUzFrUFotYUI3TEFTcUh0YzZZ?oc=5",
+      "date": "2026-12-30T12:49+00:00"
+     }
+    ],
+    "date": "2026-12-30T22:52+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 116.55,
+   "devise": "EUR",
+   "variation": -0.04,
+   "seance": "2026-12-30",
+   "nb_titres": 14,
+   "actu": {
+    "resume": "Vinci lance une augmentation de capital réservée aux salariés français, dans le cadre de son plan d'épargne.",
+    "points": [
+     "Émission d'actions nouvelles réservée aux salariés en France",
+     "Opération d'actionnariat salarié, non publiée auparavant"
+    ],
+    "note": 50,
+    "libelle": "Neutre",
+    "pourquoi": "Opération d'actionnariat salarié courante, à effet faible sur le cours ; elle entraîne une légère dilution.",
+    "sources": [
+     {
+      "titre": "Vinci lance une augmentation de capital réservée aux salariés du Groupe en France",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV0pObWlQRl9XT2tTRkY5QmVoNEhIVXI3cEJGMjZ0YldhbXNMMDlqQWo4X3BZZ0YtaGtzZ1VEQkxtdnpGTUpPcmRCc1ZfZ2pCZ1FSenFDRXpJY3p2b3A5dEM3MDFrWkFpZTNnLXdfXzF4SXdGV0xZWi1HXzV0QmJrT2E0eVF4Qk1DWVZlZm9SaXdjby04WFd2OFp0MFdIelFfTm1BTWw4MEk5djV6NHlqRzU2MlNFNjBIWTdXcW53X3R4S2pnY0VTWTBXdFNBTEZ1SV9Id3pTbjQ?oc=5",
+      "date": "2026-12-31T05:02+00:00"
+     },
+     {
+      "titre": "Vinci ouvre à nouveau son capital à ses salariés en France",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQWtEUVoxZUNudUFFdm1oYlFoTXZZS1VIQ2VvMExkc2pPRzQ3ZzZwYUZ0R0RiYnJiVm9pNV9rOEkyZVFNNVJXRzdCdVJuOGlxOEhwYVNINXI2d2RkOGd6UXFVc1JvXzVqZC1JWTVGdk5WY2xCdGIyemhYemE3eHR1LUoybnpKZXpaVUVxMVBaM2F6LXRieUpvZnQ1OV9qd0FwRldXOF9YNmZIZF9JMFBMRUJVSnpmemdOU2VURUNrbTRaZ3o5dEJSSEw5ZmxfQ3MtNUo4OTZMTnFrd1h1a2Vvek9Tb1MyR0V0b0pSeEZZUGlSai1ZTTRoeDlySUgzMGQwa0k0M3NhNUozZ3M?oc=5",
+      "date": "2026-12-30T16:58+00:00"
+     },
+     {
+      "titre": "Emission d’actions nouvelles de VINCI réservée aux salariés du Groupe en France dans le cadre de son plan d’épargne",
+      "source": "Yahoo Finance France",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXhsdXhxYlVSb1V1b1Rsb2JkVE5zZzN4SG9JOWtlLWh2N1h6dWVXQ2ItOE1ZclpoSzlXdFctSV9KMGlYYzBVVk5YWUxqUE4tcDU3Z1Z6ZzE2dXBnbGtQYXdqOWROV3k5Tk1YSzU1UjEycEJSYkJIaHk0anV1UkxxbTBVM05ocVZCOWlBdnZteFdxVVE?oc=5",
+      "date": "2026-12-30T16:45+00:00"
+     }
+    ],
+    "date": "2026-12-31T05:02+00:00"
+   }
+  },
+  "V": {
+   "prix": 443.11,
+   "devise": "USD",
+   "variation": -0.85,
+   "seance": "2026-12-30",
+   "nb_titres": 1
+  }
+ }
+}
