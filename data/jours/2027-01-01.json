@@ -1,0 +1,328 @@
+{
+ "jour": "2027-01-01",
+ "genere_le": "2027-01-01T05:58+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-30T14:00+00:00",
+  "fin": "2027-01-01T05:58+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 185.84,
+   "devise": "EUR",
+   "variation": -0.09,
+   "seance": "2026-12-31",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 209.45,
+   "devise": "EUR",
+   "variation": 0.24,
+   "seance": "2026-12-31",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Airbus a bouclé la première tranche de son rachat d'actions, avec 600 millions d'euros dépensés.",
+    "points": [
+     "600 M€ de rachats d'actions exécutés",
+     "Plus de 850 livraisons prévues en 2026",
+     "Icelandair ajoute quatre A321XLR à sa commande"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Un rachat d'actions concret soutient le cours, et la prévision de plus de 850 livraisons reste solide malgré les problèmes de production.",
+    "sources": [
+     {
+      "titre": "Airbus : première tranche de rachat d’actions bouclée, 600 millions d’euros dépensés",
+      "source": "Revue économique de France",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUV9FekVpNDFPTUlWdHNyUVJVazhfZWY1ZXFhd09EM3NSRkloYTFxMERZTC13WHVhN0tqckp6U1V5azVSXy1zTFc4RVJtUGRvVDBPUDJ5dWkwdVRRVWViaERyWFpubnMxX1I4OTJCUE41V0JoNjlubXNHSzM5YVJPY2lIVF9MbGJq?oc=5",
+      "date": "2026-12-31T16:55+00:00"
+     },
+     {
+      "titre": "Airbus prévoit de livrer plus de 850 avions en 2026, malgré des problèmes de production",
+      "source": "Business AM",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGd2THcwMXhGVWx2d2tzSzBNeUVUd2RTTHBjV0llTmEwVG5hM0kybDA0Vm1pZXl0ZmxVOUJfOW9URUxLUENNS3l3V29TaTN1dWdRVHFPd2FxcjRlUmMyV0poQ1JmenkzUk0yY3NuTmFjTVBkSVgyZ1dtQkI1ZEFQWEJIU3Z4Wnc0R0piY2VUTUNrOHNKX2RjZDVwOGZQN1dPTzR3MzBySkNLM3VKZDRxMzlR?oc=5",
+      "date": "2026-12-31T13:33+00:00"
+     },
+     {
+      "titre": "Icelandair ajoute quatre Airbus A321XLR à sa commande",
+      "source": "AeroMorning.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDVGbHJKb1A2eS1QaXZKejRseGtrbVpBSW9Sb1lyNlZQeWp1Y1E3ZGc5WWZ6cmkwOEVQTm5SdzFRVGxQd0RnWXpsUlNhQnRxVXdkWW4ySXV6dDhHbWdQOEdMWl8zdV9jbUJDdkJtZEMxaUpjN184LU5oV1dLNDFpTi1PMTlsX2JEYTVYWW92MnJMNWZaTEJJWlBVT3h5Qjlza3VuUVR3?oc=5",
+      "date": "2026-12-31T17:39+00:00"
+     }
+    ],
+    "date": "2026-12-31T17:39+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 337.33,
+   "devise": "USD",
+   "variation": -0.78,
+   "seance": "2026-12-31",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple s'oppose à la demande de délai supplémentaire d'OpenAI dans leur litige sur les secrets commerciaux.",
+    "points": [
+     "Apple conteste le délai demandé par OpenAI",
+     "Conflit judiciaire sur secrets commerciaux et documents confidentiels",
+     "Étape procédurale, sans impact financier chiffré"
+    ],
+    "note": 47,
+    "libelle": "Neutre",
+    "pourquoi": "Étape procédurale d'un litige en cours, sans montant ni décision finale ; effet faible sur le cours.",
+    "sources": [
+     {
+      "titre": "Apple conteste le délai supplémentaire demandé par OpenAI",
+      "source": "Brief IA",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTU1QdF9hbC00ZW9vc1dvWXJvU1lPMzRhR3BnQjFfMVV0Z2pkcG9wT1R4WFVMclBwOW1meEtMeUN0VE11aVRycjFxWldJTVNvSXFBVkc0amNoSFZWYjd6Mk5zeHlnaU1oUmNhRXA4amhSQnpZRWlzMTNLX1ZSakx4OGg3SXdBV2ZWRUs0eGpBMFZHZw?oc=5",
+      "date": "2026-12-31T21:06+00:00"
+     },
+     {
+      "titre": "Apple contre OpenAI : le conflit judiciaire sur les secrets commerciaux et les documents confidentiels s'intensifie",
+      "source": "KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkh2WmdZYWlMV3hmWW9hVWJkRXliT0FodXpSVk90d1UxTGFJYy1UUkk5ODdPNTBQM0lSWjhrTWlUYTZLa05mbFBRTU90bmtmS3RXQ3V1MU5LeFhWZ25IRXZHaEtiZ0RPbmZDbHh6enF2bDlMbDNNNmNIMkdtTUFseHFaYjdDa2dFWFAwY09xVm1lSEZzZlZyYk1FQUlWemJ1NDJyMVl2djhtZUhqNTd0aWViYkpYZDR5SWJ5cG5Fdw?oc=5",
+      "date": "2027-01-01T02:12+00:00"
+     }
+    ],
+    "date": "2027-01-01T02:12+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 49.02,
+   "devise": "EUR",
+   "variation": 0.12,
+   "seance": "2026-12-31",
+   "nb_titres": 4
+  },
+  "BNP.PA": {
+   "prix": 96.64,
+   "devise": "EUR",
+   "variation": -0.29,
+   "seance": "2026-12-31",
+   "nb_titres": 15
+  },
+  "EN.PA": {
+   "prix": 47.85,
+   "devise": "EUR",
+   "variation": -0.73,
+   "seance": "2026-12-31",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Orange, SFR, Bouygues et Free devront couvrir 54 913 km de routes d'ici fin 2027.",
+    "points": [
+     "Obligation de couverture mobile des routes pour les 4 opérateurs",
+     "Échéance fixée à fin 2027"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Obligation réglementaire qui touche Bouygues Telecom avec les trois autres opérateurs, mais coût et impact financier probablement limités.",
+    "sources": [
+     {
+      "titre": "Réseau mobile : Orange, SFR, Bouygues et Free doivent couvrir 54 913 km de routes d'ici fin 2027",
+      "source": "Selectra",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1QtN05yeXJvWTdKT2hZOFN3LWFtcEFTVUhRWGx0MXJGaFp4a0t1U1cwbHU1eVl2MDRmNWozd3paNU1QUVl3TVRxRXVJbVFrLXRXZE9WZ0VCZnpIX3BTMkR4TVFId1F5LUV0MjNBSmVuUVEzNFNhalB3dmUycUhZTUhVekpmOThCUWVURjVEN0pCWUE1?oc=5",
+      "date": "2026-12-31T18:49+00:00"
+     }
+    ],
+    "date": "2026-12-31T18:49+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 386.85,
+   "devise": "USD",
+   "variation": -1.74,
+   "seance": "2026-12-31",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Licenciements de 301 postes visés chez Broadcom et Vanta, selon la presse, sans précision sur la répartition.",
+    "points": [
+     "301 postes visés au total",
+     "Périmètre exact non précisé"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Des suppressions de postes peuvent signaler une restructuration, mais l'ampleur est faible pour un groupe de cette taille et le périmètre reste flou.",
+    "sources": [
+     {
+      "titre": "Licenciements Vanta et Broadcom : 301 postes visés",
+      "source": "NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtjdGU1MEhzUTJlMnI0Tm56ZUs1STNQYlhNOWlld2c3ZUdGUE5MRktlQ2kyczY4QzVaYnJrVjd0QTVVbE95alFUU3UySkRxSFNRRG1EaTdKWEdGX2xHN3BtNU9Qc0VvQ2twelU4d2owblpKRXNUd0Z6d2s4NmlxZ2U4YzZOc3pSdjVicFhUTFM0YnZEc0JJ?oc=5",
+      "date": "2026-12-31T21:23+00:00"
+     }
+    ],
+    "date": "2026-12-31T21:23+00:00"
+   }
+  },
+  "KO": {
+   "prix": 93.24,
+   "devise": "USD",
+   "variation": -0.92,
+   "seance": "2026-12-31",
+   "nb_titres": 13
+  },
+  "BN.PA": {
+   "prix": 66.26,
+   "devise": "EUR",
+   "variation": 0.09,
+   "seance": "2026-12-31",
+   "nb_titres": 5
+  },
+  "HIVE": {
+   "prix": 1.41,
+   "devise": "USD",
+   "variation": -4.08,
+   "seance": "2026-12-31",
+   "nb_titres": 9
+  },
+  "MC.PA": {
+   "prix": 367.45,
+   "devise": "EUR",
+   "variation": -1.3,
+   "seance": "2026-12-31",
+   "nb_titres": 15
+  },
+  "NVDA": {
+   "prix": 134.85,
+   "devise": "USD",
+   "variation": -1.33,
+   "seance": "2026-12-31",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Nvidia suspend ses livraisons de puces d'IA vers la Chine, selon Reuters.",
+    "points": [
+     "Suspension des livraisons de puces d'IA vers la Chine",
+     "Suite logique des restrictions américaines sur les puces destinées à la Chine"
+    ],
+    "note": 30,
+    "libelle": "Négatif",
+    "pourquoi": "La suspension prive Nvidia d'un marché chinois important pour ses puces d'IA, ce qui pèse sur ses revenus futurs. L'effet reste néanmoins limité à une partie de son activité.",
+    "sources": [
+     {
+      "titre": "Nvidia suspend ses livraisons de puces d'IA vers la Chine (Reuters)",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVTVET2UxZlIwaEcyV19uMFIycHpMZ1BQVzFKZzc3ZEtRQThpLUlSNTY4ZHoyQlRSUVZwZXpiWGNSWFk3QVExUkVMREJWRmNHcXJRbEVQeWRuWmJLWE1ZZThjUGhQS0hDNW9mNVNkamk1RjM4VzMybTBtN3NzbDhQLUdDeUU3UEVDTlRmMV9XRm9FTWlJSXRleVRUWi0zU0N5TnBGenZEX0JWbmY2TlQ1am1OZ3FXZkJFQVY2QnY4UU4yU3pjcVdCMHFyWHplaTJMTEpuT2xuWTdaZlhfTTVwQUphQ2RQR3BFdzBCX2JuVUNYY0Nwbzk1eXY1MzlIYmhVZXkyT2M4eHcyWlN2LWhoZmVGYzc?oc=5",
+      "date": "2026-12-31T22:36+00:00"
+     }
+    ],
+    "date": "2026-12-31T22:36+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 17.29,
+   "devise": "EUR",
+   "variation": 0.32,
+   "seance": "2026-12-31",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "La 5G couvre désormais 95,2 % de la population, avec 139 communes nouvelles en Vendée et la 2G fermée",
+    "points": [
+     "Couverture 5G à 95,2 % de la population",
+     "5G déployée dans 139 communes de Vendée",
+     "Extinction définitive de la 2G en Vendée"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Annonce opérationnelle positive sur le réseau, mais régionale et sans impact financier chiffré, donc effet faible.",
+    "sources": [
+     {
+      "titre": "En Vendée, Orange déploie la 5G dans 139 communes et annonce couvrir désormais 95,2 % de la population",
+      "source": "Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMTFIYjJUVzI5TGE4eUFTMjNsMk9DQnhTS0NiaU9BQ2oxb2V4cUNqa3lFSWZFcE90dTBiQUZXQmM4OWotcFoyUFBoZ3haeFFyXzVORjRmOTdQX2NMYnBRNXdNMGJyMWhjYlNhSnUwTl84SkNaYzFtN29EbHJHdC1oV2JmQldCMGN1dzBZU05XaW80cDV3RzdwOHJsLXRrQVZKeVRtTHVtcEQ3VlpIcjl2Yk9jbnpmQi05TklyM3d6M09LNkRVNFBlaVlBSDlsZGhxNFpMdkxwN25vWTRLQTJSSWZLbWJ6SEFqY2ptbmVQOXFpeXJ5NURYOHNHeDg?oc=5",
+      "date": "2026-12-31T10:59+00:00"
+     },
+     {
+      "titre": "« On capitalise sur le réseau 5G », annonce Orange : la 2G définitivement fermée en Vendée, la 5G gagne toujours plus de terrain",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNc3NFY3QtV2FNUVRCNTItQ3JmSzBoVWdaN2hPNDZZX3YwX1hnVDRtSXAtRGlLTWJza1ZaT3laWGxsaU5zbDNoRlRvUXZCSF9BckJTaTBsVTdnVFNSMG56VVBNekNGZ1FsS05EQkVYYVM3SEY3Y19lOFdyWEloaDFneWFkclV1NTFkWXQ0Z3Z1X1ZpTTFMblBucFN1UExMbGh2bi1XNFNKNlZmaDhhQkFMOHB1ZmZZT3ZHdzEwbXVTRFA3b001X2dOa19feHVucWc1d2xza3JPYzE5a2UwdnhsSGp0TXZEZERqTVlRNE0wT2RiT0hzczdCTHdtUi1nNklnbzVmeGFOVmJEcHFBRFk4bVVjYnBuRGVaR25OMnlxeXNsWm1w?oc=5",
+      "date": "2026-12-31T07:05+00:00"
+     }
+    ],
+    "date": "2026-12-31T10:59+00:00"
+   }
+  },
+  "SAN.PA": {
+   "prix": 100.78,
+   "devise": "EUR",
+   "variation": 0.28,
+   "seance": "2026-12-31",
+   "nb_titres": 7
+  },
+  "SU.PA": {
+   "prix": 237.75,
+   "devise": "EUR",
+   "variation": -0.31,
+   "seance": "2026-12-31",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 80.45,
+   "devise": "EUR",
+   "variation": -0.05,
+   "seance": "2026-12-31",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Les projets éoliens en mer de TotalEnergies et BP en Allemagne sont menacés de retards ou d'annulation.",
+    "points": [
+     "Projets éoliens en mer en Allemagne menacés",
+     "Retards et annulations possibles en Europe"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Le risque de retards ou d'annulation pèse sur les projets renouvelables, mais l'impact reste limité face à l'activité pétrolière et gazière.",
+    "sources": [
+     {
+      "titre": "Les projets de BP et TotalEnergies en Allemagne menacés d'annulation",
+      "source": "IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemNlc0hNSEFNajVWOExGMTNaeUhxY2c4RDJZb1YwSGFGWWZwdW1qTTJPUVlUVXE5VjdTbzBVNzJLTWdzSVNfTmdyOFV5Zm5OVWxLSC10QnhzMWZXRllIbG9HZks3dmJvQ2FTRFJybTFURld6aEpKQUF3UUpXZVNFY1UtYi15VFlGclBXT3dXNGRUQWw0Tm9jNGxqbGlsX2VnZHhRaGs4TDlkNFBVSWdUUnZtRWxBNUU?oc=5",
+      "date": "2026-12-31T16:00+00:00"
+     },
+     {
+      "titre": "Les projets éoliens en mer de BP et TotalEnergies en Europe menacés par des retards et des annulations",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVzNPT2ZYM2p3d0NHR1VXNi1CVWhSY3VBcG85UHJVM2ltaTZCc2JSUUozWlkzZkUyUEhkX3BjSnpiV2dNTDZMTTctakZoNTAwZHdsenM1Vm5UalRIQ0xBNlVIUG9xMUJIVEdjZnk0LXVUdVRjWGdVRVhBMDlsN3kyWEFRM1lOWWNrbjVzWnZrb1lqcWtDSExkZDJ5bmYzMGZYUVZIZlZEMkNFTTBVWUJOeEVNWE5PUUdXVklIVWluVTg0NUQ4NS1QY05wMy0xc1NPOHJucjFmRGdPeWo5QzR1eVNuM29PVVMwN1dISmlqeFI2UQ?oc=5",
+      "date": "2026-12-31T10:20+00:00"
+     },
+     {
+      "titre": "Les marchés actions européens évoluent en ordre dispersé jeudi, dans un contexte de hausse des cours du pétrole ; les projets éoliens de BP et TotalEnergies accusent des retards",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObEtPWnRiSFVxRmEwb2drc1VKdEhpQVVjVHBkX3d2S255YklKMnJWejJSVW9xS0kzSFpQN2FEaFRJUGIzNFo5QThVVG5aRXpNNTAxNTllWHVMMG4weVZzUENaSk93czFnMU5MbjRlR0FyNXhhM1VCakxfLThISUM5Yy1HcFp5dmdYNlhZYUtiZmZ1SXkzeXFaOF9EaUQ0N0dDdzBDQVNCeEc3TXBjNm5QUXkwSy04Z1BvMUxkTE15MlNvQnZ3NUZkZmFxcXRaVVJFdmpYVnlIZGp0bW5uSVRBZkhWOUlWVklldFRJMkIxU1k?oc=5",
+      "date": "2026-12-31T15:01+00:00"
+     }
+    ],
+    "date": "2026-12-31T16:00+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 115.3,
+   "devise": "EUR",
+   "variation": -0.73,
+   "seance": "2026-12-31",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Le Conseil constitutionnel valide la taxe sur les concessionnaires d'autoroutes ; bras de fer avec l'État",
+    "points": [
+     "Taxe sur les concessionnaires d'autoroutes validée",
+     "Bras de fer avec l'État qui continue"
+    ],
+    "note": 35,
+    "libelle": "Négatif",
+    "pourquoi": "La taxe pèse sur les sociétés d'autoroutes, dont Vinci Autoroutes, et le conflit avec l'État reste ouvert. Les titres ne chiffrent pas l'impact.",
+    "sources": [
+     {
+      "titre": "La taxe sur les concessionnaires d'autoroute validée par le Conseil constitutionnel, mais le bras de fer continue avec l'Etat",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxONl9kZmgzNzJjYkxWeHlzcTZQNEFWaTV0U1NHdHJ5dzZseDNWMlpYelB2dEtYaEpwelFuVENpQk9kdWN5cmFBU1RZY3BuX043ay1DQlRjYVZRdlprbmlEaTl6N21YOWdycHZsakVFdGE1UHNQejZER254eE4wM1l5bVZlaXFQdkhObTVNemRfWGlkbnZyOGppUl9uUlVpNlJqamJiSHRWTzVualN6d0EyRDJJaUFtV3E5eUJFVm5JMVRaZGdJeXEyR1FJQmJJUEdxQXE3c1htT1pjcjNaNDVwbHlwVkZQS1hMeHF5WDJTckFZMUlkVHZVODU3RFhQN3VQVFdZY1hWcFdLeEkwWmV1UFltalRtcmZPRzg3NQ?oc=5",
+      "date": "2026-12-31T13:43+00:00"
+     }
+    ],
+    "date": "2026-12-31T13:43+00:00"
+   }
+  },
+  "V": {
+   "prix": 434.24,
+   "devise": "USD",
+   "variation": -2.0,
+   "seance": "2026-12-31",
+   "nb_titres": 3
+  }
+ }
+}
