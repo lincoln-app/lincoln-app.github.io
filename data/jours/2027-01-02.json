@@ -1,0 +1,301 @@
+{
+ "jour": "2027-01-02",
+ "genere_le": "2027-01-02T05:58+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-31T14:00+00:00",
+  "fin": "2027-01-02T05:58+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 185.84,
+   "devise": "EUR",
+   "variation": -0.32,
+   "seance": "2026-12-31",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 209.45,
+   "devise": "EUR",
+   "variation": -0.05,
+   "seance": "2026-12-31",
+   "nb_titres": 15
+  },
+  "AAPL": {
+   "prix": 337.33,
+   "devise": "USD",
+   "variation": -0.78,
+   "seance": "2026-12-31",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "iOS 27 ajoute le suivi de tapis de course via GymKit sur iPhone et AirPods Pro 3.",
+    "points": [
+     "Suivi de tapis de course via GymKit",
+     "Compatible iPhone et AirPods Pro 3"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouveauté produit mineure, sans effet chiffré annoncé sur les ventes ou les résultats d'Apple.",
+    "sources": [
+     {
+      "titre": "iOS 27 apporte le suivi de tapis de course GymKit à l'iPhone et aux AirPods Pro 3",
+      "source": "news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTlpVHM3a0tVUGdjM0NzNkpsQVo4ejhRSkUwTkJaTmxrZkNPSDNIc2poeHhVWWpsRlEtOHFQNk9RMmtnQkRyR0hnUXR2NlFBV3BrVTl1cWVTWmNaajNTNUJWUjB3YV9TM0tsZlBEbUMtdWVrbVhPMHBlYWlQSkx4d0FpcENqelAyamZGU1Z1cEZndEwyY2dialdRNXNCV1BOQkhYNVJHOERXSWYzUGxnT0hQSQ?oc=5",
+      "date": "2027-01-02T05:16+00:00"
+     }
+    ],
+    "date": "2027-01-02T05:16+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 49.02,
+   "devise": "EUR",
+   "variation": -0.12,
+   "seance": "2026-12-31",
+   "nb_titres": 8,
+   "actu": {
+    "resume": "Filiale turque AXA Sigorta visée par une revendication de piratage informatique, vérifications en cours.",
+    "points": [
+     "Revendication de piratage attribuée à Wasp",
+     "Vérifications en cours, non confirmé",
+     "Concerne la branche turque"
+    ],
+    "note": 36,
+    "libelle": "Négatif",
+    "pourquoi": "Incident de cybersécurité sur une filiale, encore non confirmé ; l'effet sur le cours devrait rester limité sauf si des pertes ou sanctions apparaissent.",
+    "sources": [
+     {
+      "titre": "AXA : la branche turque du géant français de l'assurance visée par une revendication de piratage",
+      "source": "FrenchBreaches",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10dDRKZTRNaHJaUjhpVHZYR2xGSE5TeDNNWUdLX0hid3lqbjM2blY5VmhDR3ZFSGRpTmRUWnNaVjI0UlVyU3Ywd2xYV2drSUYwal83RzJzN2xVRmN2QjRGN3U3VnlrNFNpTlZRYVJJWmI3Rk1wNlFCbWRR?oc=5",
+      "date": "2027-01-01T21:57+00:00"
+     },
+     {
+      "titre": "Revendication de Wasp visant AXA Sigorta : vérifications",
+      "source": "dpo partage",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2JQcnZUWmpoNlRPci1feDZDMXU2b1pYTEk4NlBKVms1UlJXRVA0ekJLUVVNSDI5SW51YmRNRXhBRDNXNFFib3VOYTJTcFdza29seTk5d19Nci1PSlFsMGcwRno3N3JjejRnMzF5aEdXTDU4S1d3Mmd6Q0JVamFyMmRpRlczSHFZQW1rMENZZHZZYUxYYm9YVlJScmE?oc=5",
+      "date": "2027-01-01T17:52+00:00"
+     }
+    ],
+    "date": "2027-01-01T21:57+00:00"
+   }
+  },
+  "BNP.PA": {
+   "prix": 96.64,
+   "devise": "EUR",
+   "variation": -0.4,
+   "seance": "2026-12-31",
+   "nb_titres": 10,
+   "actu": {
+    "resume": "BNP Paribas vend sa part dans la banque marocaine BMCI, une cession d'une participation à l'étranger.",
+    "points": [
+     "Cession de la participation dans BMCI (Maroc)",
+     "Montant et acquéreur non précisés dans les titres"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Cession d'une participation dans une filiale marocaine, effet probablement limité pour le groupe, sans montant communiqué dans les titres.",
+    "sources": [
+     {
+      "titre": "BNP Paribas vend sa part dans la banque marocaine BMCI",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQYjcyUnprQUJycWdPcmtvNE5ZSGVkMVJ2M0dQUjRWaUFtYXA5RVZzTlVSRGpJMUxJOFlIcUlPT2dDVDBJNzNMYzVQbmlZaUxReTJCMGNieHNwZlEzeGcwR0xTRmdfelBWY0U5TzdUQ3JiLW5Cb25qdXlRaU9YU21sbUpFcHNpMHFBZkJ1SFlsLUJBckw2cC1valQyVkdZWjZoWC1tbW9CS0w3Q3R2WDFYMF9aVUZSNDR3djhHbVBJcTRLbnFCVjlDbzExUkxIWXI1QndNS0NPSncyMjhrWlBBdTQxWnJkVy1zZmVzYjQxbHNfQzY4UW92c2hWT0VLT1hNbGNQZmN3?oc=5",
+      "date": "2027-01-01T13:25+00:00"
+     }
+    ],
+    "date": "2027-01-01T13:25+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 47.85,
+   "devise": "EUR",
+   "variation": -0.89,
+   "seance": "2026-12-31",
+   "nb_titres": 14
+  },
+  "AVGO": {
+   "prix": 386.85,
+   "devise": "USD",
+   "variation": -1.74,
+   "seance": "2026-12-31",
+   "nb_titres": 8,
+   "actu": {
+    "resume": "Les États-Unis durcissent le blocage des puces avancées vers la Chine, Broadcom étant cité parmi les cibles visées.",
+    "points": [
+     "Renforcement des restrictions d'accès de la Chine aux semi-conducteurs de pointe",
+     "AMD, Broadcom et ASML cités dans la ligne de mire"
+    ],
+    "note": 40,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Un durcissement des contrôles à l'export limite les ventes de puces avancées vers la Chine, ce qui pèse légèrement sur le chiffre d'affaires potentiel de Broadcom, sans impact chiffré annoncé.",
+    "sources": [
+     {
+      "titre": "Les États-Unis renforcent le blocage de l'accès de la Chine aux semi-conducteurs de pointe : AMD, Broadcom et ASML dans la ligne de mire",
+      "source": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoNnZlOUkzS3lpUVZDbUY5UnVPZWVhTzk3Z0RmUWZVc3BEWlZtWF9hRmNLV19EVHlicG9HaF9uelJ0Wm9jQkRfa0M2TEUzQXJfYW1DV0dfYVlaNl9jS3h2Rw?oc=5",
+      "date": "2027-01-02T03:10+00:00"
+     }
+    ],
+    "date": "2027-01-02T03:10+00:00"
+   }
+  },
+  "KO": {
+   "prix": 93.24,
+   "devise": "USD",
+   "variation": -0.92,
+   "seance": "2026-12-31",
+   "nb_titres": 6
+  },
+  "BN.PA": {
+   "prix": 66.26,
+   "devise": "EUR",
+   "variation": -0.27,
+   "seance": "2026-12-31",
+   "nb_titres": 3
+  },
+  "HIVE": {
+   "prix": 1.41,
+   "devise": "USD",
+   "variation": -4.08,
+   "seance": "2026-12-31",
+   "nb_titres": 9
+  },
+  "MC.PA": {
+   "prix": 367.45,
+   "devise": "EUR",
+   "variation": -0.89,
+   "seance": "2026-12-31",
+   "nb_titres": 9,
+   "actu": {
+    "resume": "La Samaritaine, filiale de LVMH, ne recevra pas le remboursement d'impôts de 1,6 M€ qu'elle réclamait.",
+    "points": [
+     "Demande de remboursement d'impôts de 1,6 M€ rejetée",
+     "Impact financier limité au regard du groupe"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Décision juridique fiscale concernant une filiale, au montant très modeste pour un groupe de la taille de LVMH, d'où un effet faible sur le cours.",
+    "sources": [
+     {
+      "titre": "Elle demandait 1,6 million d'euros de remboursement d'impôts : la Samaritaine ne touchera pas un centime",
+      "source": "Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbU1teDRHWXRETXBCckNLYkdIZzBZVFRHUlVVM1RIaEt6M0l0TmdyZ3VnanBpcXBIaGU4SUtTU2hYLUVPRjU5NktfWVZ1QlQxWUFqUkNMdVdjc3k3NU5ZTHZQRUdTeUkwY1pYRUxjNTJneExGR1BULWN5Zm5VenZ5bFkzX2lLMVYtajlQMHFLZkRlV0Zqd0NHUnBVN3BIbmlab2dxTGNkYkpfZkJrcUNRRjBEdVFBU1J0TzRwMVpqa01GNkZ6UnZ1NVg4WXIwWnNzQTJCYXZXTGQ4M0cyNnZrVkFKaXZVN0dUWDRwSXdITlA?oc=5",
+      "date": "2027-01-01T13:00+00:00"
+     }
+    ],
+    "date": "2027-01-01T13:00+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 134.85,
+   "devise": "USD",
+   "variation": -1.33,
+   "seance": "2026-12-31",
+   "nb_titres": 15
+  },
+  "ORA.PA": {
+   "prix": 17.29,
+   "devise": "EUR",
+   "variation": 0.09,
+   "seance": "2026-12-31",
+   "nb_titres": 1
+  },
+  "SAN.PA": {
+   "prix": 100.78,
+   "devise": "EUR",
+   "variation": 0.22,
+   "seance": "2026-12-31",
+   "nb_titres": 3
+  },
+  "SU.PA": {
+   "prix": 237.75,
+   "devise": "EUR",
+   "variation": 0.08,
+   "seance": "2026-12-31",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 80.45,
+   "devise": "EUR",
+   "variation": -0.3,
+   "seance": "2026-12-31",
+   "nb_titres": 10,
+   "actu": {
+    "resume": "TotalEnergies investit 166 M$ de plus dans sa coentreprise d'énergies renouvelables avec le groupe indien Adani.",
+    "points": [
+     "Investissement supplémentaire d'environ 166 M$ (15,5 Md INR)",
+     "Coentreprise avec Adani Green / Adani Renewables en Inde"
+    ],
+    "note": 56,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un apport de capital supplémentaire dans une coentreprise renouvelable en croissance renforce une position stratégique, mais son montant reste modeste au regard de la taille du groupe.",
+    "sources": [
+     {
+      "titre": "TotalEnergies va investir 165,82 millions$ supplémentaires dans sa coentreprise avec Adani Green",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQXzV6VW56a1NKS0dXR0hCWFR3UWV5Mmx4cUxMZ19sclZ2QXowVkRJN3Fhb0JKcFRVaE5hMTlJcW85MEdROUg0aUQ0WF9MZnpzX3lfUVFjZGpFZy0zVXZibFhoc3dVd1hpV25abVhEbS1VSDhBeUlmY05qbmFWNjN5QUNqZENONTNvM2NBcXNWZ0R3RHF2ay14V2lzeEZ1bjFTbHVNakFVei1jOFNqalBqeEsxN1A4VWg2by1hcVBuM1pldG5EejBwMDQ1VlNuRkp5WFkxLV91Vk9mNDJUcFNCOTM5THkzd1pSbndF?oc=5",
+      "date": "2027-01-01T09:04+00:00"
+     },
+     {
+      "titre": "TotalEnergies va investir 15,5 milliards de roupies indiennes supplémentaires dans sa coentreprise avec Adani Renewables",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVlNiUWFqbHpkU3FuenhWckFqT0dvV1k0MDNWLVYyRXFUVkNxZVZQcW4zaXBrZkZyNUpHVjBhRy1DMGtUTFNzdHh5YTk3VjhmR1RkemJvSGRiTGd2YzVXS3dWZ01kUzJxNzNqdE9oR25qSlA4eHowcExub1hiZUkyLWNpMFB2dlhHWTdLaGlaMGJWaV9qOWxVVmNmMUZMRXUzQ0pRNHppUE1VdDhtRDFuRmlybGJuNEtLSFVQYTcyeERNdk5pcUNWV2ZGbG1fUTNBWXhLaG1EWUJKTUdsa1VHQ3NpTUFiU3Jhc09najlFNWVLQQ?oc=5",
+      "date": "2027-01-01T07:30+00:00"
+     },
+     {
+      "titre": "TotalEnergies va investir 166 millions de dollars supplémentaires dans sa coentreprise avec l’indienne Adani Green",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUGFfeUwzaXYyajZmbFJEMDlrWG5zMjRzRVF6RnlZWDhKZVlUMWxmZmFvRmxYTGtFN2tFbzFiSElYTVFBZzZQWEdZWVZ6a2RGd3phbWN1cFJVRElWNVlfc2lmWE5FUW1iYjlTMEJyT3JFeGVXUnlqNmxBaUJ1MU9uX0ptQWxub1pwMFBIZi1WNVFTY3llY3NrUmZhRWhWUG9qOFcwYm00bTNkRnJLMHpKVjdEVXpFQ1FiZ2FyenVkMnZzaVA2b0tiLWlJZnFncGdKQTNTSzhLQVhGam9BQnhOaUFNc0ZYdEZMbWlHN0F3ZFc?oc=5",
+      "date": "2027-01-01T06:14+00:00"
+     }
+    ],
+    "date": "2027-01-01T09:04+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 115.3,
+   "devise": "EUR",
+   "variation": -1.07,
+   "seance": "2026-12-31",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Des données de fournisseurs, dont des IBAN potentiellement, dérobées lors d'une cyberattaque visant VINCI Autoroutes",
+    "points": [
+     "Données fournisseurs dérobées, IBAN potentiellement volés",
+     "Vérifications des fournisseurs en cours avec Basware"
+    ],
+    "note": 35,
+    "libelle": "Négatif",
+    "pourquoi": "Fuite de données bancaires qui peut entraîner des risques réglementaires et de réputation pour la filiale. L'impact financier chiffré n'est pas connu, d'où une note modérément négative.",
+    "sources": [
+     {
+      "titre": "VINCI Autoroutes : des données de fournisseurs dérobées après une cyberattaque",
+      "source": "Cyberattaque.org",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUzlCRHlmWDdwVDg1M21KQ2k3LVdZNU5HZy01Z2NBWWNOTU9ZbmNJcEhUU1NXa01wSHFPaUF1M1dFZUtOMFhGU0dBbWVuUENjT3ljbldmejUxSUZHUjg2a0tNcmdWSTQ4NjJtLUJtNzF5UVFFdjVQdTlaa3dTLUFqVWE0SXVZZ1p0cEdGY1V3NllzdEIwUldDZkx5dTJWU3JVZ1JZRGlHMXBsdw?oc=5",
+      "date": "2027-01-01T17:19+00:00"
+     },
+     {
+      "titre": "Piratage de VINCI Autoroutes, des IBAN potentiellement volés",
+      "source": "FrenchBreaches",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMU12U2dabHVXYkZEU3ZfeXdWWU1CdHYtbkp2SGkzOXJXU0ZCOUxmTHNKSVhyQmItcW01WmRIWlprcDB0a1dkaWlUYzBsMmtGVVpxQXlnT0dKZ1BlUjdUdWZaUUtDRkJwT3Z1X2V5OUcwZ1ZrNkJTVEdjTVFDY05WNUxVOGp2RWNpRk5WbUlJdUI2QVBNVDlnOHg2dklHazFjYllZLW5IZlJvQQ?oc=5",
+      "date": "2027-01-01T17:04+00:00"
+     },
+     {
+      "titre": "VINCI Autoroutes et Basware : vérifications des fournisseurs",
+      "source": "dpo partage",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVENHME1jWjJIZzFVSmJPcTIxLUNYWU9maTdlZE93NVlLQ3dOY1J6N0dnMGxaRjNUUVlBNXp1dDByR1d0Q1JDYU5pU2JnWVQ1NDM4RTVFTWRKa2s0S1Z6cThEeFozV29mMXdvTGdNZXR2QV9pQXRfaU9LQWhCTzNSVWoyei1zZ21kdjc2NmJvQlZ4QzhXazNKZ0FzU1k3eW8?oc=5",
+      "date": "2027-01-01T17:51+00:00"
+     }
+    ],
+    "date": "2027-01-01T17:51+00:00"
+   }
+  },
+  "V": {
+   "prix": 434.24,
+   "devise": "USD",
+   "variation": -2.0,
+   "seance": "2026-12-31",
+   "nb_titres": 0
+  }
+ }
+}
